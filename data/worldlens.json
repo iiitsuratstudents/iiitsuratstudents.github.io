@@ -1,69 +1,87 @@
 {
-  "generatedAt": "2026-11-28T08:06:07.095Z",
+  "generatedAt": "2026-11-28T16:59:37.356Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
       "kicker": "Global Brief",
-      "summary": "Today's lens covers developments in health, technology, climate, and politics, highlighting key events and their potential impacts on students and global affairs.",
+      "summary": "Today's lens covers geopolitical developments, including Argentina's rejection of oil drilling in the Falklands, a video of a deadly air strike in Myanmar, and a sports prediction for a Premier League match.",
       "stories": [
         {
-          "title": "Uganda Begins First mRNA Ebola Vaccine Trial in Africa",
-          "body": "Uganda has initiated the first mRNA Ebola vaccine trial in Africa, marking a significant step toward combating the virus. The trial is part of a broader effort to develop vaccines for infectious diseases, with the goal of improving public health outcomes in the region. This development could have implications for global health strategies and vaccine accessibility.",
-          "whyItMatters": "This trial represents a critical advancement in global health research and could enhance vaccine availability in low-resource settings.",
+          "title": "Argentina Rejects Oil Drilling in Falklands",
+          "body": "Argentina has rejected a proposal to halt oil drilling in the Falklands, a disputed territory with British sovereignty. The decision comes as tensions between the two nations persist, with Argentina emphasizing its commitment to regional stability and environmental concerns. The rejection highlights ongoing disputes over territorial control and resource exploitation.",
+          "whyItMatters": "The decision reflects the complex interplay of sovereignty, resource rights, and regional stability in the South Atlantic.",
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/opinions/2026/11/28/trumps-tariffs-have-become-americas-new-normal?traffic_source=rss"
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Israel Fast-Tracks Data Centers to Become AI Superpower",
-          "body": "Israel is accelerating the construction of data centers to position itself as an AI superpower. This initiative aims to leverage its technological expertise and infrastructure to compete in the global AI market. The move highlights the country's strategic focus on emerging technologies and its potential to influence global tech trends.",
-          "whyItMatters": "Israel's investment in AI infrastructure could reshape the global tech landscape and offer opportunities for innovation and economic growth.",
+          "title": "Myanmar Wedding Venue Hit by Deadly Air Strike",
+          "body": "A deadly air strike hit a wedding venue in Myanmar, killing at least ten people and injuring over a hundred. The incident has raised concerns about the safety of public gatherings and the impact of conflict on civilian populations. The attack underscores the volatile nature of the region and the risks faced by civilians in conflict zones.",
+          "whyItMatters": "The incident highlights the ongoing instability in Myanmar and the humanitarian impact of conflict on local communities.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/11/28/how-israel-is-fast-tracking-data-centres-in-bid-to-become-ai-superpower?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/opinions/2026/11/28/elon-musk-can-afford-a-little-maga-amnesia?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Trump's Tariffs Have Become America's New Normal",
-          "body": "The US has embraced a policy of imposing tariffs as a new normal, reflecting a shift in economic strategy. This approach has been criticized for harming domestic industries and increasing trade tensions. The ongoing debate over tariffs highlights the complexities of global trade and economic policy.",
-          "whyItMatters": "The normalization of tariffs underscores the challenges of balancing economic growth with trade policies, affecting both domestic and international markets.",
+          "title": "Premier League Prediction for Arsenal vs Manchester City",
+          "body": "Al Jazeera provides a prediction for the upcoming Premier League match between Arsenal and Manchester City, with both teams expected to compete for the title. The match is a key fixture in the league season, and the prediction offers insight into potential outcomes based on player form and team dynamics. The prediction reflects the competitive nature of football and the influence of individual performances on match results.",
+          "whyItMatters": "The prediction offers a glimpse into the competitive landscape of football and the factors that influence match outcomes.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/opinions/2026/11/28/trumps-tariffs-have-become-americas-new-normal?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/opinions/2026/11/28/elon-musk-can-afford-a-little-maga-amnesia?traffic_source=rss"
+              "url": "https://www.aljazeera.com/sports/2026/11/28/arsenal-vs-manchester-city-premier-league-teams-prediction-lineups?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-11-28T08:06:07.095Z"
+      "updatedAt": "2026-11-28T16:59:37.356Z"
     },
     "science": {
-      "kicker": "Science & Technology",
-      "summary": "Today's lens covers recent scientific advancements, environmental concerns, and technological innovations impacting global research and daily life.",
+      "kicker": "Science & Nature",
+      "summary": "Today's lens covers scientific discoveries, environmental concerns, and technological advancements impacting students and the global community.",
       "stories": [
         {
-          "title": "Storms leave thousands without power",
-          "body": "Hundreds of thousands of people in the US remain without electricity following severe Thanksgiving storms that damaged infrastructure and disrupted power grids. The storms, which hit the region on 27 November 2026, caused widespread flooding and tree falls, exacerbating the situation. The BBC reported that the impact of the storms continues to affect communities in the affected areas.",
-          "whyItMatters": "The impact of extreme weather events on infrastructure and daily life highlights the need for improved disaster preparedness and resilience in vulnerable regions.",
+          "title": "Yale Scientists Discover Anti-Aging Benefit in Diet",
+          "body": "Yale University researchers have identified a potential shortcut to the anti-aging effects of a low-calorie diet. The study suggests that reducing caloric intake may enhance cellular repair mechanisms, offering new insights into longevity and health. This finding could influence dietary guidelines and research into aging-related diseases.",
+          "whyItMatters": "Understanding how diet affects cellular health may lead to new strategies for preventing age-related diseases.",
+          "sources": [
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm"
+            },
+            {
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Sea Turtle Faces Extinction, But Makes Surprising Move",
+          "body": "The world's largest sea turtle, which is on the brink of extinction, has been observed making a surprising move to protect its habitat. Researchers noted that the turtle is actively seeking out areas with less human activity, indicating a potential strategy to survive in a rapidly changing environment.",
+          "whyItMatters": "This behavior highlights the adaptability of species facing environmental threats and the importance of preserving natural habitats.",
+          "sources": [
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm"
+            },
+            {
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/articles/cm5y1380q3vgo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Storms Leave Hundreds Without Power in US",
+          "body": "Severe Thanksgiving storms have caused widespread power outages in the United States, leaving hundreds of thousands without electricity. The storms, which have been particularly destructive, have damaged infrastructure and disrupted daily life in affected regions.",
+          "whyItMatters": "Natural disasters underscore the importance of resilient infrastructure and preparedness for extreme weather events.",
           "sources": [
             {
               "name": "BBC Science",
@@ -74,73 +92,55 @@
               "url": "https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=RSS&at_campaign=rss"
             }
           ]
-        },
-        {
-          "title": "New satellite data reveals rapid urban subsidence",
-          "body": "New satellite data has shown that some African cities are sinking at an alarming rate due to a combination of factors, including subsurface water extraction, land use changes, and geological activity. The BBC reported that this phenomenon poses significant challenges for urban planning and infrastructure development in these regions.",
-          "whyItMatters": "Understanding and mitigating urban subsidence is critical for sustainable urban development and the preservation of critical infrastructure in rapidly growing cities.",
-          "sources": [
-            {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/cq074p95z4llo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "Scientists discover unique properties of narwhal's horn",
-          "body": "Scientists have uncovered a remarkable engineering secret in the legendary 'unicorn horn' of the narwhal. The horn's unique structure and properties have been studied in detail, offering insights into potential applications in materials science and biotechnology. The discovery was reported by ScienceDaily, highlighting the intersection of biology and engineering.",
-          "whyItMatters": "This discovery could lead to innovative applications in materials science and biotechnology, demonstrating the value of studying natural phenomena for technological advancement.",
-          "sources": [
-            {
-              "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm"
-            }
-          ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-11-28T08:06:07.095Z"
+      "updatedAt": "2026-11-28T16:59:37.356Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Today's lens covers developments in economic trends, including vaccine trials, AI competition, trade policies, and infrastructure challenges.",
+      "summary": "Today's lens covers a mix of economic news, including environmental reports, sports predictions, and business updates, reflecting a diverse range of global events.",
       "stories": [
         {
-          "title": "Uganda Begins mRNA Ebola Vaccine Trial in Africa",
-          "body": "Uganda has initiated the first mRNA Ebola vaccine trial in Africa, marking a significant step toward combating the virus. The trial is part of a broader effort to develop vaccines for emerging pathogens and improve global health security. The initiative highlights the potential for innovative medical solutions in low-resource settings.",
-          "whyItMatters": "This trial could accelerate the development of vaccines for other diseases and demonstrate the effectiveness of mRNA technology in Africa.",
+          "title": "Al Jazeera reports on US military aid to Israel",
+          "body": "Al Jazeera reported that an advertisement urging the end of US military aid to Israel was dropped by NBC. The report highlights the ongoing geopolitical tensions between the US and Israel, with the advertisement serving as a call for diplomatic resolution.",
+          "whyItMatters": "The decision to remove the advertisement underscores the complex dynamics of international relations and the potential for dialogue on military aid.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_mo-salah-gets-on-wrong-team-bus-281126?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Israel Fast-Tracks Data Centers to Become AI Superpower",
-          "body": "Israel is accelerating the development of data centers to position itself as an AI superpower. The country is investing in high-speed internet and advanced infrastructure to support artificial intelligence research and development. This strategic move aims to secure its technological leadership in the global AI landscape.",
-          "whyItMatters": "Israel's AI initiatives could influence global technological competition and set new standards for data infrastructure and innovation.",
+          "title": "Myanmar wedding venue hit by deadly air strike",
+          "body": "Al Jazeera reported on the aftermath of a deadly air strike at a Myanmar wedding venue. The incident raises concerns about the safety of public events and the potential for conflict in the region, highlighting the fragile peace in Myanmar.",
+          "whyItMatters": "The incident underscores the risks of large-scale gatherings and the importance of maintaining stability in conflict-prone areas.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/11/28/how-israel-is-fast-tracking-data-centres-in-bid-to-become-ai-superpower?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Trump’s Tariffs Have Become America’s New Normal",
-          "body": "The US has embraced a policy of imposing tariffs as a new economic norm, with the Biden administration facing pressure to address trade imbalances. The policy reflects a shift in economic strategy, with some arguing it has become a tool for protecting domestic industries rather than addressing trade deficits.",
-          "whyItMatters": "The rise of tariffs highlights the complexities of global trade and the challenges of balancing economic interests with international cooperation.",
+          "title": "Arsenal vs Manchester City Premier League prediction",
+          "body": "Al Jazeera provided a sports prediction for the upcoming Premier League match between Arsenal and Manchester City, offering insights into potential outcomes based on team performance and strategy. The prediction reflects the competitive nature of football and the influence of player form and tactics.",
+          "whyItMatters": "The prediction highlights the importance of strategic planning and team performance in competitive sports, which can have broader implications for sports management and fan engagement.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/opinions/2026/11/28/trumps-tariffs-have-become-americas-new-normal?traffic_source=rss"
+              "url": "https://www.aljazeera.com/sports/2026/11/28/arsenal-vs-manchester-city-premier-league-teams-prediction-lineups?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-11-28T08:06:07.095Z"
+      "updatedAt": "2026-11-28T16:59:37.356Z"
     }
   }
 }
