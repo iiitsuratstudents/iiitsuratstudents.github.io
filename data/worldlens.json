@@ -1,146 +1,130 @@
 {
-  "generatedAt": "2026-11-28T16:59:37.356Z",
+  "generatedAt": "2026-11-29T01:25:21.387Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
       "kicker": "Global Brief",
-      "summary": "Today's lens covers geopolitical developments, including Argentina's rejection of oil drilling in the Falklands, a video of a deadly air strike in Myanmar, and a sports prediction for a Premier League match.",
+      "summary": "Today's lens covers a range of international events, including regional conflicts, humanitarian efforts, and technological developments. These stories highlight the complexity of global dynamics and the impact of local events on a broader scale.",
       "stories": [
         {
-          "title": "Argentina Rejects Oil Drilling in Falklands",
-          "body": "Argentina has rejected a proposal to halt oil drilling in the Falklands, a disputed territory with British sovereignty. The decision comes as tensions between the two nations persist, with Argentina emphasizing its commitment to regional stability and environmental concerns. The rejection highlights ongoing disputes over territorial control and resource exploitation.",
-          "whyItMatters": "The decision reflects the complex interplay of sovereignty, resource rights, and regional stability in the South Atlantic.",
+          "title": "Violence against women in Vienna",
+          "body": "In Vienna, men participated in a rally against violence towards women, reflecting growing awareness of gender-based violence. The event was reported by Al Jazeera, highlighting the intersection of social issues and public discourse.",
+          "whyItMatters": "The rally underscores the importance of addressing gender-based violence and the role of public demonstrations in fostering societal change.",
           "sources": [
             {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Myanmar Wedding Venue Hit by Deadly Air Strike",
-          "body": "A deadly air strike hit a wedding venue in Myanmar, killing at least ten people and injuring over a hundred. The incident has raised concerns about the safety of public gatherings and the impact of conflict on civilian populations. The attack underscores the volatile nature of the region and the risks faced by civilians in conflict zones.",
-          "whyItMatters": "The incident highlights the ongoing instability in Myanmar and the humanitarian impact of conflict on local communities.",
+          "title": "US attempts to regain influence in the Sahel",
+          "body": "The US is exploring ways to reassert its influence in the Sahel region, a strategic area in Africa. Al Jazeera reports on the geopolitical tensions and the potential impact of US military and economic strategies in the region.",
+          "whyItMatters": "The US effort to regain influence in the Sahel could reshape regional security and economic dynamics, affecting both local and global stability.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Premier League Prediction for Arsenal vs Manchester City",
-          "body": "Al Jazeera provides a prediction for the upcoming Premier League match between Arsenal and Manchester City, with both teams expected to compete for the title. The match is a key fixture in the league season, and the prediction offers insight into potential outcomes based on player form and team dynamics. The prediction reflects the competitive nature of football and the influence of individual performances on match results.",
-          "whyItMatters": "The prediction offers a glimpse into the competitive landscape of football and the factors that influence match outcomes.",
+          "title": "Earthquake shakes LAX, pilot aborts landing",
+          "body": "A pilot was ordered to abort a landing at Los Angeles International Airport after an earthquake struck. The event was reported by Al Jazeera, highlighting the vulnerability of critical infrastructure in seismically active regions.",
+          "whyItMatters": "The incident underscores the need for robust infrastructure resilience and emergency preparedness in regions prone to seismic activity.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/sports/2026/11/28/arsenal-vs-manchester-city-premier-league-teams-prediction-lineups?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-11-28T16:59:37.356Z"
+      "updatedAt": "2026-11-29T01:25:21.387Z"
     },
     "science": {
-      "kicker": "Science & Nature",
-      "summary": "Today's lens covers scientific discoveries, environmental concerns, and technological advancements impacting students and the global community.",
+      "kicker": "Science & Technology",
+      "summary": "Today's lens covers environmental, scientific, and technological developments, including water safety, climate impacts, and innovations in materials and medicine.",
       "stories": [
         {
-          "title": "Yale Scientists Discover Anti-Aging Benefit in Diet",
-          "body": "Yale University researchers have identified a potential shortcut to the anti-aging effects of a low-calorie diet. The study suggests that reducing caloric intake may enhance cellular repair mechanisms, offering new insights into longevity and health. This finding could influence dietary guidelines and research into aging-related diseases.",
-          "whyItMatters": "Understanding how diet affects cellular health may lead to new strategies for preventing age-related diseases.",
+          "title": "Drinking water safety after Iowa explosion",
+          "body": "The Environmental Protection Agency (EPA) found no elevated lead levels in drinking water following a recent explosion in Iowa. This suggests the explosion did not release significant lead contaminants, providing reassurance to the public. The incident highlights the importance of monitoring environmental hazards and the effectiveness of regulatory frameworks.",
+          "whyItMatters": "Public trust in environmental safety measures is crucial for maintaining community well-being and supporting scientific research.",
+          "sources": [
+            {
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Macy's Thanksgiving Day Parade returns",
+          "body": "Macy's Thanksgiving Day Parade has returned for its 100th year after being postponed due to the 2022 wildfires. The event marks a significant milestone in American cultural history, showcasing the resilience of community traditions and the power of collective effort in overcoming natural disasters.",
+          "whyItMatters": "Cultural events like the Thanksgiving Parade reflect societal values and can serve as a reminder of the importance of community and resilience in the face of adversity.",
+          "sources": [
+            {
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Scientists discover shortcut to anti-aging benefits of low-calorie diets",
+          "body": "Yale scientists have identified a potential shortcut to the anti-aging benefits of eating less, suggesting that dietary restrictions may have broader health implications. This research could influence public health policies and dietary guidelines, offering new insights into longevity and disease prevention.",
+          "whyItMatters": "Understanding the mechanisms behind anti-aging processes may lead to innovative approaches in combating age-related diseases and improving quality of life.",
           "sources": [
             {
               "name": "ScienceDaily",
               "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm"
-            },
-            {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "Sea Turtle Faces Extinction, But Makes Surprising Move",
-          "body": "The world's largest sea turtle, which is on the brink of extinction, has been observed making a surprising move to protect its habitat. Researchers noted that the turtle is actively seeking out areas with less human activity, indicating a potential strategy to survive in a rapidly changing environment.",
-          "whyItMatters": "This behavior highlights the adaptability of species facing environmental threats and the importance of preserving natural habitats.",
-          "sources": [
-            {
-              "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm"
-            },
-            {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/cm5y1380q3vgo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "Storms Leave Hundreds Without Power in US",
-          "body": "Severe Thanksgiving storms have caused widespread power outages in the United States, leaving hundreds of thousands without electricity. The storms, which have been particularly destructive, have damaged infrastructure and disrupted daily life in affected regions.",
-          "whyItMatters": "Natural disasters underscore the importance of resilient infrastructure and preparedness for extreme weather events.",
-          "sources": [
-            {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-11-28T16:59:37.356Z"
+      "updatedAt": "2026-11-29T01:25:21.387Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Today's lens covers a mix of economic news, including environmental reports, sports predictions, and business updates, reflecting a diverse range of global events.",
+      "summary": "Today's lens covers economic developments, including a pilot aborting a landing in Los Angeles, a news story about Iran warning Iraq against becoming Trump's instrument, and a BBC Business report on a rogue trader scam.",
       "stories": [
         {
-          "title": "Al Jazeera reports on US military aid to Israel",
-          "body": "Al Jazeera reported that an advertisement urging the end of US military aid to Israel was dropped by NBC. The report highlights the ongoing geopolitical tensions between the US and Israel, with the advertisement serving as a call for diplomatic resolution.",
-          "whyItMatters": "The decision to remove the advertisement underscores the complex dynamics of international relations and the potential for dialogue on military aid.",
+          "title": "Pilot Aborts Landing Due to Earthquake",
+          "body": "A pilot was ordered to abort a landing at Los Angeles International Airport following an earthquake. The incident highlights the impact of seismic activity on aviation operations, emphasizing the need for robust infrastructure and emergency protocols.",
+          "whyItMatters": "Aviation safety and disaster response are critical for maintaining global connectivity and public trust in air travel.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_mo-salah-gets-on-wrong-team-bus-281126?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Myanmar wedding venue hit by deadly air strike",
-          "body": "Al Jazeera reported on the aftermath of a deadly air strike at a Myanmar wedding venue. The incident raises concerns about the safety of public events and the potential for conflict in the region, highlighting the fragile peace in Myanmar.",
-          "whyItMatters": "The incident underscores the risks of large-scale gatherings and the importance of maintaining stability in conflict-prone areas.",
+          "title": "Iran Warns Iraq Against Becoming Trump's Instrument",
+          "body": "Iranian officials warned Iraq against becoming a tool for U.S. geopolitical ambitions, citing concerns over border security and regional stability. This highlights the complex dynamics of international relations and the potential for conflict in the Middle East.",
+          "whyItMatters": "Geopolitical tensions between major powers can have far-reaching consequences for regional stability and international cooperation.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Arsenal vs Manchester City Premier League prediction",
-          "body": "Al Jazeera provided a sports prediction for the upcoming Premier League match between Arsenal and Manchester City, offering insights into potential outcomes based on team performance and strategy. The prediction reflects the competitive nature of football and the influence of player form and tactics.",
-          "whyItMatters": "The prediction highlights the importance of strategic planning and team performance in competitive sports, which can have broader implications for sports management and fan engagement.",
+          "title": "Rogue Trader Scam in the UK",
+          "body": "The UK government is facing a financial scandal involving rogue trader networks that are exploiting customers. The situation underscores the risks of financial fraud and the importance of regulatory oversight in the financial sector.",
+          "whyItMatters": "Financial fraud can have significant economic impacts, highlighting the need for strong regulatory frameworks to protect consumers and maintain market integrity.",
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/sports/2026/11/28/arsenal-vs-manchester-city-premier-league-teams-prediction-lineups?traffic_source=rss"
+              "name": "BBC Business",
+              "url": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-11-28T16:59:37.356Z"
+      "updatedAt": "2026-11-29T01:25:21.387Z"
     }
   }
 }
