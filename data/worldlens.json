@@ -1,130 +1,146 @@
 {
-  "generatedAt": "2026-11-29T01:25:21.387Z",
+  "generatedAt": "2026-11-29T13:34:55.966Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
-      "kicker": "Global Brief",
-      "summary": "Today's lens covers a range of international events, including regional conflicts, humanitarian efforts, and technological developments. These stories highlight the complexity of global dynamics and the impact of local events on a broader scale.",
+      "kicker": "Geopolitics",
+      "summary": "Today's lens covers regional conflicts, political developments, and international incidents affecting global students.",
       "stories": [
         {
-          "title": "Violence against women in Vienna",
-          "body": "In Vienna, men participated in a rally against violence towards women, reflecting growing awareness of gender-based violence. The event was reported by Al Jazeera, highlighting the intersection of social issues and public discourse.",
-          "whyItMatters": "The rally underscores the importance of addressing gender-based violence and the role of public demonstrations in fostering societal change.",
+          "title": "Sudan's Disappeared: Displacement and Detentions Tear Families Apart",
+          "body": "Sudan's conflict has led to the disappearance of thousands of civilians, with reports of forced detentions and displacement. Families are left in turmoil, and the situation highlights the human cost of ongoing conflict. The issue reflects broader concerns about humanitarian crises and state violence.",
+          "whyItMatters": "The displacement and detentions in Sudan underscore the urgent need for international intervention and support for affected communities.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women?traffic_source=rss"
+              "url": "https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/11/29/bosnia-and-herzegovina-expels-four-iran-nationals-over-suspected-espionage?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "US attempts to regain influence in the Sahel",
-          "body": "The US is exploring ways to reassert its influence in the Sahel region, a strategic area in Africa. Al Jazeera reports on the geopolitical tensions and the potential impact of US military and economic strategies in the region.",
-          "whyItMatters": "The US effort to regain influence in the Sahel could reshape regional security and economic dynamics, affecting both local and global stability.",
+          "title": "Houthi Advances on Aden, Aid Lifeline at Risk",
+          "body": "The Houthis, a pro-Houthi group in Yemen, are advancing towards Aden, raising concerns about the region's stability. This could impact the flow of humanitarian aid, which is critical for Yemen's population. The situation highlights the complex dynamics of conflict and aid access in the Middle East.",
+          "whyItMatters": "The potential disruption of aid access in Yemen underscores the importance of international cooperation and humanitarian efforts in conflict zones.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/11/29/as-houthis-advance-on-aden-another-aid-lifeline-for-yemen-is-at-risk?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/11/29/bosnia-and-herzegovina-expels-four-iran-nationals-over-suspected-espionage?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Earthquake shakes LAX, pilot aborts landing",
-          "body": "A pilot was ordered to abort a landing at Los Angeles International Airport after an earthquake struck. The event was reported by Al Jazeera, highlighting the vulnerability of critical infrastructure in seismically active regions.",
-          "whyItMatters": "The incident underscores the need for robust infrastructure resilience and emergency preparedness in regions prone to seismic activity.",
+          "title": "Flames Rise from Burning Ship Near Strait of Hormuz",
+          "body": "A burning ship is reported near the Strait of Hormuz, a strategic waterway vital for global trade. The incident raises concerns about maritime safety and the potential for increased tensions in the region. The event highlights the vulnerability of critical infrastructure in conflict-prone areas.",
+          "whyItMatters": "The burning of a ship near the Strait of Hormuz underscores the risks associated with maritime traffic and the need for vigilance in strategic waterways.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/flames-rise-from-burning-ship-near-strait-of-hormuz?traffic_source=rss"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-11-29T01:25:21.387Z"
+      "updatedAt": "2026-11-29T13:34:55.966Z"
     },
     "science": {
       "kicker": "Science & Technology",
-      "summary": "Today's lens covers environmental, scientific, and technological developments, including water safety, climate impacts, and innovations in materials and medicine.",
+      "summary": "Today's lens highlights groundbreaking scientific discoveries and environmental concerns, offering insights into cutting-edge research and global challenges.",
       "stories": [
         {
-          "title": "Drinking water safety after Iowa explosion",
-          "body": "The Environmental Protection Agency (EPA) found no elevated lead levels in drinking water following a recent explosion in Iowa. This suggests the explosion did not release significant lead contaminants, providing reassurance to the public. The incident highlights the importance of monitoring environmental hazards and the effectiveness of regulatory frameworks.",
-          "whyItMatters": "Public trust in environmental safety measures is crucial for maintaining community well-being and supporting scientific research.",
-          "sources": [
-            {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "Macy's Thanksgiving Day Parade returns",
-          "body": "Macy's Thanksgiving Day Parade has returned for its 100th year after being postponed due to the 2022 wildfires. The event marks a significant milestone in American cultural history, showcasing the resilience of community traditions and the power of collective effort in overcoming natural disasters.",
-          "whyItMatters": "Cultural events like the Thanksgiving Parade reflect societal values and can serve as a reminder of the importance of community and resilience in the face of adversity.",
-          "sources": [
-            {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "Scientists discover shortcut to anti-aging benefits of low-calorie diets",
-          "body": "Yale scientists have identified a potential shortcut to the anti-aging benefits of eating less, suggesting that dietary restrictions may have broader health implications. This research could influence public health policies and dietary guidelines, offering new insights into longevity and disease prevention.",
-          "whyItMatters": "Understanding the mechanisms behind anti-aging processes may lead to innovative approaches in combating age-related diseases and improving quality of life.",
+          "title": "Tectonic Shifts in Earth's History",
+          "body": "A study suggests Earth's tectonic engine may have activated 2.5 billion years ago, reshaping the planet's geological activity. This finding could provide insights into the early evolution of Earth's crust and the formation of continents.",
+          "whyItMatters": "Understanding Earth's early geological history may help scientists better model planetary evolution and predict future tectonic activity.",
           "sources": [
             {
               "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm"
+              "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm"
+            }
+          ]
+        },
+        {
+          "title": "Birds Recognize Venomous Snakes Without Direct Experience",
+          "body": "Research indicates blackbirds can recognize venomous snakes without ever encountering them, suggesting advanced natural learning mechanisms in avian species. This discovery could inform wildlife conservation and animal cognition studies.",
+          "whyItMatters": "This finding highlights the cognitive abilities of animals and may contribute to broader discussions on animal intelligence and ecological interactions.",
+          "sources": [
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm"
+            }
+          ]
+        },
+        {
+          "title": "Nerve Healing and a Key Protein",
+          "body": "A study reveals that damaged nerves struggle to heal due to a single protein's role in the repair process. Understanding this mechanism could lead to new treatments for nerve injuries and diseases.",
+          "whyItMatters": "Identifying the protein responsible for nerve regeneration may revolutionize therapies for conditions like spinal cord injuries and neurodegenerative diseases.",
+          "sources": [
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-11-29T01:25:21.387Z"
+      "updatedAt": "2026-11-29T13:34:55.966Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Today's lens covers economic developments, including a pilot aborting a landing in Los Angeles, a news story about Iran warning Iraq against becoming Trump's instrument, and a BBC Business report on a rogue trader scam.",
+      "summary": "Today's lens covers economic developments, including energy prices, job shortages, and AI trends, while also highlighting regional conflicts and social issues.",
       "stories": [
         {
-          "title": "Pilot Aborts Landing Due to Earthquake",
-          "body": "A pilot was ordered to abort a landing at Los Angeles International Airport following an earthquake. The incident highlights the impact of seismic activity on aviation operations, emphasizing the need for robust infrastructure and emergency protocols.",
-          "whyItMatters": "Aviation safety and disaster response are critical for maintaining global connectivity and public trust in air travel.",
+          "title": "Sudan's Disappeared: Displacement and Detentions",
+          "body": "Sudan reports increased displacement and detentions of civilians, affecting families and destabilizing regions. The situation highlights ongoing humanitarian crises and tensions in the area.",
+          "whyItMatters": "The displacement of civilians raises concerns about human rights and regional stability in Sudan.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss"
+              "url": "https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Iran Warns Iraq Against Becoming Trump's Instrument",
-          "body": "Iranian officials warned Iraq against becoming a tool for U.S. geopolitical ambitions, citing concerns over border security and regional stability. This highlights the complex dynamics of international relations and the potential for conflict in the Middle East.",
-          "whyItMatters": "Geopolitical tensions between major powers can have far-reaching consequences for regional stability and international cooperation.",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "title": "Rogue Trader Scam in the UK",
-          "body": "The UK government is facing a financial scandal involving rogue trader networks that are exploiting customers. The situation underscores the risks of financial fraud and the importance of regulatory oversight in the financial sector.",
-          "whyItMatters": "Financial fraud can have significant economic impacts, highlighting the need for strong regulatory frameworks to protect consumers and maintain market integrity.",
+          "title": "Europe's Winter Energy Prices Rise",
+          "body": "A harsh winter in Europe is expected to drive energy prices even higher, as the UK announces it will pay a participation fee to deliver EU deals. This highlights the impact of climate conditions on energy markets.",
+          "whyItMatters": "Economic pressures from rising energy prices could affect households and businesses in Europe.",
           "sources": [
             {
               "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Bangladesh Violence and Job Market Trends",
+          "body": "Bangladesh reports violence amid tensions over Hasina's return plan, while the job market faces a shortage of 'wizard' elevator mechanics. These events reflect broader social and economic challenges in the region.",
+          "whyItMatters": "Social and economic instability in Bangladesh could impact employment and public safety.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan?traffic_source=rss"
+            },
+            {
+              "name": "BBC Business",
+              "url": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-11-29T01:25:21.387Z"
+      "updatedAt": "2026-11-29T13:34:55.966Z"
     }
   }
 }
