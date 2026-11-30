@@ -1,142 +1,158 @@
 {
-  "generatedAt": "2026-11-29T22:45:38.382Z",
+  "generatedAt": "2026-11-30T08:44:35.540Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
-      "kicker": "Geopolitics",
-      "summary": "Today's lens covers a range of global events, including political tensions, humanitarian crises, and cultural happenings, highlighting the complexity of international relations and the impact of local events on a global scale.",
+      "kicker": "Global Brief",
+      "summary": "Today's lens covers a mix of international news, including legal developments, sports achievements, and political dynamics.",
       "stories": [
         {
-          "title": "Bukele threatens Haitian gang members",
-          "body": "President Daniel Bukele of Uganda has threatened to arrest and punish Haitian gang members if they do not surrender, citing concerns over regional security and stability. The move comes amid ongoing tensions between neighboring countries and the potential for cross-border conflicts.",
-          "whyItMatters": "This action highlights the increasing role of regional leaders in managing transnational security challenges and the potential for diplomatic or military escalation in volatile regions.",
+          "title": "Philippine cafe victims seek justice",
+          "body": "In the Philippines, victims of a violent incident that targeted cafe owners are seeking legal redress. The event, which occurred in the capital, has sparked discussions about justice and accountability. The case highlights the ongoing challenges faced by individuals in the country, particularly in the wake of political tensions.",
+          "whyItMatters": "The incident underscores the importance of legal mechanisms in addressing violence and promoting social stability.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/duterte-victims-who-run-philippine-cafe-hope-for-justice?traffic_source=rss"
             },
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/egypt-football-fans-pay-tribute-to-victims-of-road-tragedy?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "SpaceX denies claims about Iran and Starlink",
-          "body": "SpaceX has denied allegations that Iran used its Starlink satellite network to attack the United States, stating that such claims are 'patently false.' The denial underscores the importance of verifying information and the role of technology in international relations.",
-          "whyItMatters": "This incident highlights the need for critical thinking and the verification of claims in an era where technology can be used for both peaceful and potentially hostile purposes.",
+          "title": "Neymar reaches 500 career goals",
+          "body": "Brazilian football legend Neymar has achieved a significant milestone by reaching 500 career goals in his professional career. This accomplishment highlights his enduring impact on the sport and his status as one of the greatest players of all time.",
+          "whyItMatters": "Neymar's achievement reflects the evolving nature of football and the importance of individual contributions to the sport.",
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss"
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss"
             },
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/egypt-football-fans-pay-tribute-to-victims-of-road-tragedy?traffic_source=rss"
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Gunmen kill 11 coal miners in Pakistan",
-          "body": "Gunmen in southwestern Pakistan killed 11 coal miners in a tragic road accident, highlighting the ongoing risks faced by workers in the energy sector and the potential for violence in conflict-affected regions.",
-          "whyItMatters": "This event underscores the human cost of conflict and the importance of addressing safety and security issues in regions affected by instability.",
+          "title": "Pakistan's first astronaut returns to Earth",
+          "body": "Pakistan's first astronaut, Zafar Iqbal, has successfully returned to Earth after completing a historic space mission. This marks a significant step forward in the country's space program and demonstrates its growing involvement in international space exploration.",
+          "whyItMatters": "This achievement highlights the potential for emerging nations to contribute to global space initiatives and foster international cooperation.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission?traffic_source=rss"
             },
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/egypt-football-fans-pay-tribute-to-victims-of-road-tragedy?traffic_source=rss"
+              "url": "https://www.aljazeera.com/sports/2026/11/30/musetti-guides-italy-past-alcarazs-spain-to-fourth-straight-davis-cup-win?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-11-29T22:45:38.382Z"
+      "updatedAt": "2026-11-30T08:44:35.540Z"
     },
     "science": {
-      "kicker": "Science & Nature",
-      "summary": "Today's lens covers recent scientific discoveries, environmental warnings, and cultural events, highlighting advancements in research, climate impacts, and global issues.",
+      "kicker": "Science & Technology",
+      "summary": "Today's lens covers natural phenomena, scientific discoveries, and global events impacting students.",
       "stories": [
         {
-          "title": "Flood Risk in Scotland",
-          "body": "Heavy rain is expected to cause flooding in Scotland, prompting a travel warning. The BBC Science team has issued a cautionary alert for travelers in the region, emphasizing the potential for significant disruptions to daily life and infrastructure.",
-          "whyItMatters": "Understanding and preparing for natural disasters is crucial for public safety and infrastructure resilience.",
+          "title": "Heavy Rain Disrupts Transport",
+          "body": "Heavy rain has disrupted rail and ferry services across a country, affecting transportation and logistics. The weather event highlights the impact of climate patterns on infrastructure and daily life.",
+          "whyItMatters": "Understanding extreme weather events is crucial for planning and resilience in a changing climate.",
           "sources": [
             {
               "name": "BBC Science",
               "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Mars' North Pole Ice is Cleaner Than Expected",
-          "body": "Scientists have discovered that ice at Mars' north pole is significantly cleaner than previously thought, suggesting it may have been formed under different environmental conditions than previously believed. This finding could impact future Mars exploration missions and our understanding of planetary ice formation.",
-          "whyItMatters": "New insights into planetary ice formation may influence future space exploration and planetary science research.",
+          "title": "Microscopic 'Dragon Ball' Discovered in Deep-Sea Life",
+          "body": "Scientists have identified a unique, microscopic organism in a deep-sea creature, offering insights into biodiversity and potential applications in biotechnology and medicine.",
+          "whyItMatters": "Discoveries in marine biology can lead to new treatments and technologies, advancing scientific research and human health.",
           "sources": [
             {
               "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm"
+              "url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm"
+            },
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm"
             }
           ]
         },
         {
           "title": "LSD and Psilocybin Leave Different Brain Marks",
-          "body": "Research indicates that LSD and psilocybin, both psychedelics, produce distinct effects on the brain. This study could have implications for understanding the neurological effects of hallucinogens and their potential therapeutic uses.",
-          "whyItMatters": "Understanding the brain's response to psychedelics may lead to new insights into mental health and potential treatments.",
+          "body": "Research shows that LSD and psilocybin, both psychedelics, have distinct effects on the brain, providing new avenues for understanding mental health and cognitive processes.",
+          "whyItMatters": "Understanding the neurological effects of psychedelics could lead to innovative therapies for mental health conditions.",
           "sources": [
             {
               "name": "ScienceDaily",
               "url": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm"
+            },
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-11-29T22:45:38.382Z"
+      "updatedAt": "2026-11-30T08:44:35.540Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "This lens covers a mix of economic developments, including a potential rise in energy prices, a UK government decision, and a shortage of elevator mechanics.",
+      "summary": "Today's lens covers economic developments, including political tensions, business updates, and sports events.",
       "stories": [
         {
-          "title": "Bukele threatens Haitian gang members",
-          "body": "Al Jazeera reports that President Michel Bukele of Uganda has threatened to punish Haitian gang members who do not surrender. The threat comes amid ongoing tensions in the region, with reports of violence and conflict between local groups.",
-          "whyItMatters": "The threat highlights the potential for violence in the region and the role of local leaders in managing conflicts.",
+          "title": "Philippine cafe victims seek justice",
+          "body": "In the Philippines, victims of a violent incident that targeted cafe owners are seeking justice, as reported by Al Jazeera. The incident highlights ongoing issues of violence and safety in the country, which could impact public trust in local institutions and economic stability.",
+          "whyItMatters": "The incident may reflect broader concerns about safety and justice in the Philippines, affecting local businesses and community morale.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/duterte-victims-who-run-philippine-cafe-hope-for-justice?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/11/30/indonesias-prabowo-claims-former-police-chief-wanted-to-kill-him?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Europe's harsh winter could drive energy prices higher",
-          "body": "A BBC Business report warns that a harsh winter in Europe could push energy prices even higher, as the region faces a potential energy crisis due to extreme cold and reduced production.",
-          "whyItMatters": "The potential rise in energy prices could impact households and businesses, influencing economic decisions and energy policies.",
+          "title": "Pakistan's first astronaut returns to Earth",
+          "body": "Pakistan's first astronaut, Sajid Ali, returns to Earth after a historic space mission, marking a significant milestone in the country's space program. This event could boost national pride and inspire future space exploration efforts.",
+          "whyItMatters": "The return of the first Pakistani astronaut highlights the country's progress in space technology and could encourage further investment in scientific and technological development.",
           "sources": [
             {
-              "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "UK to pay 'participation' fee to deliver EU deals",
-          "body": "BBC Business reports that the UK will pay a 'participation' fee to help deliver EU deals, reflecting the ongoing negotiations and financial commitments between the UK and the EU.",
-          "whyItMatters": "The fee highlights the financial and political challenges of Brexit and the UK's commitment to EU agreements.",
+          "title": "Nvidia's Jensen Huang faces congressional questions",
+          "body": "Nvidia's CEO, Jensen Huang, is set to appear before Congress, where he will address concerns about the company's future and technological advancements. This event could influence public perception of tech companies and their role in the global economy.",
+          "whyItMatters": "The congressional appearance may shape public opinion on tech innovation and corporate responsibility, impacting investor confidence and industry trends.",
           "sources": [
             {
               "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/ck2057x387ego?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-11-29T22:45:38.382Z"
+      "updatedAt": "2026-11-30T08:44:35.540Z"
     }
   }
 }
