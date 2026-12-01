@@ -1,146 +1,146 @@
 {
-  "generatedAt": "2026-12-01T02:39:09.691Z",
+  "generatedAt": "2026-12-01T22:52:14.877Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
       "kicker": "Global Brief",
-      "summary": "Today's lens covers geopolitical developments, including border closures, legal challenges, and international tensions, highlighting the complex interplay of politics, law, and global dynamics.",
+      "summary": "Today's lens covers a range of international developments, including legal proceedings, sports predictions, political tensions, and humanitarian crises.",
       "stories": [
         {
-          "title": "Estonia Shuts Border with Russia",
-          "body": "Estonia has closed its border with Russia, citing concerns over security and sovereignty. The decision has sparked diplomatic tensions, as Russia has expressed frustration over the move. This development highlights the ongoing geopolitical tensions in the region.",
-          "whyItMatters": "The border closure reflects the complex dynamics of regional security and sovereignty, with implications for international relations and diplomatic negotiations.",
+          "title": "Mass Trial of Gang Members in El Salvador",
+          "body": "El Salvador has initiated a mass trial for over 560 alleged gang members, marking a significant legal proceeding in the country. The trial is part of broader efforts to address violence and organized crime in the region. The event highlights ongoing challenges in combating criminal networks and the impact of violence on communities.",
+          "whyItMatters": "The trial reflects the complex interplay between law enforcement and organized crime, and its outcome could influence regional security strategies.",
           "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-sv-estonia-russia-border-closures?traffic_source=rss"
-            },
             {
               "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/1/el-salvador-holds-second-mass-trial-for-hundreds-of-suspected-gang-members?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "French Athletes Face Charges for Trespassing on Chilean Geoglyph Site",
-          "body": "French athletes were charged with trespassing on a geoglyph site in Chile. The incident has raised questions about the legal and cultural significance of such sites, and the potential impact on international sports events and cultural preservation.",
-          "whyItMatters": "The case highlights the intersection of international sports and cultural heritage, emphasizing the need for respectful treatment of historical and cultural landmarks.",
+          "title": "Sports Prediction for Newcastle vs Manchester United",
+          "body": "Al Jazeera provides a sports prediction for the upcoming Premier League match between Newcastle and Manchester United. The prediction includes team lineups and potential outcomes, offering insight into the competitive dynamics of the league. The match is expected to be a high-stakes encounter with fans eagerly anticipating the result.",
+          "whyItMatters": "The match highlights the importance of sports in shaping public opinion and the role of media in predicting and reporting on competitive events.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/1/french-athletes-face-charges-over-trespassing-on-chilean-geoglyph-site?traffic_source=rss"
+              "url": "https://www.aljazeera.com/sports/2026/12/1/newcastle-vs-manchester-united-premier-league-teams?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Chilean Lawmakers Reject Impeachment Bid Against Justice Minister",
-          "body": "Chilean lawmakers voted down an impeachment bid against Justice Minister Martín Sandoval, indicating a lack of consensus on his performance. This decision reflects the political dynamics within the country and the challenges of maintaining institutional integrity.",
-          "whyItMatters": "The rejection of the impeachment bid underscores the complexities of political accountability and the role of legislative bodies in shaping governance.",
+          "title": "UN Warns of Possible War Crimes in Lebanon Conflict",
+          "body": "The United Nations has raised concerns about potential war crimes committed by Israel and Hezbollah during the ongoing conflict in Lebanon. The statement underscores the complexity of the situation and the need for accountability in the region. The UN's involvement highlights the international community's commitment to addressing conflicts through legal and humanitarian frameworks.",
+          "whyItMatters": "The UN's statement emphasizes the importance of accountability and the role of international organizations in mediating conflicts and ensuring justice in war-torn regions.",
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/1/lawmakers-in-chile-vote-down-impeachment-bid-against-justice-minister?traffic_source=rss"
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-01T02:39:09.691Z"
+      "updatedAt": "2026-12-01T22:52:14.877Z"
     },
     "science": {
-      "kicker": "Science & Technology",
-      "summary": "Today's lens covers recent scientific advancements, environmental concerns, and technological innovations impacting global society.",
+      "kicker": "Science & Environment",
+      "summary": "Today's lens covers natural disasters, scientific breakthroughs, and environmental research, highlighting both immediate impacts and long-term implications.",
       "stories": [
         {
-          "title": "Storms threaten Los Angeles as winter approaches",
-          "body": "Los Angeles is preparing for potentially life-threatening storms and flash floods due to heavy rainfall, as reported by BBC Science. The region has experienced increased precipitation in recent weeks, raising concerns about infrastructure and public safety. The situation highlights the growing impact of climate change on regional weather patterns.",
-          "whyItMatters": "Understanding climate-related risks is crucial for urban planning and disaster preparedness in vulnerable areas.",
+          "title": "Storm brings torrential rain and flash flooding to southern California",
+          "body": "A severe storm system has caused torrential rain and flash flooding in southern California, with reports of damaged infrastructure and disrupted transportation. The BBC Science team has documented the impact of extreme weather on local communities, emphasizing the need for improved disaster preparedness.",
+          "whyItMatters": "Extreme weather events like this highlight the increasing frequency of natural disasters and the importance of climate resilience in vulnerable regions.",
           "sources": [
             {
               "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/videos/cwdd15ye27gyo?at_medium=RSS&at_campaign=rss"
             },
             {
               "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Ancient human skulls challenge evolutionary timelines",
-          "body": "A study of ancient human skulls has challenged decades of assumptions about human evolution, suggesting that early hominids may have evolved in ways previously thought impossible. The research, published in ScienceDaily, provides new insights into the complexity of human development and the potential for rapid evolutionary changes.",
-          "whyItMatters": "This discovery could reshape our understanding of human evolution and the factors driving biological diversity.",
+          "title": "New drug burns fat even on a diet packed with fat and sugar",
+          "body": "A groundbreaking study reveals that a new drug can effectively burn fat even when consumed alongside a high-fat, high-sugar diet. This could revolutionize weight management strategies and offer hope for individuals struggling with obesity and metabolic disorders.",
+          "whyItMatters": "This discovery could lead to more effective treatments for obesity and related health conditions, potentially improving public health outcomes.",
+          "sources": [
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm"
+            }
+          ]
+        },
+        {
+          "title": "Ancient skulls challenge decades of thinking about human evolution",
+          "body": "A recent study of ancient human skulls has challenged long-held assumptions about human evolution, suggesting that early hominins may have evolved in ways previously thought impossible. This research opens new avenues for understanding the origins of modern humans.",
+          "whyItMatters": "This finding could reshape our understanding of human evolution and the development of early hominins, prompting further archaeological and genetic research.",
           "sources": [
             {
               "name": "ScienceDaily",
               "url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm"
             }
           ]
-        },
-        {
-          "title": "AI breakthrough: Living brain cells in a computer",
-          "body": "Princeton University scientists have developed a computer with living brain cells, marking a significant advancement in artificial intelligence. The technology could lead to more sophisticated AI models that mimic human cognition and decision-making processes. This innovation has the potential to revolutionize fields such as neuroscience and machine learning.",
-          "whyItMatters": "This development could enhance AI capabilities and provide new insights into brain function and neural networks.",
-          "sources": [
-            {
-              "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm"
-            }
-          ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-01T02:39:09.691Z"
+      "updatedAt": "2026-12-01T22:52:14.877Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Today's lens covers economic developments, including border closures, legal challenges, technological advancements, and energy concerns.",
+      "summary": "Today's lens covers economic developments, including retail sales, sports predictions, political tensions, and technological advancements.",
       "stories": [
         {
-          "title": "Estonia Shuts Border with Russia",
-          "body": "Estonia has closed its border with Russia following a dispute over the use of a Russian military facility. The decision comes amid tensions in the region, with both countries expressing concerns about security and sovereignty. The closure is seen as a response to ongoing diplomatic and military tensions.",
-          "whyItMatters": "Estonia's border closure highlights the growing geopolitical tensions in the region, affecting trade and diplomatic relations.",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-sv-estonia-russia-border-closures?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/1/french-athletes-face-charges-over-trespassing-on-chilean-geoglyph-site?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "title": "US Issues Rare Warning Over Risks of Doing Business in China",
-          "body": "The US has issued a rare warning about the risks of doing business in China, citing concerns over intellectual property theft and supply chain vulnerabilities. The warning comes as the US continues to monitor China's economic and technological activities, reflecting broader geopolitical tensions.",
-          "whyItMatters": "The US warning highlights the complex economic and geopolitical dynamics between the two countries, affecting global trade and investment.",
+          "title": "Poundstretcher Up for Sale",
+          "body": "British discount retailer Poundstretcher is up for sale, with its boss telling staff about the potential sale. The move is seen as a strategic decision to reposition the business in the evolving retail landscape.",
+          "whyItMatters": "The sale could signal a shift in the retail industry, affecting consumer choices and business strategies.",
           "sources": [
             {
               "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news-analysis/2026/12/1/what-would-it-take-for-palestinians-to-vote-before-september-2027?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Nvidia's Rise as an AI Giant",
-          "body": "Nvidia, a leading gaming chip maker, has become a major player in the AI industry, with its GPUs powering many of the world's largest AI models. The company's success is attributed to its innovative technology and strategic investments in AI research and development.",
-          "whyItMatters": "Nvidia's transformation into an AI giant underscores the growing importance of semiconductor technology in the evolving AI landscape.",
+          "title": "Newcastle vs Manchester United Prediction",
+          "body": "A sports prediction is made for a Premier League match between Newcastle and Manchester United. The match is expected to be competitive, with both teams aiming to secure a strong position in the league standings.",
+          "whyItMatters": "The match could influence the league's dynamics and potentially impact the overall competition structure.",
           "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/sports/2026/12/1/newcastle-vs-manchester-united-premier-league-teams?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "Nvidia CEO Denies Wrongdoing",
+          "body": "Nvidia CEO Jason G. Gertner tells Congress he did nothing wrong, emphasizing his commitment to transparency and ethical practices in the tech industry.",
+          "whyItMatters": "The statement highlights the importance of corporate accountability and ethical standards in the technology sector.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/nvidia-ceo-tells-congress-he-did-nothing-wrong?traffic_source=rss"
+            },
             {
               "name": "BBC Business",
               "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-01T02:39:09.691Z"
+      "updatedAt": "2026-12-01T22:52:14.877Z"
     }
   }
 }
