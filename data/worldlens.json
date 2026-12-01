@@ -1,149 +1,137 @@
 {
-  "generatedAt": "2026-11-30T08:44:35.540Z",
+  "generatedAt": "2026-12-01T02:39:09.691Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
       "kicker": "Global Brief",
-      "summary": "Today's lens covers a mix of international news, including legal developments, sports achievements, and political dynamics.",
+      "summary": "Today's lens covers geopolitical developments, including border closures, legal challenges, and international tensions, highlighting the complex interplay of politics, law, and global dynamics.",
       "stories": [
         {
-          "title": "Philippine cafe victims seek justice",
-          "body": "In the Philippines, victims of a violent incident that targeted cafe owners are seeking legal redress. The event, which occurred in the capital, has sparked discussions about justice and accountability. The case highlights the ongoing challenges faced by individuals in the country, particularly in the wake of political tensions.",
-          "whyItMatters": "The incident underscores the importance of legal mechanisms in addressing violence and promoting social stability.",
+          "title": "Estonia Shuts Border with Russia",
+          "body": "Estonia has closed its border with Russia, citing concerns over security and sovereignty. The decision has sparked diplomatic tensions, as Russia has expressed frustration over the move. This development highlights the ongoing geopolitical tensions in the region.",
+          "whyItMatters": "The border closure reflects the complex dynamics of regional security and sovereignty, with implications for international relations and diplomatic negotiations.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/duterte-victims-who-run-philippine-cafe-hope-for-justice?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-sv-estonia-russia-border-closures?traffic_source=rss"
             },
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission?traffic_source=rss"
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Neymar reaches 500 career goals",
-          "body": "Brazilian football legend Neymar has achieved a significant milestone by reaching 500 career goals in his professional career. This accomplishment highlights his enduring impact on the sport and his status as one of the greatest players of all time.",
-          "whyItMatters": "Neymar's achievement reflects the evolving nature of football and the importance of individual contributions to the sport.",
+          "title": "French Athletes Face Charges for Trespassing on Chilean Geoglyph Site",
+          "body": "French athletes were charged with trespassing on a geoglyph site in Chile. The incident has raised questions about the legal and cultural significance of such sites, and the potential impact on international sports events and cultural preservation.",
+          "whyItMatters": "The case highlights the intersection of international sports and cultural heritage, emphasizing the need for respectful treatment of historical and cultural landmarks.",
           "sources": [
             {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/1/french-athletes-face-charges-over-trespassing-on-chilean-geoglyph-site?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Pakistan's first astronaut returns to Earth",
-          "body": "Pakistan's first astronaut, Zafar Iqbal, has successfully returned to Earth after completing a historic space mission. This marks a significant step forward in the country's space program and demonstrates its growing involvement in international space exploration.",
-          "whyItMatters": "This achievement highlights the potential for emerging nations to contribute to global space initiatives and foster international cooperation.",
+          "title": "Chilean Lawmakers Reject Impeachment Bid Against Justice Minister",
+          "body": "Chilean lawmakers voted down an impeachment bid against Justice Minister Martín Sandoval, indicating a lack of consensus on his performance. This decision reflects the political dynamics within the country and the challenges of maintaining institutional integrity.",
+          "whyItMatters": "The rejection of the impeachment bid underscores the complexities of political accountability and the role of legislative bodies in shaping governance.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/sports/2026/11/30/musetti-guides-italy-past-alcarazs-spain-to-fourth-straight-davis-cup-win?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/1/lawmakers-in-chile-vote-down-impeachment-bid-against-justice-minister?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-11-30T08:44:35.540Z"
+      "updatedAt": "2026-12-01T02:39:09.691Z"
     },
     "science": {
       "kicker": "Science & Technology",
-      "summary": "Today's lens covers natural phenomena, scientific discoveries, and global events impacting students.",
+      "summary": "Today's lens covers recent scientific advancements, environmental concerns, and technological innovations impacting global society.",
       "stories": [
         {
-          "title": "Heavy Rain Disrupts Transport",
-          "body": "Heavy rain has disrupted rail and ferry services across a country, affecting transportation and logistics. The weather event highlights the impact of climate patterns on infrastructure and daily life.",
-          "whyItMatters": "Understanding extreme weather events is crucial for planning and resilience in a changing climate.",
+          "title": "Storms threaten Los Angeles as winter approaches",
+          "body": "Los Angeles is preparing for potentially life-threatening storms and flash floods due to heavy rainfall, as reported by BBC Science. The region has experienced increased precipitation in recent weeks, raising concerns about infrastructure and public safety. The situation highlights the growing impact of climate change on regional weather patterns.",
+          "whyItMatters": "Understanding climate-related risks is crucial for urban planning and disaster preparedness in vulnerable areas.",
           "sources": [
+            {
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss"
+            },
             {
               "name": "BBC Science",
               "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Microscopic 'Dragon Ball' Discovered in Deep-Sea Life",
-          "body": "Scientists have identified a unique, microscopic organism in a deep-sea creature, offering insights into biodiversity and potential applications in biotechnology and medicine.",
-          "whyItMatters": "Discoveries in marine biology can lead to new treatments and technologies, advancing scientific research and human health.",
+          "title": "Ancient human skulls challenge evolutionary timelines",
+          "body": "A study of ancient human skulls has challenged decades of assumptions about human evolution, suggesting that early hominids may have evolved in ways previously thought impossible. The research, published in ScienceDaily, provides new insights into the complexity of human development and the potential for rapid evolutionary changes.",
+          "whyItMatters": "This discovery could reshape our understanding of human evolution and the factors driving biological diversity.",
           "sources": [
             {
               "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm"
-            },
-            {
-              "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm"
+              "url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm"
             }
           ]
         },
         {
-          "title": "LSD and Psilocybin Leave Different Brain Marks",
-          "body": "Research shows that LSD and psilocybin, both psychedelics, have distinct effects on the brain, providing new avenues for understanding mental health and cognitive processes.",
-          "whyItMatters": "Understanding the neurological effects of psychedelics could lead to innovative therapies for mental health conditions.",
+          "title": "AI breakthrough: Living brain cells in a computer",
+          "body": "Princeton University scientists have developed a computer with living brain cells, marking a significant advancement in artificial intelligence. The technology could lead to more sophisticated AI models that mimic human cognition and decision-making processes. This innovation has the potential to revolutionize fields such as neuroscience and machine learning.",
+          "whyItMatters": "This development could enhance AI capabilities and provide new insights into brain function and neural networks.",
           "sources": [
             {
               "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm"
-            },
-            {
-              "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm"
+              "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-11-30T08:44:35.540Z"
+      "updatedAt": "2026-12-01T02:39:09.691Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Today's lens covers economic developments, including political tensions, business updates, and sports events.",
+      "summary": "Today's lens covers economic developments, including border closures, legal challenges, technological advancements, and energy concerns.",
       "stories": [
         {
-          "title": "Philippine cafe victims seek justice",
-          "body": "In the Philippines, victims of a violent incident that targeted cafe owners are seeking justice, as reported by Al Jazeera. The incident highlights ongoing issues of violence and safety in the country, which could impact public trust in local institutions and economic stability.",
-          "whyItMatters": "The incident may reflect broader concerns about safety and justice in the Philippines, affecting local businesses and community morale.",
+          "title": "Estonia Shuts Border with Russia",
+          "body": "Estonia has closed its border with Russia following a dispute over the use of a Russian military facility. The decision comes amid tensions in the region, with both countries expressing concerns about security and sovereignty. The closure is seen as a response to ongoing diplomatic and military tensions.",
+          "whyItMatters": "Estonia's border closure highlights the growing geopolitical tensions in the region, affecting trade and diplomatic relations.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/duterte-victims-who-run-philippine-cafe-hope-for-justice?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-sv-estonia-russia-border-closures?traffic_source=rss"
             },
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/11/30/indonesias-prabowo-claims-former-police-chief-wanted-to-kill-him?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/1/french-athletes-face-charges-over-trespassing-on-chilean-geoglyph-site?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Pakistan's first astronaut returns to Earth",
-          "body": "Pakistan's first astronaut, Sajid Ali, returns to Earth after a historic space mission, marking a significant milestone in the country's space program. This event could boost national pride and inspire future space exploration efforts.",
-          "whyItMatters": "The return of the first Pakistani astronaut highlights the country's progress in space technology and could encourage further investment in scientific and technological development.",
+          "title": "US Issues Rare Warning Over Risks of Doing Business in China",
+          "body": "The US has issued a rare warning about the risks of doing business in China, citing concerns over intellectual property theft and supply chain vulnerabilities. The warning comes as the US continues to monitor China's economic and technological activities, reflecting broader geopolitical tensions.",
+          "whyItMatters": "The US warning highlights the complex economic and geopolitical dynamics between the two countries, affecting global trade and investment.",
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission?traffic_source=rss"
+              "name": "BBC Business",
+              "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Nvidia's Jensen Huang faces congressional questions",
-          "body": "Nvidia's CEO, Jensen Huang, is set to appear before Congress, where he will address concerns about the company's future and technological advancements. This event could influence public perception of tech companies and their role in the global economy.",
-          "whyItMatters": "The congressional appearance may shape public opinion on tech innovation and corporate responsibility, impacting investor confidence and industry trends.",
+          "title": "Nvidia's Rise as an AI Giant",
+          "body": "Nvidia, a leading gaming chip maker, has become a major player in the AI industry, with its GPUs powering many of the world's largest AI models. The company's success is attributed to its innovative technology and strategic investments in AI research and development.",
+          "whyItMatters": "Nvidia's transformation into an AI giant underscores the growing importance of semiconductor technology in the evolving AI landscape.",
           "sources": [
+            {
+              "name": "BBC Business",
+              "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss"
+            },
             {
               "name": "BBC Business",
               "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
@@ -152,7 +140,7 @@
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-11-30T08:44:35.540Z"
+      "updatedAt": "2026-12-01T02:39:09.691Z"
     }
   }
 }
