@@ -1,146 +1,166 @@
 {
-  "generatedAt": "2026-12-04T13:55:30.457Z",
+  "generatedAt": "2026-12-04T23:21:52.539Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
-      "kicker": "Global Brief",
-      "summary": "Today's lens covers a mix of geopolitical events, technological developments, and cultural dynamics, highlighting key developments that could impact students globally.",
+      "kicker": "Global News",
+      "summary": "Today's lens covers a mix of international events, including a tragic incident in Tunisia, a legal development involving John Bolton, a cultural impact in India, and geopolitical tensions in Europe.",
       "stories": [
         {
-          "title": "Russian Nuclear Centre Explosion Claims",
-          "body": "Five individuals were killed in an explosives accident at a Russian nuclear facility, according to BBC World. The incident occurred in the early morning of December 4, 2026. The exact nature of the explosion and its impact on the facility remain under investigation. This event underscores the ongoing risks associated with nuclear infrastructure and the need for stringent safety protocols.",
-          "whyItMatters": "The incident highlights the potential risks of nuclear facilities and the importance of safety measures in high-risk locations.",
+          "title": "Tragic incident in Tunisia",
+          "body": "Four children among 23 migrants were found dead after a boat sank off Tunisia. The incident highlights the risks faced by migrants seeking refuge in Europe. The exact cause of the accident remains unclear, but it underscores the dangers of maritime travel.",
+          "whyItMatters": "The incident raises awareness about the risks of migration and the need for safer transportation methods.",
           "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "John Bolton's legal consequences",
+          "body": "Ex-Trump adviser John Bolton was sentenced to six months in prison for mishandling classified material. This marks a significant legal outcome for a former high-ranking official, highlighting the consequences of improper handling of sensitive information.",
+          "whyItMatters": "The case underscores the importance of ethical conduct in public service and the legal repercussions of misconduct.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss"
+            },
             {
               "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Tech Giants Warn on Encryption Tech",
-          "body": "Tech giants have issued a warning about the potential misuse of encryption technology, emphasizing the need for responsible development and usage. Al Jazeera reports that the issue is gaining attention as concerns about data privacy and security grow. The warning reflects the broader debate around the balance between technological advancement and security concerns.",
-          "whyItMatters": "The debate over encryption technology highlights the tension between innovation and security, which is critical for understanding global technological trends and their implications.",
+          "title": "Gukesh Dommaraju's impact on Indian chess",
+          "body": "Indian chess prodigy Gukesh Dommaraju is inspiring a new generation of chess players in India. His success highlights the growing interest in chess and the potential for young athletes to achieve international recognition.",
+          "whyItMatters": "Gukesh's achievements demonstrate the power of talent and the importance of supporting young athletes in their pursuit of excellence.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "title": "Shia Scholar's Call for Reform in Baghdad",
-          "body": "A large crowd gathered in Baghdad to respond to a call from Shia scholar Sadr for reform in the Islamic State. Al Jazeera reports that the event was marked by a sense of unity and hope for a more just and equitable society. The gathering reflects the ongoing efforts to address social and political issues in the region.",
-          "whyItMatters": "The event underscores the importance of dialogue and reform in addressing social and political challenges, which is relevant for understanding the dynamics of regional stability and governance.",
-          "sources": [
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss"
+            },
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/4/huge-crowd-answers-leader-sadrs-call-to-pray-for-reform-in-baghdad?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/4/daughter-of-uzbekistans-president-elected-governing-party-leader?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-04T13:55:30.457Z"
+      "updatedAt": "2026-12-04T23:21:52.539Z"
     },
     "science": {
-      "kicker": "Science & Nature",
-      "summary": "Today's lens covers recent scientific advancements, environmental events, and research findings impacting the academic and scientific communities.",
+      "kicker": "Science & Technology",
+      "summary": "Today's lens covers scientific advancements, environmental concerns, and technological developments impacting global research and policy.",
       "stories": [
         {
-          "title": "Nepal Flood Survivor's Experience",
-          "body": "A flood survivor in Nepal recalls the challenges of returning home, highlighting the human impact of natural disasters. The incident underscores the need for improved disaster preparedness and resilience in vulnerable regions.",
-          "whyItMatters": "Personal stories like this emphasize the importance of humanitarian efforts and climate resilience in global contexts.",
+          "title": "Glucosamine Linked to Faster Alzheimer’s Progression",
+          "body": "A study from ScienceDaily found that glucosamine, a popular joint pain supplement, may accelerate the progression of Alzheimer’s disease. The findings raise concerns about the safety of widely used supplements and the potential risks to public health.",
+          "whyItMatters": "This research highlights the need for caution when using supplements and underscores the importance of further studies on their long-term effects.",
           "sources": [
             {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss"
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm"
             },
-            {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/videos/cm2d975e95wgo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "Dolphin Sightings Rise Off Scotland's Coast",
-          "body": "Record numbers of dolphins have been observed off the west coast of Scotland, indicating potential changes in marine ecosystems. This event raises questions about biodiversity and the effects of human activity on coastal environments.",
-          "whyItMatters": "Increased dolphin sightings may reflect broader ecological shifts, offering insights into marine conservation and environmental health.",
-          "sources": [
-            {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "Scientists Discover Bone-Building Mechanism for Osteoporosis",
-          "body": "Researchers have identified a new switch that regulates bone formation, offering potential treatments for osteoporosis. This discovery could revolutionize bone health research and therapeutic approaches.",
-          "whyItMatters": "Advancements in understanding bone biology may lead to new medical treatments, improving quality of life for millions affected by bone-related diseases.",
-          "sources": [
             {
               "name": "ScienceDaily",
               "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm"
             }
           ]
+        },
+        {
+          "title": "Fish from the 1800s Still Swimming in an American River",
+          "body": "Scientists have discovered that fish species from the 1800s have successfully returned to an American river, demonstrating the resilience of ecosystems and the potential for species to recover from historical environmental changes.",
+          "whyItMatters": "This discovery provides insight into the potential for ecological restoration and the importance of preserving historical biodiversity.",
+          "sources": [
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm"
+            },
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm"
+            }
+          ]
+        },
+        {
+          "title": "Dolphin Sightings Hit Record Levels Off West Coast of Scotland",
+          "body": "BBC Science reports that dolphin sightings have increased significantly off the west coast of Scotland, indicating a possible recovery of marine ecosystems and the return of species to areas once thought to be uninhabitable.",
+          "whyItMatters": "This trend reflects broader ecological recovery and the importance of monitoring marine life for conservation efforts.",
+          "sources": [
+            {
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
+            }
+          ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-04T13:55:30.457Z"
+      "updatedAt": "2026-12-04T23:21:52.539Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "The economic landscape is shaped by technological advancements, geopolitical tensions, and financial market fluctuations, with key events impacting global markets and public discourse.",
+      "summary": "Today's lens covers economic developments, including a drop in US jobs, a share market slide due to AI concerns, and a shift in political figures.",
       "stories": [
         {
-          "title": "Tech giants sound alarm over encryption tech",
-          "body": "Tech giants have raised concerns over the use of encryption technologies, highlighting potential risks to data security and privacy. The issue has sparked discussions about the balance between technological innovation and regulatory oversight.",
-          "whyItMatters": "The debate over encryption technologies underscores the tension between privacy rights and national security interests.",
+          "title": "Boat Sinks Off Tunisia, Four Children Dead",
+          "body": "A boat carrying 23 migrants sank off Tunisia, resulting in the death of four children. The incident highlights ongoing challenges in maritime safety and human trafficking in the region.",
+          "whyItMatters": "This event underscores the risks associated with maritime travel and the need for improved safety measures in international crossings.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss"
             },
             {
-              "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Bitcoin hits two-year low over AI encryption fears",
-          "body": "Bitcoin experienced a two-year low as fears over AI encryption technologies led to a decline in investor confidence. The market reaction reflects broader concerns about the impact of emerging technologies on financial systems.",
-          "whyItMatters": "The decline in Bitcoin highlights the volatility of financial markets in response to technological and geopolitical developments.",
+          "title": "Nvidia Shares Drop, US Markets Slide",
+          "body": "Nvidia shares fell sharply, and US markets declined due to concerns about the impact of artificial intelligence on the economy. This reflects broader fears about the future of technology and its economic implications.",
+          "whyItMatters": "The market reaction highlights the growing influence of AI on global economies and the potential for significant financial volatility in tech sectors.",
           "sources": [
             {
               "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
             },
             {
               "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "OECD upgrades UK growth outlook but says inflation risks remain",
-          "body": "The OECD has upgraded its growth outlook for the UK, citing improved economic conditions, but has warned of persistent inflation risks. This reflects the ongoing challenges of balancing economic growth with inflation control.",
-          "whyItMatters": "The OECD's assessment underscores the complexities of economic policy in a volatile global environment.",
+          "title": "US Jobs Fall, Fed Prepares for Rate Decision",
+          "body": "US employment dropped by 6,000 in November, prompting concerns about economic growth. The Federal Reserve is set to decide on interest rates, which could influence inflation and economic stability.",
+          "whyItMatters": "A decline in jobs can affect consumer confidence and economic growth, making the Fed's rate decision a critical factor for investors and policymakers.",
           "sources": [
+            {
+              "name": "BBC Business",
+              "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+            },
             {
               "name": "BBC Business",
               "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-04T13:55:30.457Z"
+      "updatedAt": "2026-12-04T23:21:52.539Z"
     }
   }
 }
