@@ -1,69 +1,65 @@
 {
-  "generatedAt": "2026-12-04T23:21:52.539Z",
+  "generatedAt": "2026-12-05T08:04:21.505Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
-      "kicker": "Global News",
-      "summary": "Today's lens covers a mix of international events, including a tragic incident in Tunisia, a legal development involving John Bolton, a cultural impact in India, and geopolitical tensions in Europe.",
+      "kicker": "Global Brief",
+      "summary": "Today's lens covers a mix of global events, including a fire in a US warehouse, a political appointment, a sports victory, and reports on regional conflicts and social issues.",
       "stories": [
         {
-          "title": "Tragic incident in Tunisia",
-          "body": "Four children among 23 migrants were found dead after a boat sank off Tunisia. The incident highlights the risks faced by migrants seeking refuge in Europe. The exact cause of the accident remains unclear, but it underscores the dangers of maritime travel.",
-          "whyItMatters": "The incident raises awareness about the risks of migration and the need for safer transportation methods.",
+          "title": "US warehouse fire causes concern",
+          "body": "A massive fire engulfed a warehouse in St. Louis, USA, on December 5, 2026. The incident, reported by Al Jazeera, has raised concerns about potential safety risks and economic impacts. The fire, which destroyed significant portions of the building, is under investigation for causes and extent of damage.",
+          "whyItMatters": "The incident highlights the importance of fire safety and economic stability in urban centers.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-st-louis-warehouse-in-us?traffic_source=rss"
             },
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss"
+              "url": "https://www.aljazeera.com/sports/2026/12/5/wembanyama-san-antonio-spurs-lebron-philadelphia-76ers-nba-cup-quarterfinals?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "John Bolton's legal consequences",
-          "body": "Ex-Trump adviser John Bolton was sentenced to six months in prison for mishandling classified material. This marks a significant legal outcome for a former high-ranking official, highlighting the consequences of improper handling of sensitive information.",
-          "whyItMatters": "The case underscores the importance of ethical conduct in public service and the legal repercussions of misconduct.",
+          "title": "Trump names new White House press secretary",
+          "body": "President Trump has appointed Mike Waltz, the UN ambassador, as the new White House press secretary. This move has sparked discussions about the role of foreign officials in domestic government operations and the potential for increased diplomatic engagement.",
+          "whyItMatters": "The appointment reflects ongoing dynamics in U.S. government staffing and international relations.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss"
             },
             {
               "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Gukesh Dommaraju's impact on Indian chess",
-          "body": "Indian chess prodigy Gukesh Dommaraju is inspiring a new generation of chess players in India. His success highlights the growing interest in chess and the potential for young athletes to achieve international recognition.",
-          "whyItMatters": "Gukesh's achievements demonstrate the power of talent and the importance of supporting young athletes in their pursuit of excellence.",
+          "title": "NBA team wins crucial game",
+          "body": "The San Antonio Spurs defeated the Philadelphia 76ers in a crucial game of the NBA Cup semifinals, showcasing the team's resilience and skill. The victory highlights the competitive nature of professional basketball and the importance of consistent performance in high-stakes games.",
+          "whyItMatters": "The win underscores the role of sports in fostering community spirit and the impact of individual performances on team success.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/4/daughter-of-uzbekistans-president-elected-governing-party-leader?traffic_source=rss"
+              "url": "https://www.aljazeera.com/sports/2026/12/5/wembanyama-san-antonio-spurs-lebron-philadelphia-76ers-nba-cup-quarterfinals?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-04T23:21:52.539Z"
+      "updatedAt": "2026-12-05T08:04:21.505Z"
     },
     "science": {
       "kicker": "Science & Technology",
-      "summary": "Today's lens covers scientific advancements, environmental concerns, and technological developments impacting global research and policy.",
+      "summary": "Today's lens covers scientific discoveries, environmental events, and technological advancements impacting global academia and research.",
       "stories": [
         {
           "title": "Glucosamine Linked to Faster Alzheimer’s Progression",
-          "body": "A study from ScienceDaily found that glucosamine, a popular joint pain supplement, may accelerate the progression of Alzheimer’s disease. The findings raise concerns about the safety of widely used supplements and the potential risks to public health.",
-          "whyItMatters": "This research highlights the need for caution when using supplements and underscores the importance of further studies on their long-term effects.",
+          "body": "A study published in ScienceDaily found that glucosamine, a popular joint pain supplement, may accelerate the progression of Alzheimer’s disease. The findings raise concerns about the long-term health implications of widely used supplements.",
+          "whyItMatters": "The potential link between common supplements and neurodegenerative diseases highlights the need for caution in supplement use and further research into their health impacts.",
           "sources": [
             {
               "name": "ScienceDaily",
@@ -76,9 +72,9 @@
           ]
         },
         {
-          "title": "Fish from the 1800s Still Swimming in an American River",
-          "body": "Scientists have discovered that fish species from the 1800s have successfully returned to an American river, demonstrating the resilience of ecosystems and the potential for species to recover from historical environmental changes.",
-          "whyItMatters": "This discovery provides insight into the potential for ecological restoration and the importance of preserving historical biodiversity.",
+          "title": "Fish from 1800s Still Swimming in American River",
+          "body": "Scientists have discovered that fish species from the 1800s have successfully returned to an American river, indicating the river's ecological health and the resilience of aquatic life. This discovery offers insights into historical biodiversity and environmental recovery.",
+          "whyItMatters": "The presence of ancient fish species in modern rivers underscores the importance of conservation efforts and the role of natural ecosystems in preserving biodiversity.",
           "sources": [
             {
               "name": "ScienceDaily",
@@ -86,81 +82,69 @@
             },
             {
               "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm"
+              "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm"
             }
           ]
         },
         {
-          "title": "Dolphin Sightings Hit Record Levels Off West Coast of Scotland",
-          "body": "BBC Science reports that dolphin sightings have increased significantly off the west coast of Scotland, indicating a possible recovery of marine ecosystems and the return of species to areas once thought to be uninhabitable.",
-          "whyItMatters": "This trend reflects broader ecological recovery and the importance of monitoring marine life for conservation efforts.",
+          "title": "Flood Survivor Recalls 'I Can't Go Home'",
+          "body": "A Nepalese flood survivor reflects on the trauma of losing home and the ongoing challenges of recovery. The story highlights the human impact of natural disasters and the resilience of communities in the face of adversity.",
+          "whyItMatters": "Personal accounts from disaster survivors emphasize the need for disaster preparedness, community support, and long-term recovery strategies in vulnerable regions.",
           "sources": [
             {
               "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss"
             },
             {
-              "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/videos/cm2d975e95wgo?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-04T23:21:52.539Z"
+      "updatedAt": "2026-12-05T08:04:21.505Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Today's lens covers economic developments, including a drop in US jobs, a share market slide due to AI concerns, and a shift in political figures.",
+      "summary": "Today's lens covers a mix of economic news, including a warehouse fire, AI market concerns, job data, and UK growth outlook.",
       "stories": [
         {
-          "title": "Boat Sinks Off Tunisia, Four Children Dead",
-          "body": "A boat carrying 23 migrants sank off Tunisia, resulting in the death of four children. The incident highlights ongoing challenges in maritime safety and human trafficking in the region.",
-          "whyItMatters": "This event underscores the risks associated with maritime travel and the need for improved safety measures in international crossings.",
+          "title": "Warehouse fire in St. Louis",
+          "body": "A massive fire engulfed a warehouse in St. Louis, USA, on December 5, 2026. The incident resulted in no reported injuries, but it raised concerns about potential economic impacts on local businesses and supply chains. The fire occurred in a commercial area, highlighting the vulnerability of infrastructure in urban centers.",
+          "whyItMatters": "The incident underscores the risks of urban infrastructure and the importance of fire safety measures in densely populated areas.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-st-louis-warehouse-in-us?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Nvidia Shares Drop, US Markets Slide",
-          "body": "Nvidia shares fell sharply, and US markets declined due to concerns about the impact of artificial intelligence on the economy. This reflects broader fears about the future of technology and its economic implications.",
-          "whyItMatters": "The market reaction highlights the growing influence of AI on global economies and the potential for significant financial volatility in tech sectors.",
+          "title": "Nvidia shares tumble amid AI concerns",
+          "body": "Nvidia shares fell sharply on December 5, 2026, as concerns about the impact of artificial intelligence on the tech industry grew. The stock dropped due to fears about AI-driven market trends and potential regulatory changes. The decline reflected uncertainty in the AI sector and investor sentiment toward tech stocks.",
+          "whyItMatters": "The stock market reaction highlights the volatility of AI-related investments and the need for careful analysis of emerging technologies.",
           "sources": [
             {
               "name": "BBC Business",
               "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "US Jobs Fall, Fed Prepares for Rate Decision",
-          "body": "US employment dropped by 6,000 in November, prompting concerns about economic growth. The Federal Reserve is set to decide on interest rates, which could influence inflation and economic stability.",
-          "whyItMatters": "A decline in jobs can affect consumer confidence and economic growth, making the Fed's rate decision a critical factor for investors and policymakers.",
+          "title": "US jobs fall in November, Fed to decide rates",
+          "body": "The US reported a surprise 6,000 job loss in November, which weighed on consumer confidence and economic growth. The data came as the Federal Reserve prepared to decide on interest rate changes, raising concerns about potential economic slowdowns and the impact on employment and consumer spending.",
+          "whyItMatters": "The job data highlights the sensitivity of the US economy to employment trends and the importance of central bank decisions in shaping economic outcomes.",
           "sources": [
             {
               "name": "BBC Business",
               "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-04T23:21:52.539Z"
+      "updatedAt": "2026-12-05T08:04:21.505Z"
     }
   }
 }
