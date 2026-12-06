@@ -1,110 +1,121 @@
 {
-  "generatedAt": "2026-12-05T17:19:12.010Z",
+  "generatedAt": "2026-12-06T01:47:34.139Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
-      "kicker": "Geopolitics",
-      "summary": "Today's lens covers a mix of global events, including attacks, political developments, and technological concerns, highlighting the complex interplay of international relations and emerging technologies.",
+      "kicker": "Global Brief",
+      "summary": "Today's lens covers geopolitical developments, natural disasters, and international legal matters, highlighting the complex interplay of global events and their potential impacts on students.",
       "stories": [
         {
-          "title": "Militant Attack on Pakistan Mine",
-          "body": "Three foreigners were killed in a militant attack on a mine in Pakistan. The incident highlights ongoing tensions in the region, with reports of violent clashes and militant activities affecting civilian populations.",
-          "whyItMatters": "The attack underscores the risks faced by civilians in conflict zones and the potential for violence to escalate in the region.",
+          "title": "France to slash Russian tourist visas by half in 2027",
+          "body": "France plans to reduce the number of Russian tourist visas issued by half in 2027, citing concerns over security and economic impact. The decision comes as tensions between Russia and Western countries persist, with the European Union seeking to balance trade and security interests. This move could affect travel patterns and economic relations between the two regions.",
+          "whyItMatters": "The policy shift may influence international travel and trade dynamics, reflecting broader geopolitical tensions.",
           "sources": [
             {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Venezuelan Opposition Leader's Convoy Attacked",
-          "body": "A convoy carrying Venezuelan opposition leader Leopoldo López was attacked with stones, raising concerns about the stability of the country and the safety of political figures in the region.",
-          "whyItMatters": "The attack reflects the challenges faced by political leaders in conflict zones and the potential for violence to disrupt political processes.",
+          "title": "New Yorkers march to honour Chinese chef killed in subway attack",
+          "body": "In New York, residents gathered to commemorate a Chinese chef who was killed in a subway attack. The event highlighted the impact of violence on communities and the importance of cultural representation. The march underscored the role of local activism in addressing social issues and promoting unity.",
+          "whyItMatters": "The event reflects the ongoing challenges of violence and the power of collective action in fostering community resilience.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Nigeria Village Attacks Result in Fatalities",
-          "body": "At least 30 people were killed in village attacks in central Nigeria, marking a significant escalation in regional conflicts and highlighting the ongoing instability in the region.",
-          "whyItMatters": "The attacks underscore the risks of violence in conflict zones and the potential for further instability in the region.",
+          "title": "Cars swept away as floods devastate Portugal’s Azores",
+          "body": "Floods have caused widespread destruction in Portugal’s Azores islands, with cars being swept away in some areas. The disaster highlights the vulnerability of coastal regions to climate-related events. The situation underscores the need for improved disaster preparedness and infrastructure resilience in vulnerable areas.",
+          "whyItMatters": "The flood crisis emphasizes the importance of climate resilience and the need for coordinated disaster response strategies in affected regions.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-05T17:19:12.010Z"
+      "updatedAt": "2026-12-06T01:47:34.139Z"
     },
     "science": {
-      "kicker": "Science & Technology",
-      "summary": "Today's lens covers climate impacts, scientific breakthroughs, and wildlife observations, highlighting both global challenges and recent advancements.",
+      "kicker": "Science & Nature",
+      "summary": "Today's lens covers a mix of scientific discoveries, environmental events, and technological advancements.",
       "stories": [
         {
-          "title": "El Niño's Impact on Global Weather Patterns",
-          "body": "El Niño is intensifying weather extremes worldwide, from floods to wildfires, as climate systems respond to its unusual warming. The BBC Science reports that these events are becoming more frequent and severe, affecting ecosystems and human livelihoods globally.",
-          "whyItMatters": "Understanding El Niño's increasing impact is crucial for predicting future climate risks and developing adaptive strategies for vulnerable regions.",
+          "title": "Celestial Events in Winter",
+          "body": "This winter, the BBC Science team highlights five celestial events: a solar eclipse, a meteor shower, and two planetary alignments. These events offer opportunities for public observation and scientific study.",
+          "whyItMatters": "Understanding celestial events can enhance public engagement with astronomy and provide insights into planetary motion.",
           "sources": [
             {
               "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss"
             },
             {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss"
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm"
             }
           ]
         },
         {
-          "title": "AI Breakthrough in Solving the Poincaré Conjecture",
-          "body": "OpenAI announced a major scientific achievement, solving the Poincaré conjecture using artificial intelligence. This marks a significant milestone in mathematics, demonstrating the potential of AI to tackle complex theoretical problems.",
-          "whyItMatters": "This breakthrough highlights the growing role of AI in advancing mathematical and scientific research, offering new insights into geometric theories.",
+          "title": "New Insights into Knee Arthritis Pain",
+          "body": "A study involving nearly 10,000 patients reveals that certain treatments may be more effective for knee arthritis pain than previously thought. The research provides potential new options for managing chronic pain conditions.",
+          "whyItMatters": "This finding could lead to improved treatment strategies for patients suffering from chronic joint pain.",
+          "sources": [
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm"
+            }
+          ]
+        },
+        {
+          "title": "AI Breakthrough in Mathematics",
+          "body": "OpenAI reports a significant mathematical breakthrough, solving the Poincaré conjecture using artificial intelligence. This marks a major advancement in the field of topology and computational mathematics.",
+          "whyItMatters": "This achievement demonstrates the potential of AI to solve complex mathematical problems that have long eluded human researchers.",
           "sources": [
             {
               "name": "Nature",
               "url": "https://www.nature.com/articles/d41586-026-03994-0"
-            },
-            {
-              "name": "Nature",
-              "url": "https://www.nature.com/articles/s41586-026-11503-6"
-            }
-          ]
-        },
-        {
-          "title": "New Discovery About Bone-Building Mechanisms",
-          "body": "Scientists identified a hidden switch that regulates bone formation, offering potential treatments for osteoporosis. This discovery could revolutionize approaches to bone health and disease prevention.",
-          "whyItMatters": "Understanding bone-building mechanisms may lead to new therapies for osteoporosis and other bone-related conditions, improving quality of life for millions.",
-          "sources": [
-            {
-              "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm"
-            },
-            {
-              "name": "Nature",
-              "url": "https://www.nature.com/articles/d41586-026-03915-1"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-05T17:19:12.010Z"
+      "updatedAt": "2026-12-06T01:47:34.139Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Today's lens covers economic developments, including market reactions to AI concerns, job market data, and geopolitical tensions.",
+      "summary": "The lens covers economic developments, including potential changes in visa policies, market reactions to AI concerns, and employment data.",
       "stories": [
         {
+          "title": "France to slash Russian tourist visas by half in 2027",
+          "body": "France has announced plans to reduce the number of Russian tourist visas by half starting in 2027, citing concerns over the impact of Russian tourism on the local economy. The decision is expected to affect thousands of visitors and may influence travel trends in the coming years.",
+          "whyItMatters": "This policy shift could impact international tourism and economic relations between France and Russia.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss"
+            }
+          ]
+        },
+        {
           "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-          "body": "Nvidia shares fell sharply, with US markets declining as investors worried about the impact of artificial intelligence on economic growth. The stock dropped over 10% following reports of ongoing AI-related concerns, reflecting uncertainty in the technology sector.",
-          "whyItMatters": "The decline in stock prices highlights the volatility of AI-driven industries and the potential impact on global markets.",
+          "body": "Nvidia shares fell sharply, and US markets experienced a decline as concerns over the impact of artificial intelligence on global economies grew. Investors worried about the long-term effects of AI on industries and job markets.",
+          "whyItMatters": "The market reaction highlights the growing influence of AI on financial markets and the need for regulatory frameworks.",
           "sources": [
             {
               "name": "BBC Business",
@@ -114,29 +125,18 @@
         },
         {
           "title": "US jobs fall in November as Fed prepares for rate decision",
-          "body": "The US unemployment rate fell to 3.6% in November, but the number of jobs dropped by 6,000, prompting concerns about economic growth. The data came as the Federal Reserve prepared to decide on interest rates, adding to market uncertainty.",
-          "whyItMatters": "The job market data underscores the delicate balance between economic growth and inflation control, a key concern for policymakers and investors.",
+          "body": "The US unemployment rate fell to 3.6% in November, but the number of jobs fell by 6,000, prompting concerns about the economic impact of the upcoming Federal Reserve rate decision. The data underscores the volatility of the labor market.",
+          "whyItMatters": "The employment data highlights the challenges of maintaining economic stability in a rapidly changing global economy.",
           "sources": [
             {
               "name": "BBC Business",
               "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
             }
           ]
-        },
-        {
-          "title": "Al Jazeera reports violence in Nigeria",
-          "body": "Armed men killed at least 30 people in a violent attack in central Nigeria, raising concerns about ongoing conflict and security challenges in the region. The incident highlights the instability and risks faced by civilians in conflict zones.",
-          "whyItMatters": "The violence in Nigeria underscores the broader geopolitical tensions and the impact of conflict on regional stability and economic development.",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss"
-            }
-          ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-05T17:19:12.010Z"
+      "updatedAt": "2026-12-06T01:47:34.139Z"
     }
   }
 }
