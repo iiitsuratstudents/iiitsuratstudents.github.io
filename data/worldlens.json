@@ -1,57 +1,61 @@
 {
-  "generatedAt": "2026-12-06T13:43:56.060Z",
+  "generatedAt": "2026-12-06T22:50:58.833Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
-      "kicker": "Global Brief",
-      "summary": "Today's lens covers a mix of regional and international events, including a shark attack, protests, military actions, and global health concerns.",
+      "kicker": "Geopolitics",
+      "summary": "Multiple global events are unfolding, including political developments in Qatar, Brazil, and France, as well as humanitarian crises in Ecuador and a significant military event in Gaza.",
       "stories": [
         {
-          "title": "Shark Attack in Eastern Australia",
-          "body": "A surfer died in a shark attack in eastern Australia, highlighting the ongoing risks of wildlife encounters. The incident occurred on December 6, 2026, and is reported by BBC World. The attack underscores the unpredictability of natural events and the need for safety measures in coastal areas.",
-          "whyItMatters": "This incident serves as a reminder of the potential dangers of wildlife interactions and the importance of safety protocols in coastal regions.",
-          "sources": [
-            {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "Hamas Commander Killed in Gaza",
-          "body": "Israel killed the fifth Hamas military chief in a strike in Gaza, marking a significant development in the ongoing conflict. The event is reported by BBC World, and it highlights the complex dynamics of the conflict and the shifting power balances in the region.",
-          "whyItMatters": "This event reflects the volatile nature of the Gaza conflict and the potential for military actions to reshape the regional power structure.",
-          "sources": [
-            {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "WHO Warns of Ebola Contamination Risk in DRC",
-          "body": "The World Health Organization (WHO) warned that violence in the Democratic Republic of Congo (DRC) is making it nearly impossible to contain Ebola. The warning comes amid ongoing instability and conflict in the region, which has contributed to the spread of the virus.",
-          "whyItMatters": "This warning highlights the challenges of managing public health crises in conflict-affected areas and the need for coordinated international efforts to control the spread of infectious diseases.",
+          "title": "Qatar PM Emphasizes Regional Security",
+          "body": "Qatar's Prime Minister emphasized that regional security must be built from within the Middle East, reflecting a shift in regional strategy. The statement comes as tensions persist over issues like the Palestinian conflict and geopolitical rivalries. This highlights the growing importance of domestic stability in regional security discussions.",
+          "whyItMatters": "The emphasis on regional security underscores the role of domestic stability in shaping regional dynamics, which is crucial for understanding geopolitical shifts.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-praises-trumps-willingness-to-engage-with-adversaries?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "Brazil Supreme Court Halts Bolsonaro's Prison Sentence",
+          "body": "Brazil's Supreme Court ruled in favor of a law that could reduce Bolsonaro's prison sentence, signaling a potential shift in judicial influence. This development is significant for understanding the balance of power between the executive and judicial branches in the country.",
+          "whyItMatters": "The ruling reflects the judiciary's role in shaping political outcomes, which is a key aspect of democratic governance and legal systems in the region.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "Gambia's Barrow Re-elected for Third Term",
+          "body": "Gambia's incumbent President Barrow was re-elected for a third term, marking a continuation of his political career. This event highlights the stability of the country's political landscape and the influence of long-term political figures in regional governance.",
+          "whyItMatters": "The re-election of a political leader underscores the importance of political continuity in maintaining stability, which is vital for understanding the dynamics of regional governance.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-06T13:43:56.060Z"
+      "updatedAt": "2026-12-06T22:50:58.833Z"
     },
     "science": {
-      "kicker": "Science & Nature",
-      "summary": "Today's lens highlights advancements in science, climate, and technology, with focus on breakthroughs, weather patterns, and global events.",
+      "kicker": "Science & Technology",
+      "summary": "Today's lens covers a mix of scientific advancements, weather patterns, and technological breakthroughs impacting global research and daily life.",
       "stories": [
         {
           "title": "Celestial Events in Winter",
-          "body": "This winter, the BBC Science team highlights five celestial events: a meteor shower, a solar eclipse, and two planetary alignments. These events offer opportunities for public observation and scientific study.",
-          "whyItMatters": "Understanding celestial events can enhance public engagement with astronomy and provide insights into planetary motion and space science.",
+          "body": "This winter, the BBC Science team highlights five celestial events: a meteor shower, a solar eclipse, and two planetary alignments. These events offer opportunities for public observation and scientific study, providing insights into solar and planetary dynamics.",
+          "whyItMatters": "Understanding celestial events can enhance public engagement with astronomy and improve predictive models for space weather.",
           "sources": [
             {
               "name": "BBC Science",
@@ -65,8 +69,8 @@
         },
         {
           "title": "Nuclear Fusion Breakthrough",
-          "body": "A recent breakthrough in nuclear fusion research could lead to new energy sources. Scientists have made progress in harnessing the power of the Sun on Earth, a major step toward sustainable energy solutions.",
-          "whyItMatters": "Advancements in nuclear fusion could revolutionize energy production, offering clean and limitless power sources for the future.",
+          "body": "A recent scientific breakthrough in nuclear fusion could revolutionize energy production. Researchers have made progress in harnessing the power of the Sun on Earth, offering potential solutions to global energy crises.",
+          "whyItMatters": "This development could lead to cleaner, sustainable energy sources, addressing climate change and energy security challenges.",
           "sources": [
             {
               "name": "ScienceDaily",
@@ -75,64 +79,64 @@
           ]
         },
         {
-          "title": "Alzheimer’s and Joint Pain Supplements",
-          "body": "A study reveals that glucosamine, a popular joint pain supplement, may be linked to faster progression of Alzheimer’s disease. This finding raises questions about the safety and efficacy of commonly used medications.",
-          "whyItMatters": "Understanding the potential risks of popular supplements can inform public health decisions and guide medical research.",
+          "title": "Stem-Cell Treatments for Heart Failure",
+          "body": "New stem-cell treatments show promise in treating heart failure, offering hope for patients with limited therapeutic options. These treatments could significantly improve outcomes and reduce mortality rates in the future.",
+          "whyItMatters": "Advancements in regenerative medicine could transform healthcare, providing innovative solutions for chronic and degenerative conditions.",
           "sources": [
             {
-              "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm"
-            },
-            {
-              "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm"
+              "name": "Nature",
+              "url": "https://www.nature.com/articles/d41586-026-03930-2"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-06T13:43:56.060Z"
+      "updatedAt": "2026-12-06T22:50:58.833Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Today's lens covers a mix of economic developments, including political statements, international conflicts, and business news.",
+      "summary": "Three key developments in the economic sphere: Qatar's Prime Minister emphasizes regional security, Brazil's Supreme Court upholds a law, and a British man's release from prison.",
       "stories": [
         {
-          "title": "Hezbollah explosives case sparks protests in Beirut",
-          "body": "Protests continue in Beirut over the Hezbollah explosives case, highlighting tensions in the region. The incident has led to widespread public unrest, with demonstrators calling for accountability and transparency. The situation reflects broader geopolitical tensions and the impact of local conflicts on regional stability.",
-          "whyItMatters": "The ongoing protests underscore the complex interplay between political disputes and public sentiment, emphasizing the need for dialogue and accountability in conflict zones.",
+          "title": "Qatar PM stresses regional security",
+          "body": "Qatar's Prime Minister emphasized that Middle East security must come from within the region, highlighting the need for regional cooperation and stability. This statement comes amid ongoing tensions and conflicts in the region, which could impact economic ties and security dynamics.",
+          "whyItMatters": "The emphasis on regional security may influence diplomatic and economic relations in the Middle East.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-praises-trumps-willingness-to-engage-with-adversaries?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Israel kills fifth Hamas commander, highlighting Gaza ceasefire trap",
-          "body": "Israel kills its fifth Hamas commander, marking a significant development in the ongoing conflict in Gaza. The action is seen as a potential step toward a ceasefire, though the situation remains volatile. The conflict continues to impact regional stability and international relations.",
-          "whyItMatters": "The military action highlights the complexity of the Gaza conflict and the potential for peace talks, but the situation remains fraught with uncertainty and geopolitical risks.",
+          "title": "Brazil Supreme Court upholds prison sentence law",
+          "body": "Brazil's Supreme Court ruled in favor of a law that could reduce President Bolsonaro's prison sentence, indicating potential legal and political shifts in the country. This decision may affect the political landscape and legal framework in Brazil.",
+          "whyItMatters": "The ruling could impact the legal and political environment in Brazil, influencing future policy and judicial decisions.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Greek PM praises Trump's decision to fund European security",
-          "body": "Greek Prime Minister Alexis Tsipras praised President Donald Trump's decision to ask Europe to fund its own security. The statement reflects a shift in European defense policy and the ongoing debate over security spending. The decision has sparked discussions about international cooperation and budget allocation.",
-          "whyItMatters": "The Greek Prime Minister's statement underscores the importance of international cooperation in addressing security challenges, but it also highlights the political and economic tensions within the European Union.",
+          "title": "British man freed after 18 years in Dubai prison",
+          "body": "Two British men were released after 18 years in Dubai prison, marking a significant legal and humanitarian victory. This development highlights the impact of international law and human rights considerations in the context of cross-border justice.",
+          "whyItMatters": "The release of British citizens from long-term imprisonment underscores the role of international law and the importance of justice in global contexts.",
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/greek-pm-trump-was-right-to-tell-europe-to-pay-for-own-security?traffic_source=rss"
+              "name": "BBC Business",
+              "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-06T13:43:56.060Z"
+      "updatedAt": "2026-12-06T22:50:58.833Z"
     }
   }
 }
