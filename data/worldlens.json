@@ -1,142 +1,138 @@
 {
-  "generatedAt": "2026-12-06T01:47:34.139Z",
+  "generatedAt": "2026-12-06T13:43:56.060Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
       "kicker": "Global Brief",
-      "summary": "Today's lens covers geopolitical developments, natural disasters, and international legal matters, highlighting the complex interplay of global events and their potential impacts on students.",
+      "summary": "Today's lens covers a mix of regional and international events, including a shark attack, protests, military actions, and global health concerns.",
       "stories": [
         {
-          "title": "France to slash Russian tourist visas by half in 2027",
-          "body": "France plans to reduce the number of Russian tourist visas issued by half in 2027, citing concerns over security and economic impact. The decision comes as tensions between Russia and Western countries persist, with the European Union seeking to balance trade and security interests. This move could affect travel patterns and economic relations between the two regions.",
-          "whyItMatters": "The policy shift may influence international travel and trade dynamics, reflecting broader geopolitical tensions.",
+          "title": "Shark Attack in Eastern Australia",
+          "body": "A surfer died in a shark attack in eastern Australia, highlighting the ongoing risks of wildlife encounters. The incident occurred on December 6, 2026, and is reported by BBC World. The attack underscores the unpredictability of natural events and the need for safety measures in coastal areas.",
+          "whyItMatters": "This incident serves as a reminder of the potential dangers of wildlife interactions and the importance of safety protocols in coastal regions.",
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss"
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "New Yorkers march to honour Chinese chef killed in subway attack",
-          "body": "In New York, residents gathered to commemorate a Chinese chef who was killed in a subway attack. The event highlighted the impact of violence on communities and the importance of cultural representation. The march underscored the role of local activism in addressing social issues and promoting unity.",
-          "whyItMatters": "The event reflects the ongoing challenges of violence and the power of collective action in fostering community resilience.",
+          "title": "Hamas Commander Killed in Gaza",
+          "body": "Israel killed the fifth Hamas military chief in a strike in Gaza, marking a significant development in the ongoing conflict. The event is reported by BBC World, and it highlights the complex dynamics of the conflict and the shifting power balances in the region.",
+          "whyItMatters": "This event reflects the volatile nature of the Gaza conflict and the potential for military actions to reshape the regional power structure.",
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss"
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Cars swept away as floods devastate Portugal’s Azores",
-          "body": "Floods have caused widespread destruction in Portugal’s Azores islands, with cars being swept away in some areas. The disaster highlights the vulnerability of coastal regions to climate-related events. The situation underscores the need for improved disaster preparedness and infrastructure resilience in vulnerable areas.",
-          "whyItMatters": "The flood crisis emphasizes the importance of climate resilience and the need for coordinated disaster response strategies in affected regions.",
+          "title": "WHO Warns of Ebola Contamination Risk in DRC",
+          "body": "The World Health Organization (WHO) warned that violence in the Democratic Republic of Congo (DRC) is making it nearly impossible to contain Ebola. The warning comes amid ongoing instability and conflict in the region, which has contributed to the spread of the virus.",
+          "whyItMatters": "This warning highlights the challenges of managing public health crises in conflict-affected areas and the need for coordinated international efforts to control the spread of infectious diseases.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-06T01:47:34.139Z"
+      "updatedAt": "2026-12-06T13:43:56.060Z"
     },
     "science": {
       "kicker": "Science & Nature",
-      "summary": "Today's lens covers a mix of scientific discoveries, environmental events, and technological advancements.",
+      "summary": "Today's lens highlights advancements in science, climate, and technology, with focus on breakthroughs, weather patterns, and global events.",
       "stories": [
         {
           "title": "Celestial Events in Winter",
-          "body": "This winter, the BBC Science team highlights five celestial events: a solar eclipse, a meteor shower, and two planetary alignments. These events offer opportunities for public observation and scientific study.",
-          "whyItMatters": "Understanding celestial events can enhance public engagement with astronomy and provide insights into planetary motion.",
+          "body": "This winter, the BBC Science team highlights five celestial events: a meteor shower, a solar eclipse, and two planetary alignments. These events offer opportunities for public observation and scientific study.",
+          "whyItMatters": "Understanding celestial events can enhance public engagement with astronomy and provide insights into planetary motion and space science.",
           "sources": [
             {
               "name": "BBC Science",
               "url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss"
             },
             {
-              "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm"
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "New Insights into Knee Arthritis Pain",
-          "body": "A study involving nearly 10,000 patients reveals that certain treatments may be more effective for knee arthritis pain than previously thought. The research provides potential new options for managing chronic pain conditions.",
-          "whyItMatters": "This finding could lead to improved treatment strategies for patients suffering from chronic joint pain.",
+          "title": "Nuclear Fusion Breakthrough",
+          "body": "A recent breakthrough in nuclear fusion research could lead to new energy sources. Scientists have made progress in harnessing the power of the Sun on Earth, a major step toward sustainable energy solutions.",
+          "whyItMatters": "Advancements in nuclear fusion could revolutionize energy production, offering clean and limitless power sources for the future.",
           "sources": [
             {
               "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm"
+              "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm"
             }
           ]
         },
         {
-          "title": "AI Breakthrough in Mathematics",
-          "body": "OpenAI reports a significant mathematical breakthrough, solving the Poincaré conjecture using artificial intelligence. This marks a major advancement in the field of topology and computational mathematics.",
-          "whyItMatters": "This achievement demonstrates the potential of AI to solve complex mathematical problems that have long eluded human researchers.",
+          "title": "Alzheimer’s and Joint Pain Supplements",
+          "body": "A study reveals that glucosamine, a popular joint pain supplement, may be linked to faster progression of Alzheimer’s disease. This finding raises questions about the safety and efficacy of commonly used medications.",
+          "whyItMatters": "Understanding the potential risks of popular supplements can inform public health decisions and guide medical research.",
           "sources": [
             {
-              "name": "Nature",
-              "url": "https://www.nature.com/articles/d41586-026-03994-0"
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm"
+            },
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-06T01:47:34.139Z"
+      "updatedAt": "2026-12-06T13:43:56.060Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "The lens covers economic developments, including potential changes in visa policies, market reactions to AI concerns, and employment data.",
+      "summary": "Today's lens covers a mix of economic developments, including political statements, international conflicts, and business news.",
       "stories": [
         {
-          "title": "France to slash Russian tourist visas by half in 2027",
-          "body": "France has announced plans to reduce the number of Russian tourist visas by half starting in 2027, citing concerns over the impact of Russian tourism on the local economy. The decision is expected to affect thousands of visitors and may influence travel trends in the coming years.",
-          "whyItMatters": "This policy shift could impact international tourism and economic relations between France and Russia.",
+          "title": "Hezbollah explosives case sparks protests in Beirut",
+          "body": "Protests continue in Beirut over the Hezbollah explosives case, highlighting tensions in the region. The incident has led to widespread public unrest, with demonstrators calling for accountability and transparency. The situation reflects broader geopolitical tensions and the impact of local conflicts on regional stability.",
+          "whyItMatters": "The ongoing protests underscore the complex interplay between political disputes and public sentiment, emphasizing the need for dialogue and accountability in conflict zones.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss"
+              "url": "https://www.aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-          "body": "Nvidia shares fell sharply, and US markets experienced a decline as concerns over the impact of artificial intelligence on global economies grew. Investors worried about the long-term effects of AI on industries and job markets.",
-          "whyItMatters": "The market reaction highlights the growing influence of AI on financial markets and the need for regulatory frameworks.",
+          "title": "Israel kills fifth Hamas commander, highlighting Gaza ceasefire trap",
+          "body": "Israel kills its fifth Hamas commander, marking a significant development in the ongoing conflict in Gaza. The action is seen as a potential step toward a ceasefire, though the situation remains volatile. The conflict continues to impact regional stability and international relations.",
+          "whyItMatters": "The military action highlights the complexity of the Gaza conflict and the potential for peace talks, but the situation remains fraught with uncertainty and geopolitical risks.",
           "sources": [
             {
-              "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "US jobs fall in November as Fed prepares for rate decision",
-          "body": "The US unemployment rate fell to 3.6% in November, but the number of jobs fell by 6,000, prompting concerns about the economic impact of the upcoming Federal Reserve rate decision. The data underscores the volatility of the labor market.",
-          "whyItMatters": "The employment data highlights the challenges of maintaining economic stability in a rapidly changing global economy.",
+          "title": "Greek PM praises Trump's decision to fund European security",
+          "body": "Greek Prime Minister Alexis Tsipras praised President Donald Trump's decision to ask Europe to fund its own security. The statement reflects a shift in European defense policy and the ongoing debate over security spending. The decision has sparked discussions about international cooperation and budget allocation.",
+          "whyItMatters": "The Greek Prime Minister's statement underscores the importance of international cooperation in addressing security challenges, but it also highlights the political and economic tensions within the European Union.",
           "sources": [
             {
-              "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/greek-pm-trump-was-right-to-tell-europe-to-pay-for-own-security?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-06T01:47:34.139Z"
+      "updatedAt": "2026-12-06T13:43:56.060Z"
     }
   }
 }
