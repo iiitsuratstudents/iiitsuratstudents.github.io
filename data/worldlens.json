@@ -1,150 +1,138 @@
 {
-  "generatedAt": "2026-12-09T01:58:00.766Z",
+  "generatedAt": "2026-12-09T18:04:21.849Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
       "kicker": "Global Brief",
-      "summary": "Today's lens covers a mix of sports, international conflict, and cultural events, highlighting key developments that could impact students' understanding of global dynamics.",
+      "summary": "Today's lens covers regional conflicts, technological developments, and international news, highlighting the interconnectedness of global events.",
       "stories": [
         {
-          "title": "PSG faces tough match after draw",
-          "body": "French football club Paris Saint-Germain (PSG) endured one of their 'worst matches' following a draw in a crucial league game. The match, which ended in a 1-1 tie, was described as a 'disaster' by fans and analysts. The loss left PSG in a precarious position in the league, with their manager, Luis Enrique, expressing disappointment. The match highlighted the challenges of maintaining competitiveness in a highly competitive league.",
-          "whyItMatters": "The match underscores the pressures faced by top-tier football clubs and the importance of strategic management in maintaining performance.",
+          "title": "Houthi attack on Riyadh skyscraper",
+          "body": "A Houthi projectile hit a Riyadh skyscraper, injuring at least 13 people. The attack occurred after a Saudi-led coalition strike on Yemen, raising concerns about regional instability and the impact of military actions on civilian populations.",
+          "whyItMatters": "The incident underscores the complex dynamics of conflict and its potential humanitarian consequences.",
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/sports/2026/12/9/psg-endure-one-of-their-worst-matches-says-luis-enrique-after-villa-draw?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/syria-lights-night-sky-with-joy-two-years-after-assad-overthrow?traffic_source=rss"
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Manchester United secure Champions League point",
-          "body": "Manchester United overcame a strong Leipzig onslaught to earn a crucial Champions League point. The win, which came in a tightly contested match, demonstrated the team's resilience and ability to perform under pressure. The victory was a significant morale booster for the squad and highlighted their potential to secure a top-four finish in the competition.",
-          "whyItMatters": "The win reflects the team's ability to adapt and perform in high-stakes matches, which is essential for their long-term success in European football.",
+          "title": "Child among two killed in Israeli drone attack",
+          "body": "A child was among two killed in an Israeli drone attack on a northern Gaza village. The attack occurred amid ongoing conflict in the region, highlighting the human cost of military operations.",
+          "whyItMatters": "The attack reflects the broader challenges of balancing military objectives with civilian safety in conflict zones.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/sports/2026/12/9/manchester-united-survive-leipzig-onslaught-to-earn-champions-league-point?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Syria's celebration after two years of peace",
-          "body": "Syria has celebrated the two-year anniversary of the end of the civil war, marking a significant milestone in the country's recovery. The celebrations, held in various cities, were marked by public gatherings, cultural events, and the re-establishment of some infrastructure. The event symbolized hope and the beginning of a new chapter for the Syrian people.",
-          "whyItMatters": "The celebration highlights the potential for peace and reconstruction in conflict-ridden regions, offering a glimpse into the future of the Syrian state.",
+          "title": "Civilians wounded in DRC strikes",
+          "body": "Civilians were wounded in strikes targeting a region in the Democratic Republic of Congo. The attacks occurred amid ongoing conflict in the region, raising concerns about the impact of military operations on civilian populations.",
+          "whyItMatters": "The incident highlights the challenges of conducting military operations in conflict zones and the potential for civilian casualties.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/syria-lights-night-sky-with-joy-two-years-after-assad-overthrow?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/civilians-wounded-in-strikes-on-eastern-drc?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-09T01:58:00.766Z"
+      "updatedAt": "2026-12-09T18:04:21.849Z"
     },
     "science": {
       "kicker": "Science & Technology",
-      "summary": "Today's lens covers scientific discoveries, environmental concerns, and technological advancements impacting students and researchers.",
+      "summary": "Today's lens covers advances in science, technology, and environmental research, including discoveries about human evolution, climate risks, and innovations in medicine and materials science.",
       "stories": [
         {
-          "title": "E.coli Levels in River Thames Raise Concerns",
-          "body": "A recent study found elevated E.coli levels in the River Thames, casting doubt on the effectiveness of its super sewer clean-up efforts. The findings highlight the ongoing challenges in managing water pollution and the need for more robust environmental monitoring.",
-          "whyItMatters": "The health of water bodies is critical for ecosystems and human populations, emphasizing the importance of effective pollution control and environmental stewardship.",
+          "title": "Elephant grave offers rare glimpse into life of early humans",
+          "body": "A newly discovered elephant grave in Africa provides a rare glimpse into the lives of early humans, revealing tools and evidence of butchery. The findings suggest that early humans may have hunted elephants for food, offering insights into their dietary habits and survival strategies.",
+          "whyItMatters": "This discovery could reshape our understanding of human evolution and early technological capabilities.",
           "sources": [
             {
               "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss"
             },
             {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss"
+              "name": "Nature",
+              "url": "https://www.nature.com/articles/d41586-026-04029-4"
             }
           ]
         },
         {
-          "title": "Tree-Growing Soap Resurgence Sparks Curiosity",
-          "body": "A new species of soap has been observed growing on trees, sparking interest in its ecological role and potential applications. This discovery underscores the complexity of natural ecosystems and the importance of biodiversity research.",
-          "whyItMatters": "Understanding natural phenomena can lead to innovations in sustainable practices and conservation efforts, highlighting the value of interdisciplinary scientific exploration.",
+          "title": "Breakthrough ‘metalens’ tech could transform medicine — and your phone",
+          "body": "A new type of lens, called a metalens, has been developed that could revolutionize medicine and consumer electronics. This technology offers improved optical performance and potential applications in surgical tools and optical devices.",
+          "whyItMatters": "This innovation could lead to more precise medical treatments and advanced optical technologies for everyday use.",
           "sources": [
             {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss"
+              "name": "Nature",
+              "url": "https://www.nature.com/articles/d41586-026-03962-8"
             },
+            {
+              "name": "Nature",
+              "url": "https://www.nature.com/articles/d41586-026-03786-6"
+            }
+          ]
+        },
+        {
+          "title": "Saturn’s icy moon may be making alien life easier to find",
+          "body": "Scientists have discovered that Saturn’s icy moon, Enceladus, may have conditions suitable for hosting life. The moon's subsurface ocean and geothermal activity could provide the necessary environment for microbial life, expanding our understanding of potential extraterrestrial habitats.",
+          "whyItMatters": "This finding could have significant implications for astrobiology and the search for life beyond Earth.",
+          "sources": [
             {
               "name": "ScienceDaily",
               "url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm"
             }
           ]
-        },
-        {
-          "title": "Quantum Physics Advances in MIT Research",
-          "body": "MIT physicists have made progress in manipulating quantum objects, pushing the boundaries of quantum mechanics. This research could lead to breakthroughs in quantum computing and fundamental physics.",
-          "whyItMatters": "Advancements in quantum physics have the potential to revolutionize technology and our understanding of the universe, underscoring the importance of ongoing scientific inquiry.",
-          "sources": [
-            {
-              "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm"
-            },
-            {
-              "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261207182451.htm"
-            }
-          ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-09T01:58:00.766Z"
+      "updatedAt": "2026-12-09T18:04:21.849Z"
     },
     "economy": {
-      "kicker": "Economic",
-      "summary": "Today's lens covers economic developments, including AI model restrictions, sports matches, and UK economic news.",
+      "kicker": "Economic & Global",
+      "summary": "Today's lens covers economic vulnerabilities, cyberattacks, and geopolitical tensions, highlighting the interplay between technology, security, and international relations.",
       "stories": [
         {
-          "title": "Anthropocene AI model restrictions",
-          "body": "Anthropocene, a major AI company, has restricted the release of new Claude AI models due to concerns over potential hacking vulnerabilities. The decision was made by the company's leadership to prioritize security and data protection. This action reflects broader concerns about the safety and reliability of AI systems in the current technological landscape.",
-          "whyItMatters": "The restriction highlights the growing importance of cybersecurity in the development and deployment of artificial intelligence technologies.",
+          "title": "Microsoft software vulnerability prompts business system patches",
+          "body": "A vulnerability in Microsoft software has prompted businesses to update their systems to prevent potential security breaches. The issue, which affects multiple platforms, has raised concerns about the stability and security of critical infrastructure. Companies are advised to implement patches promptly to mitigate risks associated with data exposure or system compromise.",
+          "whyItMatters": "The vulnerability highlights the importance of regular software updates in maintaining cybersecurity and preventing potential disruptions to business operations.",
           "sources": [
             {
               "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/sports/2026/12/9/manchester-united-survive-leipzig-onslaught-to-earn-champions-league-point?traffic_source=rss"
+              "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "PSG's worst match in history",
-          "body": "French football club Paris Saint-Germain (PSG) faced one of their 'worst matches' after a draw with Villa. The match was described as a significant disappointment for fans and the club, with Luis Enrique, the manager, expressing concerns about the performance and morale of the team. This event underscores the impact of sports outcomes on both the team and their supporters.",
-          "whyItMatters": "The match highlights the emotional and competitive stakes in professional football and the influence of performance on club dynamics.",
+          "title": "Cyberattack exposes personal data in Hargreaves Lansdown breach",
+          "body": "A cyberattack on Hargreaves Lansdown exposed the personal data of thousands of users, including account information and numbers. The incident underscores the growing risks of digital security threats and the need for robust data protection measures in the financial sector. The breach has raised concerns about the adequacy of cybersecurity protocols in large-scale retail platforms.",
+          "whyItMatters": "The breach highlights the importance of strong cybersecurity practices in protecting consumer data and maintaining trust in digital services.",
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/sports/2026/12/9/psg-endure-one-of-their-worst-matches-says-luis-enrique-after-villa-draw?traffic_source=rss"
+              "name": "BBC Business",
+              "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Manchester United's Champions League victory",
-          "body": "Manchester United secured a point in the Champions League after surviving a strong attack from Leipzig. The win is a crucial moment for the club, demonstrating their resilience and ability to compete at the highest level. This victory reinforces the club's status as a competitive force in European football.",
-          "whyItMatters": "The win reflects the ongoing competitiveness of top-tier football clubs and their ability to perform under pressure.",
+          "title": "Saudi-led coalition targets Houthis in Yemen",
+          "body": "The Saudi-led coalition launched a strike in Yemen, targeting the Houthis, who have been engaged in conflict with the Yemeni government. The attack follows a previous strike by Riyadh, indicating ongoing military tensions in the region. The conflict has significant implications for regional stability and the broader Middle East geopolitical landscape.",
+          "whyItMatters": "The military actions highlight the complex dynamics of regional conflicts and their potential impact on global security and international relations.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/sports/2026/12/9/manchester-united-survive-leipzig-onslaught-to-earn-champions-league-point?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-09T01:58:00.766Z"
+      "updatedAt": "2026-12-09T18:04:21.849Z"
     }
   }
 }
