@@ -1,162 +1,162 @@
 {
-  "generatedAt": "2026-12-10T08:55:20.940Z",
+  "generatedAt": "2026-12-11T06:00:05.503Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
-      "kicker": "Global Brief",
-      "summary": "Today's lens covers a mix of international news, including political developments, climate concerns, and humanitarian crises, highlighting the complexity of global issues affecting students.",
+      "kicker": "Geopolitics",
+      "summary": "Today's lens covers regional tensions, political transitions, and cultural struggles, reflecting the complex interplay of global events.",
       "stories": [
         {
-          "title": "Women footballers demand better pay and conditions in FIFPRO",
-          "body": "Women footballers in FIFPRO, the global football federation, are advocating for improved tournament pay and working conditions. The issue highlights the growing demand for fair treatment in sports, reflecting broader societal concerns about gender equity and labor rights.",
-          "whyItMatters": "The demand for fair pay and conditions in sports can influence global discussions on gender equality and labor rights, potentially shaping future policies in sports organizations.",
+          "title": "Modi’s Canada visit signals sharp break from Trudeau-era tensions",
+          "body": "Prime Minister Narendra Modi visited Canada in December 2026, marking a significant shift in India's foreign policy. The visit aimed to strengthen ties with the country, signaling a move away from the previous administration's cautious approach. This development could influence India's strategic relationships and regional diplomacy.",
+          "whyItMatters": "The visit highlights the evolving dynamics of India's foreign policy and its impact on regional alliances.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/sports/2026/12/10/women-footballers-want-better-tournament-pay-conditions-fifpro?traffic_source=rss"
+              "url": "https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions?traffic_source=rss"
             },
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkots-minority-government-set-for-confidence-vote?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Israeli parliament approves new government with Eisenkot as PM",
-          "body": "The Israeli parliament is set to approve a new government led by Benjamin Eisenkot, replacing Netanyahu. This development marks a shift in Israeli politics, with Eisenkot's minority government facing a confidence vote to secure its survival.",
-          "whyItMatters": "The formation of a new government in Israel could impact regional stability and political dynamics in the Middle East, influencing international relations and security concerns.",
+          "title": "Lebanese army launch flares as pro-Hezbollah protests enter 10th day",
+          "body": "Protests in Lebanon, supported by the pro-Hezbollah movement, have continued for ten days, with the Lebanese army launching flares to maintain control. The situation reflects ongoing political instability and the challenges of balancing security and civil unrest in the region.",
+          "whyItMatters": "The prolonged protests and military actions underscore the complexities of governance and public sentiment in Lebanon.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkots-minority-government-set-for-confidence-vote?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226?traffic_source=rss"
             },
             {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Storms kill and injure in Gaza, hit Paraguay, and cause climate concerns",
-          "body": "Storms in Gaza have caused casualties and displaced populations, while in Paraguay, the storm has resulted in at least 12 deaths. Additionally, a super El Niño is raising questions about climate change and its potential impacts on global weather patterns.",
-          "whyItMatters": "These events underscore the increasing frequency and severity of natural disasters, highlighting the need for global cooperation in addressing climate change and disaster preparedness.",
+          "title": "Can a government-backed telecoms company weaken Yemen’s Houthis?",
+          "body": "A government-backed telecoms company in Yemen has raised questions about its potential to influence the Houthis, a key opposition group. The company's role in the conflict highlights the growing involvement of private entities in regional conflicts and the potential for technological support to shape military outcomes.",
+          "whyItMatters": "The company's potential impact on the conflict underscores the evolving role of private actors in regional warfare.",
           "sources": [
             {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss"
-            },
-            {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss"
             },
             {
               "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-10T08:55:20.940Z"
+      "updatedAt": "2026-12-11T06:00:05.503Z"
     },
     "science": {
-      "kicker": "Climate & Science",
-      "summary": "Today's lens covers climate change, geological phenomena, and scientific breakthroughs, highlighting both environmental concerns and cutting-edge research.",
+      "kicker": "Science & Technology",
+      "summary": "Today's lens covers groundbreaking scientific discoveries, climate forecasts, and innovative research across various fields.",
       "stories": [
         {
-          "title": "Record-breaking global warming",
-          "body": "The Met Office predicts that 2027 will be the hottest year on record, signaling ongoing climate instability. This aligns with broader trends of rising global temperatures, which are linked to factors such as greenhouse gas emissions and El Niño events.",
-          "whyItMatters": "Understanding these trends is crucial for developing effective climate policies and adapting to environmental changes.",
+          "title": "First Known 'Disappearing Planet' Discovered",
+          "body": "Astronomers have identified the first known 'disappearing planet' using advanced observational techniques, revealing a planet that temporarily disappears from the telescope's view. This discovery highlights the complexity of planetary systems and the potential for new insights into planetary formation and dynamics.",
+          "whyItMatters": "This discovery could reshape our understanding of planetary systems and the processes that govern their evolution.",
           "sources": [
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm"
+            },
+            {
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Climate Forecast Shocks Scientists",
+          "body": "The Met Office has issued a record-breaking heat forecast for 2027, indicating that the year could be the hottest on record. This forecast raises concerns about climate change and its potential impacts on global ecosystems and human societies.",
+          "whyItMatters": "This forecast underscores the urgency of addressing climate change and the need for global cooperation to mitigate its effects.",
+          "sources": [
+            {
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss"
+            },
             {
               "name": "BBC Science",
               "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "El Niño and climate uncertainty",
-          "body": "A super El Niño is currently affecting global weather patterns, raising questions about how climate systems respond to extreme events. These phenomena are often linked to long-term climate trends and can influence precipitation, temperature, and weather patterns worldwide.",
-          "whyItMatters": "El Niño events can have significant impacts on agriculture, water resources, and ecosystems, making them a key area of study for climate scientists.",
+          "title": "Robot Submarine Makes Record-Breaking Discovery",
+          "body": "A robot submarine has made a groundbreaking discovery in Earth's deepest ocean trench, providing new insights into the geological and biological processes of the ocean floor. This finding could advance our understanding of Earth's geology and the potential for life in extreme environments.",
+          "whyItMatters": "This discovery may lead to new applications in marine research and the exploration of Earth's deep oceans.",
           "sources": [
-            {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss"
-            },
             {
               "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm"
-            }
-          ]
-        },
-        {
-          "title": "Ancient elephant butchery reveals human evolution",
-          "body": "An ancient elephant grave in Scotland provides insights into early human behavior, including evidence of butchery and tool use. This discovery helps trace the evolution of human interaction with wildlife and the development of early technologies.",
-          "whyItMatters": "Understanding human evolution and early technological advancements is essential for reconstructing our shared history with the natural world.",
-          "sources": [
-            {
-              "name": "Nature",
-              "url": "https://www.nature.com/articles/d41586-026-04029-4"
-            },
-            {
-              "name": "Nature",
-              "url": "https://www.nature.com/articles/d41586-026-03786-6"
+              "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-10T08:55:20.940Z"
+      "updatedAt": "2026-12-11T06:00:05.503Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Today's lens covers economic developments, including labor disputes, technological challenges, and financial policies, highlighting the interplay between global events and their impact on different regions.",
+      "summary": "Today's lens covers a mix of economic developments, including geopolitical tensions, humanitarian crises, and technological advancements.",
       "stories": [
         {
-          "title": "Women footballers demand better tournament pay and conditions",
-          "body": "Women footballers are calling for improved pay and working conditions in international tournaments, as highlighted by FIFPRO. The issue reflects broader discussions about gender equity in sports and the need for fair compensation and safety standards across global competitions.",
-          "whyItMatters": "The demand for fair treatment in sports underscores the importance of equitable practices in the global sports industry.",
+          "title": "Modi’s Canada visit signals sharp break from Trudeau-era tensions",
+          "body": "Indian Prime Minister Narendra Modi visited Canada, marking a significant shift in diplomatic relations between India and Canada. The visit followed years of tension, including the 2019 border dispute and the 2020 trade war. This move signals a new era of cooperation and reduced conflict.",
+          "whyItMatters": "This event highlights the evolving dynamics of international relations and the potential for renewed collaboration between major global powers.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/sports/2026/12/10/women-footballers-want-better-tournament-pay-conditions-fifpro?traffic_source=rss"
+              "url": "https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Federal Reserve signals further interest rate hikes in 2027",
-          "body": "The Federal Reserve has announced plans to raise US interest rates and signals that further increases are likely in 2027. This decision is expected to impact global financial markets, affecting investment, consumer spending, and economic growth.",
-          "whyItMatters": "The Federal Reserve's rate decisions have significant implications for global economic stability and investment strategies.",
+          "title": "Lebanese army launch flares as pro-Hezbollah protests enter 10th day",
+          "body": "The Lebanese army launched flares in response to pro-Hezbollah protests that have been ongoing for ten days. The protests, which have been met with violence and crackdowns, reflect deep political and social tensions in the region.",
+          "whyItMatters": "The ongoing protests underscore the challenges of maintaining stability in a volatile region and the impact of political unrest on civilian populations.",
           "sources": [
             {
-              "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "California's wine industry faces challenges from teetotallers and trade wars",
-          "body": "The California wine industry is grappling with the effects of declining teetotaller consumption and rising trade tensions, which threaten its economic viability. These factors are impacting the industry's ability to maintain market share and profitability.",
-          "whyItMatters": "The wine industry's challenges highlight the vulnerability of local economies to external factors such as consumer behavior and global trade policies.",
+          "title": "Sudanese find refuge in Chad again as war upturns West Darfur",
+          "body": "Sudanese refugees are once again seeking refuge in Chad as the conflict in West Darfur intensifies. The situation highlights the humanitarian crisis and the ongoing displacement of people in conflict zones.",
+          "whyItMatters": "This development underscores the global impact of conflict and the importance of international efforts to protect refugees and displaced populations.",
           "sources": [
             {
-              "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-10T08:55:20.940Z"
+      "updatedAt": "2026-12-11T06:00:05.503Z"
     }
   }
 }
