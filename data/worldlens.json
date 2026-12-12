@@ -1,162 +1,146 @@
 {
-  "generatedAt": "2026-12-11T06:00:05.503Z",
+  "generatedAt": "2026-12-12T01:40:34.536Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
-      "kicker": "Geopolitics",
-      "summary": "Today's lens covers regional tensions, political transitions, and cultural struggles, reflecting the complex interplay of global events.",
+      "kicker": "Global Briefing",
+      "summary": "Today's lens covers a range of international events, including a deadly attack in Milwaukee, a military incident in Somalia, and ongoing geopolitical tensions in the Middle East.",
       "stories": [
         {
-          "title": "Modi’s Canada visit signals sharp break from Trudeau-era tensions",
-          "body": "Prime Minister Narendra Modi visited Canada in December 2026, marking a significant shift in India's foreign policy. The visit aimed to strengthen ties with the country, signaling a move away from the previous administration's cautious approach. This development could influence India's strategic relationships and regional diplomacy.",
-          "whyItMatters": "The visit highlights the evolving dynamics of India's foreign policy and its impact on regional alliances.",
+          "title": "Milwaukee Mosque Attack",
+          "body": "A person was killed in a 'targeted attack on Muslim community' at a Milwaukee mosque. The incident was reported by BBC World and Al Jazeera, with no further details provided. The attack is described as a 'targeted attack' by local authorities, though the exact nature of the attack remains unclear.",
+          "whyItMatters": "The incident highlights the vulnerability of minority communities and the importance of addressing underlying tensions that can lead to violence.",
           "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "title": "Lebanese army launch flares as pro-Hezbollah protests enter 10th day",
-          "body": "Protests in Lebanon, supported by the pro-Hezbollah movement, have continued for ten days, with the Lebanese army launching flares to maintain control. The situation reflects ongoing political instability and the challenges of balancing security and civil unrest in the region.",
-          "whyItMatters": "The prolonged protests and military actions underscore the complexities of governance and public sentiment in Lebanon.",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "title": "Can a government-backed telecoms company weaken Yemen’s Houthis?",
-          "body": "A government-backed telecoms company in Yemen has raised questions about its potential to influence the Houthis, a key opposition group. The company's role in the conflict highlights the growing involvement of private entities in regional conflicts and the potential for technological support to shape military outcomes.",
-          "whyItMatters": "The company's potential impact on the conflict underscores the evolving role of private actors in regional warfare.",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss"
-            },
             {
               "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_moments-after-milwaukee-shooter-taken-down-_3-111226?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "Somali Military Helicopter Crash",
+          "body": "A Somali military helicopter crash resulted in the death of 13 people. The incident was reported by Al Jazeera, with no details provided about the cause of the crash or the involvement of external factors. The event underscores the risks associated with military operations in unstable regions.",
+          "whyItMatters": "The crash highlights the dangers of military operations in conflict zones and the need for improved safety measures and coordination.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_moments-after-milwaukee-shooter-taken-down-_3-111226?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "Yemen Conflict Escalates",
+          "body": "Iran's military forces have launched missile attacks on Riyadh, Saudi Arabia, as part of a broader conflict in Yemen. The attack is reported by Al Jazeera, with no details provided about the specific targets or the involvement of other nations. The conflict continues to impact regional stability and security.",
+          "whyItMatters": "The ongoing conflict in Yemen highlights the complex interplay of regional powers and the potential for escalation in the Middle East.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-11T06:00:05.503Z"
+      "updatedAt": "2026-12-12T01:40:34.536Z"
     },
     "science": {
       "kicker": "Science & Technology",
-      "summary": "Today's lens covers groundbreaking scientific discoveries, climate forecasts, and innovative research across various fields.",
+      "summary": "Today's lens covers advancements in science, technology, and environmental research, including new findings about climate, biology, and artificial intelligence.",
       "stories": [
         {
-          "title": "First Known 'Disappearing Planet' Discovered",
-          "body": "Astronomers have identified the first known 'disappearing planet' using advanced observational techniques, revealing a planet that temporarily disappears from the telescope's view. This discovery highlights the complexity of planetary systems and the potential for new insights into planetary formation and dynamics.",
-          "whyItMatters": "This discovery could reshape our understanding of planetary systems and the processes that govern their evolution.",
+          "title": "Rare bats get £260k home renovation to protect species",
+          "body": "The BBC Science reported that rare bat species are receiving a £260,000 home renovation to protect their habitats. The project aims to create a safe environment for the bats, which are facing threats from habitat loss and human activity. The renovation includes the installation of special sound-dampening materials and the removal of potential threats like electric wires.",
+          "whyItMatters": "This initiative highlights the importance of conservation efforts in preserving endangered species and their ecosystems.",
           "sources": [
             {
-              "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm"
-            },
-            {
               "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Climate Forecast Shocks Scientists",
-          "body": "The Met Office has issued a record-breaking heat forecast for 2027, indicating that the year could be the hottest on record. This forecast raises concerns about climate change and its potential impacts on global ecosystems and human societies.",
-          "whyItMatters": "This forecast underscores the urgency of addressing climate change and the need for global cooperation to mitigate its effects.",
+          "title": "AI beats humans at creative writing but has one surprising weakness",
+          "body": "A study from ScienceDaily found that while AI can outperform humans in creative writing tasks, it struggles with tasks requiring deep contextual understanding and nuanced emotional expression. The research highlights the current limitations of AI in generating human-like creative content.",
+          "whyItMatters": "This finding underscores the ongoing development and refinement of AI capabilities, which is crucial for its application in various fields such as writing, art, and beyond.",
           "sources": [
             {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss"
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm"
             }
           ]
         },
         {
-          "title": "Robot Submarine Makes Record-Breaking Discovery",
-          "body": "A robot submarine has made a groundbreaking discovery in Earth's deepest ocean trench, providing new insights into the geological and biological processes of the ocean floor. This finding could advance our understanding of Earth's geology and the potential for life in extreme environments.",
-          "whyItMatters": "This discovery may lead to new applications in marine research and the exploration of Earth's deep oceans.",
+          "title": "Earth may owe its existence to giant magnetic storms on dying stars",
+          "body": "ScienceDaily reported that Earth's existence might be linked to giant magnetic storms from dying stars. These storms could have provided the necessary energy to form the magnetic fields that protect Earth from harmful solar radiation. The study suggests a potential connection between stellar activity and planetary conditions.",
+          "whyItMatters": "This research offers new insights into the interplay between stellar activity and planetary environments, which could have implications for understanding planetary formation and cosmic phenomena.",
           "sources": [
             {
               "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm"
+              "url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-11T06:00:05.503Z"
+      "updatedAt": "2026-12-12T01:40:34.536Z"
     },
     "economy": {
-      "kicker": "Economic",
-      "summary": "Today's lens covers a mix of economic developments, including geopolitical tensions, humanitarian crises, and technological advancements.",
+      "kicker": "Economic & Global Events",
+      "summary": "Today's lens covers economic developments, security incidents, and cultural events, highlighting both local and international impacts.",
       "stories": [
         {
-          "title": "Modi’s Canada visit signals sharp break from Trudeau-era tensions",
-          "body": "Indian Prime Minister Narendra Modi visited Canada, marking a significant shift in diplomatic relations between India and Canada. The visit followed years of tension, including the 2019 border dispute and the 2020 trade war. This move signals a new era of cooperation and reduced conflict.",
-          "whyItMatters": "This event highlights the evolving dynamics of international relations and the potential for renewed collaboration between major global powers.",
+          "title": "Ryanair Data Breach Affects Half a Million Passengers",
+          "body": "Ryanair reported a data breach affecting approximately 500,000 passengers, raising concerns about cybersecurity and customer privacy. The incident highlights the vulnerability of digital systems in the aviation industry.",
+          "whyItMatters": "A data breach can impact consumer trust and affect airline operations, prompting discussions on digital security and data protection.",
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions?traffic_source=rss"
+              "name": "BBC Business",
+              "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
             },
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Lebanese army launch flares as pro-Hezbollah protests enter 10th day",
-          "body": "The Lebanese army launched flares in response to pro-Hezbollah protests that have been ongoing for ten days. The protests, which have been met with violence and crackdowns, reflect deep political and social tensions in the region.",
-          "whyItMatters": "The ongoing protests underscore the challenges of maintaining stability in a volatile region and the impact of political unrest on civilian populations.",
+          "title": "Somali Military Helicopter Crash Kills 13",
+          "body": "A military helicopter crash in Somalia resulted in the death of 13 people, underscoring the risks associated with aviation and the challenges of maintaining safety in conflict zones. The incident highlights the potential for accidents in high-risk environments.",
+          "whyItMatters": "Aviation safety is critical in conflict zones, and such incidents can have significant human and economic consequences.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Sudanese find refuge in Chad again as war upturns West Darfur",
-          "body": "Sudanese refugees are once again seeking refuge in Chad as the conflict in West Darfur intensifies. The situation highlights the humanitarian crisis and the ongoing displacement of people in conflict zones.",
-          "whyItMatters": "This development underscores the global impact of conflict and the importance of international efforts to protect refugees and displaced populations.",
+          "title": "UK Economy Stalls in October but Growth Remains Robust",
+          "body": "Despite a slowdown in the UK economy in October, overall growth remained strong, indicating resilience in the economic landscape. This highlights the importance of monitoring economic indicators for policy-making and consumer confidence.",
+          "whyItMatters": "Economic stability is crucial for employment and consumer spending, and understanding growth trends can inform future economic strategies.",
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss"
+              "name": "BBC Business",
+              "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-11T06:00:05.503Z"
+      "updatedAt": "2026-12-12T01:40:34.536Z"
     }
   }
 }
