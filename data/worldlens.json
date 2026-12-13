@@ -1,142 +1,146 @@
 {
-  "generatedAt": "2026-12-12T19:51:35.950Z",
+  "generatedAt": "2026-12-13T08:45:07.489Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
-      "kicker": "Global Brief",
-      "summary": "Today's lens covers recent geopolitical developments, including a deadly explosion in Serbia, a government shutdown in the US, and a political shift in Belgium. These events highlight ongoing tensions and shifts in global power dynamics.",
+      "kicker": "Global Events & Nature",
+      "summary": "Today's lens covers shifts in global politics, tensions between nations, and natural events, offering insights into current international dynamics.",
       "stories": [
         {
-          "title": "Serbia Explosion Leaves Survivors Describing Chaos",
-          "body": "A bomb explosion occurred at an explosives factory in Serbia, killing 11 people and injuring over 1,700. Survivors reported hearing loud blasts and screams, describing the event as a terrifying disaster. The incident has raised concerns about safety and stability in the region.",
-          "whyItMatters": "The explosion underscores the risks of industrial accidents and the potential for regional instability, particularly in areas with a history of conflict.",
+          "title": "US Leader Calls for End to Globalism",
+          "body": "US Secretary of State Vance addressed CEOs, stating that the 'era of globalism is over,' signaling a potential shift in U.S. foreign policy. This statement comes amid growing concerns about economic nationalism and geopolitical competition.",
+          "whyItMatters": "The shift in U.S. foreign policy could influence global trade agreements and international relations.",
           "sources": [
             {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "US Averts Government Shutdown with Trump Signing Spending Bill",
-          "body": "President Trump signed a spending bill to prevent a last-minute government shutdown, averting a potential crisis. The bill was passed in a tense session, highlighting the importance of fiscal responsibility and political negotiation in the US.",
-          "whyItMatters": "The successful avert of a government shutdown demonstrates the power of leadership and the role of legislation in maintaining national stability.",
+          "title": "Tensions Rise as Trump and Putin Discuss G20",
+          "body": "U.S. President Trump announced that Russian President Putin would join the G20 via video call, while Ukrainian President Zelenskyy criticized Ukraine's exclusion from the summit. These developments highlight ongoing geopolitical tensions and the complexities of international diplomacy.",
+          "whyItMatters": "The G20 summit reflects the evolving dynamics of global power and the challenges of maintaining multilateral cooperation.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Belgium Prime Minister Resigns Over Budget Conflicts",
-          "body": "Belgium's prime minister resigned after failing to negotiate a budget that met the needs of both the government and the public. The resignation reflects the challenges of balancing fiscal policy and public expectations in a politically sensitive context.",
-          "whyItMatters": "The resignation highlights the complexities of governance and the impact of economic pressures on political leadership.",
+          "title": "Nature Events Highlight Global Concerns",
+          "body": "A tiger escaped from captivity in India was recaptured after a week on loose, drawing attention to wildlife conservation efforts. Meanwhile, a Cuban migrant was deported to Central Africa, highlighting the human impact of global migration and political decisions.",
+          "whyItMatters": "These events underscore the interconnectedness of global issues, from wildlife conservation to human migration and political policy.",
           "sources": [
             {
               "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss"
             },
             {
               "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-12T19:51:35.950Z"
+      "updatedAt": "2026-12-13T08:45:07.489Z"
     },
     "science": {
       "kicker": "Science & Technology",
-      "summary": "Today's lens highlights groundbreaking scientific discoveries, technological advancements, and environmental concerns impacting students and researchers globally.",
+      "summary": "Today's lens covers advances in science, technology, and environmental research, including fossilized remains of prehistoric life, new medical discoveries, and space observations.",
       "stories": [
         {
-          "title": "Higgs Boson Decay May Unlock Nature's Secrets",
-          "body": "A one-in-5,000 Higgs boson decay could reveal a fundamental secret of nature, offering new insights into the universe's structure and fundamental forces. Scientists are analyzing the decay data to understand the Higgs boson's role in the early universe and its potential connection to dark matter.",
-          "whyItMatters": "This discovery could revolutionize our understanding of particle physics and the origins of the universe.",
+          "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
+          "body": "A study published in ScienceDaily reveals that fossilized vomit from ancient sea creatures provides insights into their diets and behaviors. The findings suggest that these prehistoric beings had complex feeding habits and social structures, offering a unique glimpse into their lives.",
+          "whyItMatters": "This discovery highlights the importance of preserving and analyzing fossilized remains to understand ancient ecosystems and evolutionary history.",
           "sources": [
             {
               "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm"
+              "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm"
             }
           ]
         },
         {
-          "title": "Shark-Mounted Cameras Unveil Hidden Lives of Giant Fish",
-          "body": "Shark-mounted cameras have captured the secret lives of the world's largest fish, revealing their complex behaviors and social structures. These observations provide valuable data for marine biology research and conservation efforts.",
-          "whyItMatters": "Understanding marine ecosystems is crucial for preserving biodiversity and managing ocean resources.",
+          "title": "Creatine may help build muscle and strength even without exercise",
+          "body": "A new study from ScienceDaily suggests that creatine, a compound naturally found in food, may enhance muscle growth and strength even in the absence of regular exercise. This could have significant implications for sports science and fitness training.",
+          "whyItMatters": "Understanding how creatine can support muscle development without exercise may lead to new approaches in physical training and rehabilitation.",
           "sources": [
             {
               "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm"
+              "url": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm"
             }
           ]
         },
         {
-          "title": "Roman Space Telescope Captures Cosmic Aftermath of Galactic Collision",
-          "body": "NASA’s Roman Space Telescope has captured stunning images of the aftermath of a galactic collision, providing detailed observations of the interstellar environment and the effects of cosmic events on nearby galaxies.",
-          "whyItMatters": "These images contribute to our understanding of galaxy evolution and the dynamics of cosmic structures.",
+          "title": "Escaped tiger recaptured alive in India after a week on loose",
+          "body": "A tiger that had escaped from a wildlife sanctuary in India was successfully recaptured after a week of being released into the wild. This event underscores the importance of wildlife conservation and the challenges faced by conservationists in protecting endangered species.",
+          "whyItMatters": "This incident highlights the ongoing efforts to protect and rehabilitate wild animals, emphasizing the role of conservation in preserving biodiversity.",
           "sources": [
             {
-              "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm"
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-12T19:51:35.950Z"
+      "updatedAt": "2026-12-13T08:45:07.489Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "The lens covers economic developments, including a UK economy stall in October but robust growth, a data breach at Ryanair and Jet2, and a Lego owner set to take over a UK theme park giant.",
+      "summary": "Today's lens covers a mix of economic developments, geopolitical tensions, and cultural topics, highlighting the complexity of global affairs.",
       "stories": [
         {
-          "title": "UK economy stalls in October but overall growth robust",
-          "body": "The UK economy stalled in October, with drivers charged up to 12p more per litre for petrol in 'blackspots', but overall growth remained robust. The BBC Business reports on the mixed economic landscape, highlighting the impact of fuel prices and potential economic slowdowns.",
-          "whyItMatters": "The economic performance in the UK underscores the complexities of balancing inflation, fuel prices, and consumer behavior, which could influence future policy decisions.",
+          "title": "US’s Vance tells CEOs that ‘era of globalism is over’",
+          "body": "US Secretary of State Vance addressed CEOs, stating that the 'era of globalism' is over, signaling a shift in U.S. foreign policy. This reflects a broader trend of reduced international engagement and a focus on domestic priorities.",
+          "whyItMatters": "This shift could impact international cooperation and U.S. influence in global economic and political affairs.",
           "sources": [
             {
-              "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-          "body": "Ryanair and Jet2 suffered a data breach affecting 575,000 passengers, raising concerns about data security and customer trust. The BBC Business reports on the potential impact of such breaches on airline operations and consumer confidence.",
-          "whyItMatters": "Data breaches can lead to financial losses and reputational damage, highlighting the importance of cybersecurity in the airline industry.",
+          "title": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
+          "body": "Trump announced that Putin would join the G20 via video, while Zelenskyy criticized Ukraine's exclusion from the G20. These statements highlight the ongoing tensions between major global powers and the complexities of international diplomacy.",
+          "whyItMatters": "These developments underscore the challenges of maintaining multilateral cooperation in a polarized global landscape.",
           "sources": [
             {
-              "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Lego owner set to take over UK theme park giant",
-          "body": "The Lego owner is set to take over the UK theme park giant, signaling potential changes in the theme park industry. The BBC Business reports on the strategic move and its implications for the theme park sector.",
-          "whyItMatters": "The acquisition could reshape the theme park landscape, influencing investment, management, and customer experience in the UK.",
+          "title": "2026: The year in pictures",
+          "body": "This compilation highlights key events and trends of 2026, including geopolitical shifts, technological advancements, and cultural changes. It provides a visual overview of the year's most significant developments.",
+          "whyItMatters": "Understanding the year in pictures can offer insights into the broader trends shaping the global economy and society.",
           "sources": [
             {
-              "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-12T19:51:35.950Z"
+      "updatedAt": "2026-12-13T08:45:07.489Z"
     }
   }
 }
