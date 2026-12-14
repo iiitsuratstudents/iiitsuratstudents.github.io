@@ -1,73 +1,74 @@
 {
-  "generatedAt": "2026-12-14T03:52:38.140Z",
+  "generatedAt": "2026-12-14T21:13:25.505Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
-      "kicker": "Global Briefing",
-      "summary": "Today's lens covers a range of global events, including natural disasters, political developments, and cultural incidents, highlighting the interconnected nature of contemporary issues.",
+      "kicker": "Geopolitics",
+      "summary": "Today's lens covers developments in geopolitics, including investigations into former politicians, conflicts in Yemen and Iran, and international responses to ongoing crises.",
       "stories": [
         {
-          "title": "Earthquake in Northwest China Claims 39 Lives",
-          "body": "A major earthquake struck northwest China on December 14, 2026, resulting in at least 39 deaths. The disaster occurred in a region with a history of seismic activity, raising concerns about infrastructure and preparedness. The event underscores the vulnerability of communities in seismically active zones and the importance of early warning systems.",
-          "whyItMatters": "The earthquake highlights the need for improved disaster response and infrastructure resilience in earthquake-prone regions.",
+          "title": "Former politicians to be investigated over Beirut port explosion",
+          "body": "Al Jazeera reports that former politicians in Lebanon are under investigation following the 2026 Beirut port explosion, which killed 292 people and injured over 5,000. The investigation is being carried out by the Lebanese government, and the case is seen as a significant political and security development in the region.",
+          "whyItMatters": "The investigation into former politicians highlights the ongoing political and security challenges in Lebanon, which could impact regional stability and international relations.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/former-politicians-to-be-investigated-over-beirut-port-explosion?traffic_source=rss"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Yemen coalition launches attacks on Houthis",
+          "body": "Al Jazeera reports that the Yemeni coalition has launched dozens of attacks on Houthis in the Taiz front, marking a significant escalation in the ongoing conflict. The attacks are part of a broader effort to counter the Houthi rebels, who have been a major threat to the Yemeni government and international stability.",
+          "whyItMatters": "The conflict in Yemen continues to have far-reaching implications for regional security and international diplomacy, with the involvement of multiple parties adding to the complexity of the situation.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/14/yemen-coalition-launches-dozens-of-attacks-on-houthis-along-taiz-front?traffic_source=rss"
             },
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Italian Football Wins Under-17 World Cup",
-          "body": "Italy's under-17 football team secured a historic victory at the World Cup, marking a significant milestone in the country's football culture. The win has sparked national pride and renewed interest in youth development programs, emphasizing the importance of nurturing talent at the grassroots level.",
-          "whyItMatters": "The victory underscores the role of youth development in fostering national sports success and the importance of investing in sports education and infrastructure.",
+          "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+          "body": "BBC World reports that Russia has confirmed Christmas and New Year ceasefires in Ukraine, marking a potential shift in the ongoing conflict. The announcement comes as the international community continues to monitor the situation and assess the impact of the ceasefire on the conflict's trajectory.",
+          "whyItMatters": "The confirmation of ceasefire agreements in Ukraine is a critical development that could influence the broader geopolitical landscape, particularly in terms of international relations and humanitarian efforts.",
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/new-dawn-for-italian-football-after-under-17-world-cup-win?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "title": "Indian Coal Miners Fear Trapped in Mine Explosion",
-          "body": "A mine explosion in India left 40 miners feared trapped, raising concerns about safety standards and industrial practices in the mining sector. The incident highlights the risks associated with mining operations and the need for stricter regulations to prevent such tragedies.",
-          "whyItMatters": "The incident underscores the importance of safety measures in high-risk industries and the need for improved worker protection and emergency response protocols.",
-          "sources": [
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss"
+            },
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss"
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-14T03:52:38.140Z"
+      "updatedAt": "2026-12-14T21:13:25.505Z"
     },
     "science": {
-      "kicker": "Science & Technology",
-      "summary": "Today's lens covers advancements in space exploration, biological discoveries, and scientific research, highlighting the intersection of technology and nature.",
+      "kicker": "Science & Environment",
+      "summary": "Today's lens covers recent scientific discoveries, environmental updates, and space-related events, highlighting advancements in climate science, planetary exploration, and biological research.",
       "stories": [
         {
-          "title": "£100m Rocket Part Gathering Dust in Stevenage",
-          "body": "A £100 million rocket part is being stored in Stevenage, England, revealing Europe's space dilemma. The part, likely a component of a failed launch, highlights the challenges of space exploration and the need for sustainable space programs. This event underscores the global competition for space resources and the importance of investment in space technology.",
-          "whyItMatters": "The discovery of a space-related artifact highlights the need for continued investment in space exploration and the challenges of managing space resources.",
+          "title": "New environment minister appointed to tackle climate change",
+          "body": "The UK has appointed a new environment minister to address climate change concerns, signaling a shift in policy priorities. The appointment reflects growing awareness of environmental challenges and the need for coordinated action across sectors.",
+          "whyItMatters": "This appointment underscores the importance of leadership in addressing global climate issues and the role of government in driving environmental policy.",
           "sources": [
             {
               "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "Geminid Meteor Shower Peaks in Active Display",
-          "body": "The Geminid meteor shower is expected to peak this evening, offering a rare and spectacular display of meteors. The event is one of the year's most active, providing an opportunity for observers to witness natural phenomena and fostering an appreciation for the cosmos. This meteor shower is a reminder of the dynamic and ever-changing nature of our universe.",
-          "whyItMatters": "The Geminid meteor shower offers a unique opportunity for people to experience the beauty of natural phenomena and fosters a sense of wonder about the universe.",
-          "sources": [
+              "url": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss"
+            },
             {
               "name": "BBC Science",
               "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss"
@@ -75,10 +76,29 @@
           ]
         },
         {
-          "title": "Time's Tiny Flaw May Escape All Clocks",
-          "body": "A study suggests that time itself may have a tiny flaw that no clock can escape. This discovery could impact our understanding of time measurement and the nature of reality. The findings highlight the complexity of time and the potential for future research in physics and cosmology.",
-          "whyItMatters": "This discovery could lead to new insights into the nature of time and its measurement, influencing both theoretical physics and practical applications.",
+          "title": "Planet up to twice Earth’s mass may be hiding beyond Neptune",
+          "body": "A study suggests the existence of a planet with a mass up to twice that of Earth, potentially hidden in the outer solar system. This discovery could reshape our understanding of planetary formation and the distribution of mass in the solar system.",
+          "whyItMatters": "This finding may lead to new research into the structure of the solar system and the potential for other exoplanets in our vicinity.",
           "sources": [
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm"
+            },
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm"
+            }
+          ]
+        },
+        {
+          "title": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
+          "body": "Ancient bones found in a 45,000-year-old site suggest that early humans had a diet different from what was previously thought. This discovery could challenge existing theories about human evolution and dietary habits.",
+          "whyItMatters": "This finding may prompt reevaluation of human dietary history and the factors influencing early human survival and adaptation.",
+          "sources": [
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm"
+            },
             {
               "name": "ScienceDaily",
               "url": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm"
@@ -87,52 +107,48 @@
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-14T03:52:38.140Z"
+      "updatedAt": "2026-12-14T21:13:25.505Z"
     },
     "economy": {
-      "kicker": "Economic & Environmental",
-      "summary": "Today's lens covers economic developments, environmental concerns, and social issues, highlighting key events and their potential impacts on students.",
+      "kicker": "Economic",
+      "summary": "Today's lens covers economic developments, including cybersecurity threats, international relations, and business news.",
       "stories": [
         {
-          "title": "BP Exits North Sea After 60 Years",
-          "body": "British Petroleum (BP) has agreed to a $3.6 billion deal to exit its North Sea operations after 60 years, marking the end of a significant chapter in the company's history. The decision reflects a strategic shift in energy policy and resource management, with implications for global oil markets and environmental sustainability.",
-          "whyItMatters": "This decision could influence future energy strategies and environmental policies, affecting students' understanding of global economic and ecological trends.",
+          "title": "Cyber-attack targets investment firm AJ Bell",
+          "body": "A suspected cyber-attack has hit AJ Bell, an investment firm, raising concerns about cybersecurity risks in the financial sector. The attack is the latest in a series of incidents affecting businesses globally, highlighting the growing threat of cyber threats to corporate operations.",
+          "whyItMatters": "The incident underscores the importance of cybersecurity measures for financial institutions in an increasingly digital world.",
           "sources": [
             {
               "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/new-dawn-for-italian-football-after-under-17-world-cup-win?traffic_source=rss"
+              "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Elephant Deaths Raise Alarm Over Kenya's Wildlife Habitats",
-          "body": "A series of elephant deaths in Kenya has raised concerns about the impact of habitat loss and human activity on wildlife. The incident highlights the growing challenges faced by conservation efforts and the need for sustainable practices to protect endangered species.",
-          "whyItMatters": "This event underscores the importance of environmental conservation and the role of human activity in shaping wildlife habitats, which is crucial for students studying ecology and global sustainability.",
+          "title": "Al Jazeera reports on political investigations",
+          "body": "Al Jazeera has reported that former politicians in Lebanon are under investigation following the Beirut port explosion. The investigation is part of broader efforts to address the causes and consequences of the explosion, which resulted in significant loss of life and property.",
+          "whyItMatters": "The investigation highlights the complex political and security challenges in the region, emphasizing the need for transparency and accountability in governance.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/14/elephant-deaths-raise-alarm-over-kenyas-shrinking-wildlife-habitats?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/former-politicians-to-be-investigated-over-beirut-port-explosion?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Indian Coal Miners Fear Trapped After Mine Explosion",
-          "body": "Forty Indian coal miners are feared to be trapped after a mine explosion, raising urgent concerns about safety standards and disaster response in industrial settings. The incident highlights the risks associated with mining operations and the need for improved safety protocols.",
-          "whyItMatters": "This event emphasizes the importance of workplace safety and disaster preparedness, which are critical topics for students in fields such as engineering, public policy, and environmental science.",
+          "title": "OPEC addresses instability in Iran and Yemen",
+          "body": "OPEC has stated that it can manage instability caused by conflicts in Iran and Yemen, suggesting that the organization is prepared to respond to geopolitical tensions. This statement reflects the organization's role in maintaining global energy markets despite regional conflicts.",
+          "whyItMatters": "OPEC's response to regional instability underscores the impact of geopolitical conflicts on global energy prices and market dynamics.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-14T03:52:38.140Z"
+      "updatedAt": "2026-12-14T21:13:25.505Z"
     }
   }
 }
