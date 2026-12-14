@@ -1,146 +1,138 @@
 {
-  "generatedAt": "2026-12-13T08:45:07.489Z",
+  "generatedAt": "2026-12-14T03:52:38.140Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
-      "kicker": "Global Events & Nature",
-      "summary": "Today's lens covers shifts in global politics, tensions between nations, and natural events, offering insights into current international dynamics.",
+      "kicker": "Global Briefing",
+      "summary": "Today's lens covers a range of global events, including natural disasters, political developments, and cultural incidents, highlighting the interconnected nature of contemporary issues.",
       "stories": [
         {
-          "title": "US Leader Calls for End to Globalism",
-          "body": "US Secretary of State Vance addressed CEOs, stating that the 'era of globalism is over,' signaling a potential shift in U.S. foreign policy. This statement comes amid growing concerns about economic nationalism and geopolitical competition.",
-          "whyItMatters": "The shift in U.S. foreign policy could influence global trade agreements and international relations.",
+          "title": "Earthquake in Northwest China Claims 39 Lives",
+          "body": "A major earthquake struck northwest China on December 14, 2026, resulting in at least 39 deaths. The disaster occurred in a region with a history of seismic activity, raising concerns about infrastructure and preparedness. The event underscores the vulnerability of communities in seismically active zones and the importance of early warning systems.",
+          "whyItMatters": "The earthquake highlights the need for improved disaster response and infrastructure resilience in earthquake-prone regions.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "title": "Tensions Rise as Trump and Putin Discuss G20",
-          "body": "U.S. President Trump announced that Russian President Putin would join the G20 via video call, while Ukrainian President Zelenskyy criticized Ukraine's exclusion from the summit. These developments highlight ongoing geopolitical tensions and the complexities of international diplomacy.",
-          "whyItMatters": "The G20 summit reflects the evolving dynamics of global power and the challenges of maintaining multilateral cooperation.",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "title": "Nature Events Highlight Global Concerns",
-          "body": "A tiger escaped from captivity in India was recaptured after a week on loose, drawing attention to wildlife conservation efforts. Meanwhile, a Cuban migrant was deported to Central Africa, highlighting the human impact of global migration and political decisions.",
-          "whyItMatters": "These events underscore the interconnectedness of global issues, from wildlife conservation to human migration and political policy.",
-          "sources": [
-            {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss"
             },
             {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "Italian Football Wins Under-17 World Cup",
+          "body": "Italy's under-17 football team secured a historic victory at the World Cup, marking a significant milestone in the country's football culture. The win has sparked national pride and renewed interest in youth development programs, emphasizing the importance of nurturing talent at the grassroots level.",
+          "whyItMatters": "The victory underscores the role of youth development in fostering national sports success and the importance of investing in sports education and infrastructure.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/new-dawn-for-italian-football-after-under-17-world-cup-win?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "Indian Coal Miners Fear Trapped in Mine Explosion",
+          "body": "A mine explosion in India left 40 miners feared trapped, raising concerns about safety standards and industrial practices in the mining sector. The incident highlights the risks associated with mining operations and the need for stricter regulations to prevent such tragedies.",
+          "whyItMatters": "The incident underscores the importance of safety measures in high-risk industries and the need for improved worker protection and emergency response protocols.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-13T08:45:07.489Z"
+      "updatedAt": "2026-12-14T03:52:38.140Z"
     },
     "science": {
       "kicker": "Science & Technology",
-      "summary": "Today's lens covers advances in science, technology, and environmental research, including fossilized remains of prehistoric life, new medical discoveries, and space observations.",
+      "summary": "Today's lens covers advancements in space exploration, biological discoveries, and scientific research, highlighting the intersection of technology and nature.",
       "stories": [
         {
-          "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
-          "body": "A study published in ScienceDaily reveals that fossilized vomit from ancient sea creatures provides insights into their diets and behaviors. The findings suggest that these prehistoric beings had complex feeding habits and social structures, offering a unique glimpse into their lives.",
-          "whyItMatters": "This discovery highlights the importance of preserving and analyzing fossilized remains to understand ancient ecosystems and evolutionary history.",
-          "sources": [
-            {
-              "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm"
-            }
-          ]
-        },
-        {
-          "title": "Creatine may help build muscle and strength even without exercise",
-          "body": "A new study from ScienceDaily suggests that creatine, a compound naturally found in food, may enhance muscle growth and strength even in the absence of regular exercise. This could have significant implications for sports science and fitness training.",
-          "whyItMatters": "Understanding how creatine can support muscle development without exercise may lead to new approaches in physical training and rehabilitation.",
-          "sources": [
-            {
-              "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm"
-            }
-          ]
-        },
-        {
-          "title": "Escaped tiger recaptured alive in India after a week on loose",
-          "body": "A tiger that had escaped from a wildlife sanctuary in India was successfully recaptured after a week of being released into the wild. This event underscores the importance of wildlife conservation and the challenges faced by conservationists in protecting endangered species.",
-          "whyItMatters": "This incident highlights the ongoing efforts to protect and rehabilitate wild animals, emphasizing the role of conservation in preserving biodiversity.",
+          "title": "£100m Rocket Part Gathering Dust in Stevenage",
+          "body": "A £100 million rocket part is being stored in Stevenage, England, revealing Europe's space dilemma. The part, likely a component of a failed launch, highlights the challenges of space exploration and the need for sustainable space programs. This event underscores the global competition for space resources and the importance of investment in space technology.",
+          "whyItMatters": "The discovery of a space-related artifact highlights the need for continued investment in space exploration and the challenges of managing space resources.",
           "sources": [
             {
               "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Geminid Meteor Shower Peaks in Active Display",
+          "body": "The Geminid meteor shower is expected to peak this evening, offering a rare and spectacular display of meteors. The event is one of the year's most active, providing an opportunity for observers to witness natural phenomena and fostering an appreciation for the cosmos. This meteor shower is a reminder of the dynamic and ever-changing nature of our universe.",
+          "whyItMatters": "The Geminid meteor shower offers a unique opportunity for people to experience the beauty of natural phenomena and fosters a sense of wonder about the universe.",
+          "sources": [
+            {
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Time's Tiny Flaw May Escape All Clocks",
+          "body": "A study suggests that time itself may have a tiny flaw that no clock can escape. This discovery could impact our understanding of time measurement and the nature of reality. The findings highlight the complexity of time and the potential for future research in physics and cosmology.",
+          "whyItMatters": "This discovery could lead to new insights into the nature of time and its measurement, influencing both theoretical physics and practical applications.",
+          "sources": [
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-13T08:45:07.489Z"
+      "updatedAt": "2026-12-14T03:52:38.140Z"
     },
     "economy": {
-      "kicker": "Economic",
-      "summary": "Today's lens covers a mix of economic developments, geopolitical tensions, and cultural topics, highlighting the complexity of global affairs.",
+      "kicker": "Economic & Environmental",
+      "summary": "Today's lens covers economic developments, environmental concerns, and social issues, highlighting key events and their potential impacts on students.",
       "stories": [
         {
-          "title": "US’s Vance tells CEOs that ‘era of globalism is over’",
-          "body": "US Secretary of State Vance addressed CEOs, stating that the 'era of globalism' is over, signaling a shift in U.S. foreign policy. This reflects a broader trend of reduced international engagement and a focus on domestic priorities.",
-          "whyItMatters": "This shift could impact international cooperation and U.S. influence in global economic and political affairs.",
+          "title": "BP Exits North Sea After 60 Years",
+          "body": "British Petroleum (BP) has agreed to a $3.6 billion deal to exit its North Sea operations after 60 years, marking the end of a significant chapter in the company's history. The decision reflects a strategic shift in energy policy and resource management, with implications for global oil markets and environmental sustainability.",
+          "whyItMatters": "This decision could influence future energy strategies and environmental policies, affecting students' understanding of global economic and ecological trends.",
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over?traffic_source=rss"
+              "name": "BBC Business",
+              "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss"
             },
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/new-dawn-for-italian-football-after-under-17-world-cup-win?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
-          "body": "Trump announced that Putin would join the G20 via video, while Zelenskyy criticized Ukraine's exclusion from the G20. These statements highlight the ongoing tensions between major global powers and the complexities of international diplomacy.",
-          "whyItMatters": "These developments underscore the challenges of maintaining multilateral cooperation in a polarized global landscape.",
+          "title": "Elephant Deaths Raise Alarm Over Kenya's Wildlife Habitats",
+          "body": "A series of elephant deaths in Kenya has raised concerns about the impact of habitat loss and human activity on wildlife. The incident highlights the growing challenges faced by conservation efforts and the need for sustainable practices to protect endangered species.",
+          "whyItMatters": "This event underscores the importance of environmental conservation and the role of human activity in shaping wildlife habitats, which is crucial for students studying ecology and global sustainability.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/14/elephant-deaths-raise-alarm-over-kenyas-shrinking-wildlife-habitats?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "2026: The year in pictures",
-          "body": "This compilation highlights key events and trends of 2026, including geopolitical shifts, technological advancements, and cultural changes. It provides a visual overview of the year's most significant developments.",
-          "whyItMatters": "Understanding the year in pictures can offer insights into the broader trends shaping the global economy and society.",
+          "title": "Indian Coal Miners Fear Trapped After Mine Explosion",
+          "body": "Forty Indian coal miners are feared to be trapped after a mine explosion, raising urgent concerns about safety standards and disaster response in industrial settings. The incident highlights the risks associated with mining operations and the need for improved safety protocols.",
+          "whyItMatters": "This event emphasizes the importance of workplace safety and disaster preparedness, which are critical topics for students in fields such as engineering, public policy, and environmental science.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-13T08:45:07.489Z"
+      "updatedAt": "2026-12-14T03:52:38.140Z"
     }
   }
 }
