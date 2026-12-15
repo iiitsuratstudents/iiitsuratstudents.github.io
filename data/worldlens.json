@@ -1,154 +1,150 @@
 {
-  "generatedAt": "2026-12-14T21:13:25.505Z",
+  "generatedAt": "2026-12-15T19:40:22.880Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
       "kicker": "Geopolitics",
-      "summary": "Today's lens covers developments in geopolitics, including investigations into former politicians, conflicts in Yemen and Iran, and international responses to ongoing crises.",
+      "summary": "Today's lens covers developments in international relations, including legal battles, sports, and political shifts.",
       "stories": [
         {
-          "title": "Former politicians to be investigated over Beirut port explosion",
-          "body": "Al Jazeera reports that former politicians in Lebanon are under investigation following the 2026 Beirut port explosion, which killed 292 people and injured over 5,000. The investigation is being carried out by the Lebanese government, and the case is seen as a significant political and security development in the region.",
-          "whyItMatters": "The investigation into former politicians highlights the ongoing political and security challenges in Lebanon, which could impact regional stability and international relations.",
+          "title": "Trump to sit for deposition in BBC defamation lawsuit",
+          "body": "Trump is set to appear in a deposition related to a defamation lawsuit against him by the BBC. The lawsuit alleges that Trump made false statements about the BBC's coverage of the war in Ukraine. The deposition is scheduled to begin on January 19, 2027.",
+          "whyItMatters": "The deposition could reveal details about Trump's legal strategy and the BBC's stance on international affairs.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/former-politicians-to-be-investigated-over-beirut-port-explosion?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/15/trump-to-sit-for-deposition-in-bbc-defamation-lawsuit-starting-january-19?traffic_source=rss"
             },
             {
               "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Yemen coalition launches attacks on Houthis",
-          "body": "Al Jazeera reports that the Yemeni coalition has launched dozens of attacks on Houthis in the Taiz front, marking a significant escalation in the ongoing conflict. The attacks are part of a broader effort to counter the Houthi rebels, who have been a major threat to the Yemeni government and international stability.",
-          "whyItMatters": "The conflict in Yemen continues to have far-reaching implications for regional security and international diplomacy, with the involvement of multiple parties adding to the complexity of the situation.",
+          "title": "African champs Mamelodi Sundowns eye Intercontinental Cup shock over PSG",
+          "body": "Mamelodi Sundowns, a top African football club, are reportedly considering a shocking upset in the Intercontinental Cup against Paris Saint-Germain (PSG). The match is expected to be a high-stakes encounter with significant implications for African football's global standing.",
+          "whyItMatters": "The match could highlight the growing influence of African football on the international stage and the potential for a historic victory for a non-European team.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/14/yemen-coalition-launches-dozens-of-attacks-on-houthis-along-taiz-front?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais?traffic_source=rss"
+              "url": "https://www.aljazeera.com/sports/2026/12/15/african-champs-mamelodi-sundowns-eye-intercontinental-cup-shock-over-psg?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-          "body": "BBC World reports that Russia has confirmed Christmas and New Year ceasefires in Ukraine, marking a potential shift in the ongoing conflict. The announcement comes as the international community continues to monitor the situation and assess the impact of the ceasefire on the conflict's trajectory.",
-          "whyItMatters": "The confirmation of ceasefire agreements in Ukraine is a critical development that could influence the broader geopolitical landscape, particularly in terms of international relations and humanitarian efforts.",
+          "title": "Trump to host new Israeli Prime Minister Gadi Eisenkot",
+          "body": "Trump has announced that he will host the new Israeli Prime Minister, Gadi Eisenkot, in a gesture of diplomatic engagement. This move is seen as a sign of continued U.S. support for Israel, despite ongoing tensions in the region.",
+          "whyItMatters": "The visit could signal a shift in U.S.-Israel relations and the potential for increased diplomatic engagement between the two nations.",
           "sources": [
             {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-to-host-new-israeli-prime-minister-gadi-eisenkot?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-14T21:13:25.505Z"
+      "updatedAt": "2026-12-15T19:40:22.880Z"
     },
     "science": {
-      "kicker": "Science & Environment",
-      "summary": "Today's lens covers recent scientific discoveries, environmental updates, and space-related events, highlighting advancements in climate science, planetary exploration, and biological research.",
+      "kicker": "Science & Technology",
+      "summary": "Today's lens covers scientific advancements, environmental issues, and academic developments across various fields.",
       "stories": [
         {
-          "title": "New environment minister appointed to tackle climate change",
-          "body": "The UK has appointed a new environment minister to address climate change concerns, signaling a shift in policy priorities. The appointment reflects growing awareness of environmental challenges and the need for coordinated action across sectors.",
-          "whyItMatters": "This appointment underscores the importance of leadership in addressing global climate issues and the role of government in driving environmental policy.",
+          "title": "Europe Votes to Develop Independent Astronaut Programme",
+          "body": "Europe is set to vote on a proposal to establish an independent astronaut program, aiming to enhance space exploration capabilities and foster international collaboration. The initiative seeks to address gaps in current space missions and promote technological innovation.",
+          "whyItMatters": "This development could reshape future space exploration strategies and international cooperation in space.",
           "sources": [
             {
               "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss"
             },
             {
               "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Planet up to twice Earth’s mass may be hiding beyond Neptune",
-          "body": "A study suggests the existence of a planet with a mass up to twice that of Earth, potentially hidden in the outer solar system. This discovery could reshape our understanding of planetary formation and the distribution of mass in the solar system.",
-          "whyItMatters": "This finding may lead to new research into the structure of the solar system and the potential for other exoplanets in our vicinity.",
+          "title": "Ursid Meteor Shower to Light Up the Night Sky This Week",
+          "body": "A meteor shower, known as the Ursid meteor shower, is expected to occur this week, offering a celestial spectacle for observers. The event is anticipated to be visible in the northern hemisphere, providing a rare opportunity to witness natural astronomical phenomena.",
+          "whyItMatters": "This meteor shower could inspire public interest in astronomy and encourage further exploration of space and natural phenomena.",
           "sources": [
             {
-              "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm"
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss"
             },
             {
               "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm"
+              "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm"
             }
           ]
         },
         {
-          "title": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
-          "body": "Ancient bones found in a 45,000-year-old site suggest that early humans had a diet different from what was previously thought. This discovery could challenge existing theories about human evolution and dietary habits.",
-          "whyItMatters": "This finding may prompt reevaluation of human dietary history and the factors influencing early human survival and adaptation.",
+          "title": "Simple Amino Acid Supplement Dramatically Reduces Alzheimer’s Damage in Mice",
+          "body": "A study reveals that a simple amino acid supplement can significantly reduce Alzheimer’s damage in mice, offering potential insights into neurodegenerative diseases and new treatment avenues. The findings highlight the importance of dietary interventions in combating cognitive decline.",
+          "whyItMatters": "This research could lead to new therapeutic approaches for Alzheimer’s disease and improve understanding of neurodegenerative conditions.",
           "sources": [
             {
               "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm"
+              "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm"
             },
             {
               "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm"
+              "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-14T21:13:25.505Z"
+      "updatedAt": "2026-12-15T19:40:22.880Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Today's lens covers economic developments, including cybersecurity threats, international relations, and business news.",
+      "summary": "Today's lens covers economic developments, including Trump's legal actions, sports events, and business news.",
       "stories": [
         {
-          "title": "Cyber-attack targets investment firm AJ Bell",
-          "body": "A suspected cyber-attack has hit AJ Bell, an investment firm, raising concerns about cybersecurity risks in the financial sector. The attack is the latest in a series of incidents affecting businesses globally, highlighting the growing threat of cyber threats to corporate operations.",
-          "whyItMatters": "The incident underscores the importance of cybersecurity measures for financial institutions in an increasingly digital world.",
+          "title": "Trump to sit for deposition in BBC defamation lawsuit",
+          "body": "Trump is set to appear in a deposition related to a defamation lawsuit against the BBC, which began on January 19. The case involves claims that Trump made defamatory statements about the BBC. The deposition is a legal process where Trump will testify about his statements and their implications.",
+          "whyItMatters": "The legal proceedings highlight the ongoing tensions between public figures and media institutions, and could influence future legal strategies in defamation cases.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/15/trump-to-sit-for-deposition-in-bbc-defamation-lawsuit-starting-january-19?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-to-host-new-israeli-prime-minister-gadi-eisenkot?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "African champs Mamelodi Sundowns eye Intercontinental Cup shock over PSG",
+          "body": "Mamelodi Sundowns, a top African football club, are reportedly considering a shocking move in the Intercontinental Cup, potentially challenging Paris Saint-Germain (PSG) in a high-stakes match. The match is expected to be a significant test of the teams' competitiveness and strategy.",
+          "whyItMatters": "The match could determine the dominance of African football clubs in international competitions, influencing the future of the sport and its global appeal.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/sports/2026/12/15/african-champs-mamelodi-sundowns-eye-intercontinental-cup-shock-over-psg?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "Tesla's self-driving system approved for whole of EU",
+          "body": "Tesla has received approval for its self-driving system across the entire European Union. This marks a major step forward in the development of autonomous vehicles and could impact the future of transportation in the EU.",
+          "whyItMatters": "The approval of Tesla's self-driving technology could accelerate the adoption of autonomous vehicles in the EU, potentially reshaping the automotive industry and public transportation.",
           "sources": [
             {
               "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "Al Jazeera reports on political investigations",
-          "body": "Al Jazeera has reported that former politicians in Lebanon are under investigation following the Beirut port explosion. The investigation is part of broader efforts to address the causes and consequences of the explosion, which resulted in significant loss of life and property.",
-          "whyItMatters": "The investigation highlights the complex political and security challenges in the region, emphasizing the need for transparency and accountability in governance.",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/former-politicians-to-be-investigated-over-beirut-port-explosion?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "title": "OPEC addresses instability in Iran and Yemen",
-          "body": "OPEC has stated that it can manage instability caused by conflicts in Iran and Yemen, suggesting that the organization is prepared to respond to geopolitical tensions. This statement reflects the organization's role in maintaining global energy markets despite regional conflicts.",
-          "whyItMatters": "OPEC's response to regional instability underscores the impact of geopolitical conflicts on global energy prices and market dynamics.",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais?traffic_source=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-14T21:13:25.505Z"
+      "updatedAt": "2026-12-15T19:40:22.880Z"
     }
   }
 }
