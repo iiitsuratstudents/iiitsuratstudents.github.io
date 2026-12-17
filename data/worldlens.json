@@ -1,138 +1,142 @@
 {
-  "generatedAt": "2026-12-16T09:15:08.686Z",
+  "generatedAt": "2026-12-17T06:09:43.137Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
-      "kicker": "Geopolitics",
-      "summary": "Today's lens covers geopolitical developments in the Global South, Europe, and the Middle East, including AI regulation, human-AI dynamics, and regional conflicts.",
+      "kicker": "Global Brief",
+      "summary": "Today's lens covers a mix of geopolitical developments, technological advancements, and international relations, highlighting key events and their potential implications for students.",
       "stories": [
         {
-          "title": "Argentina Rejects AI Regulation at G20, Backs Trump’s Stance",
-          "body": "Argentina's President Milei rejected AI regulation at the G20, aligning with U.S. President Trump's position. This reflects broader tensions between global governance and technological regulation, highlighting the challenge of balancing innovation with ethical standards.",
-          "whyItMatters": "The rejection of AI regulation at the G20 underscores the growing divide between nations on how to manage emerging technologies, with implications for international cooperation and policy frameworks.",
+          "title": "Houthi Attacks on Yemen Coastguard",
+          "body": "The Houthis, a pro-Houthi group in Yemen, have targeted the coastguard of Yemen, raising concerns about regional stability and security. This action could impact regional dynamics and the safety of maritime trade in the area.",
+          "whyItMatters": "This incident highlights the ongoing tensions in the region and the potential for escalation in conflicts involving Yemen.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/17/why-are-the-houthis-targeting-yemens-coastguard?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "Iraq's Al-Zaidi Wins Support for Corruption and Armed Groups",
+          "body": "Iraq's Al-Zaidi party secures support for tackling corruption and armed groups, signaling potential shifts in political dynamics and governance in the country.",
+          "whyItMatters": "This development could influence the future of governance and anti-corruption efforts in Iraq, affecting local and regional stability.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/17/iraqs-al-zaidi-wins-support-with-bid-to-tackle-corruption-and-armed-groups?traffic_source=rss"
             },
             {
               "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Europe’s Palestine Allies Normalise Ties with Israel",
-          "body": "European allies are moving to normalise ties with Israel, despite the ongoing conflict in Palestine. This shift reflects complex geopolitical dynamics and the challenge of balancing regional stability with human rights concerns.",
-          "whyItMatters": "The normalization of ties between European allies and Israel highlights the tension between security and human rights, and the difficulty of navigating geopolitical conflicts in the Global South.",
+          "title": "US Supreme Court Reviews E Jean Carroll's Judgment Against Trump",
+          "body": "The US Supreme Court is reviewing a judgment against former President Donald Trump regarding allegations of misconduct, which could impact legal precedents and political accountability in the United States.",
+          "whyItMatters": "This legal review could set important precedents for future political accountability and legal challenges in the US.",
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/16/how-europes-palestine-allies-have-moved-to-normalise-ties-with-israel?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "title": "Thailand Celebrates Queen Mother Sirikit’s Funeral",
-          "body": "Thousands gathered in Thailand to celebrate the funeral of Queen Mother Sirikit, a prominent figure in the country's history. The event reflects cultural significance and the role of monarchy in national identity.",
-          "whyItMatters": "The celebration of a monarch's funeral underscores the importance of cultural heritage and the role of leadership in shaping national identity, particularly in a rapidly changing political landscape.",
-          "sources": [
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
+            },
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/16/thousands-gather-in-thailand-for-queen-mother-sirikits-cremation-rites?traffic_source=rss"
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-16T09:15:08.686Z"
+      "updatedAt": "2026-12-17T06:09:43.137Z"
     },
     "science": {
       "kicker": "Science & Technology",
-      "summary": "Today's lens covers advancements in AI, environmental science, and research developments impacting global research and policy.",
+      "summary": "Today's lens covers advancements in climate science, biomedical research, and space exploration, highlighting both scientific discoveries and their potential impacts on global understanding.",
       "stories": [
         {
-          "title": "Deepfake technology for BSL users",
-          "body": "The BBC Science reports the development of 100 new AI terms, including 'deepfake,' for use by British Sign Language (BSL) users. This innovation aims to improve accessibility and communication for individuals who rely on BSL. The term 'deepfake' refers to synthetic media that can mimic real people, raising concerns about authenticity and ethical use in various contexts.",
-          "whyItMatters": "This development highlights the growing importance of AI in enhancing accessibility and the need for ethical guidelines in AI applications.",
+          "title": "UK to have warmest year ever in 2026",
+          "body": "The Met Office reported that the UK experienced its warmest year ever in 2026, with record-breaking temperatures and increased heatwaves. This highlights the growing impact of climate change on weather patterns and ecosystems.",
+          "whyItMatters": "Understanding climate trends is crucial for developing effective mitigation strategies and adapting to environmental changes.",
           "sources": [
             {
               "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Europe's independent astronaut programme",
-          "body": "The BBC Science reports that Europe is planning to develop an independent astronaut programme, aiming to enhance space exploration capabilities. This initiative reflects a shift towards greater autonomy in space research and development, with the goal of fostering innovation and collaboration in space missions.",
-          "whyItMatters": "This programme underscores the increasing role of international cooperation in space exploration and the potential for new advancements in space technology.",
+          "title": "Peptide cuts weight and appetite without side effects of GLP-1 drugs",
+          "body": "A new peptide compound has been shown to reduce weight and appetite without the side effects associated with GLP-1 drugs. This could offer a safer alternative for managing obesity and related health conditions.",
+          "whyItMatters": "Advancements in biomedical research may lead to more effective and safer treatments for common health issues.",
           "sources": [
             {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss"
+              "name": "Nature",
+              "url": "https://www.nature.com/articles/d41586-026-04072-1"
             }
           ]
         },
         {
-          "title": "Ursid meteor shower",
-          "body": "The BBC Science notes that the Ursid meteor shower is expected to light up the night sky this week, with meteors potentially reaching speeds of up to 200 km/s. This event offers an opportunity for public observation and scientific study, providing insights into the composition and behavior of meteoroids.",
-          "whyItMatters": "The Ursid meteor shower provides a natural opportunity for scientific observation and public engagement with space phenomena.",
+          "title": "Gene-editing animal study retracted following death of child",
+          "body": "A gene-editing study on animals was retracted after a child died following the procedure. This highlights the ethical and safety concerns surrounding gene editing and the need for rigorous oversight in experimental research.",
+          "whyItMatters": "The retraction of this study underscores the importance of ethical guidelines and safety protocols in scientific experimentation.",
           "sources": [
             {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss"
+              "name": "Nature",
+              "url": "https://www.nature.com/articles/d41586-026-04134-4"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-16T09:15:08.686Z"
+      "updatedAt": "2026-12-17T06:09:43.137Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Today's lens covers economic developments, including inflation, government policies, and technological innovations, while highlighting geopolitical tensions and social issues.",
+      "summary": "Today's lens covers a mix of economic developments, including cybersecurity, technology, and financial policies, with focus on global implications.",
       "stories": [
         {
-          "title": "UK Inflation Remains at 3.6%",
-          "body": "The UK's inflation rate remains at 3.6%, according to the BBC Business outlet. This reflects ongoing economic pressures and the impact of global supply chain disruptions. The rate is slightly above the Bank of England's target, indicating potential for further policy adjustments.",
-          "whyItMatters": "The inflation rate is a key indicator of economic health and can influence monetary policy decisions.",
-          "sources": [
-            {
-              "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "Government Proposes £150 Fee on All Households",
-          "body": "The UK government has proposed a £150 fee for all households to fund the BBC, as reported by the BBC Business outlet. This policy aims to address funding challenges for public broadcasting, though it has sparked debate over fairness and budget allocation.",
-          "whyItMatters": "Such policies can impact public sector funding and influence political discourse on taxation and public service provision.",
-          "sources": [
-            {
-              "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "Europe's Palestine Allies Normalise Ties with Israel",
-          "body": "Al Jazeera reports that European allies are moving to normalize ties with Israel, despite ongoing tensions. This development reflects complex geopolitical dynamics and the evolving relationship between Europe and the Middle East.",
-          "whyItMatters": "This shift in diplomatic relations can affect regional stability and influence international policy decisions.",
+          "title": "Houthi Attacks on Yemeni Coastguard",
+          "body": "Al Jazeera reports that the Houthis, a pro-Houthi group in Yemen, have targeted the coastguard of Yemen, raising concerns about regional security and potential instability. The attack could disrupt maritime trade and increase tensions in the region.",
+          "whyItMatters": "This incident highlights the growing security challenges in the Middle East and the potential impact on regional trade and stability.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/16/how-europes-palestine-allies-have-moved-to-normalise-ties-with-israel?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/17/why-are-the-houthis-targeting-yemens-coastguard?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "Iraq's Al-Zaidi Wins Support for Anti-Corruption Efforts",
+          "body": "Iraq's Al-Zaidi party secures support for initiatives aimed at combating corruption and armed groups, signaling potential shifts in political dynamics and governance reforms in the region.",
+          "whyItMatters": "This development could influence future political strategies and governance reforms in Iraq, affecting public trust and policy implementation.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/17/iraqs-al-zaidi-wins-support-with-bid-to-tackle-corruption-and-armed-groups?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "Microsoft and Amazon Join Trump's AI Pact",
+          "body": "Microsoft and Amazon have joined Trump's AI pact, signaling a shift in tech industry collaboration and potential implications for global AI policy and cybersecurity.",
+          "whyItMatters": "This partnership could shape future AI regulations and cybersecurity strategies, impacting tech companies and global data security.",
+          "sources": [
+            {
+              "name": "BBC Business",
+              "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-16T09:15:08.686Z"
+      "updatedAt": "2026-12-17T06:09:43.137Z"
     }
   }
 }
