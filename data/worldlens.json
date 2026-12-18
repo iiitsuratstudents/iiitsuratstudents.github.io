@@ -1,138 +1,146 @@
 {
-  "generatedAt": "2026-12-18T05:38:54.859Z",
+  "generatedAt": "2026-12-18T15:08:08.755Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
-      "kicker": "Global Brief",
-      "summary": "Today's lens covers a mix of regional and global events, including humanitarian crises, political movements, and international security developments.",
+      "kicker": "Global Briefing",
+      "summary": "Today's lens covers recent geopolitical events, sports updates, and international news developments.",
       "stories": [
         {
-          "title": "Tanzania's Flooding Displaces Hundreds",
-          "body": "Tanzania's Dar es Salaam suffered severe flooding, displacing hundreds of people. The disaster highlights the vulnerability of low-lying regions to climate change impacts. The situation underscores the need for improved disaster preparedness and infrastructure resilience.",
-          "whyItMatters": "The flooding in Tanzania highlights the growing risks of climate change and the importance of global cooperation in disaster response.",
+          "title": "Shipwreck off Lampedusa kills at least 15 migrants",
+          "body": "A shipwreck off Italy's Lampedusa killed at least 15 migrants, with Al Jazeera reporting the incident. The event highlights ongoing humanitarian crises in the Mediterranean. The exact cause of the shipwreck and the fate of the victims remain unclear.",
+          "whyItMatters": "The incident underscores the risks faced by migrants attempting to cross the Mediterranean, raising concerns about maritime safety and human rights.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/hundreds-left-homeless-by-deadly-flooding-in-tanzanias-dar-es-salaam?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Far-Right Movements Gain Momentum in Europe",
-          "body": "In Europe, far-right movements are gaining traction, raising concerns about political polarization and social cohesion. While some groups advocate for stricter immigration policies, others emphasize national identity and security. The rise of these movements reflects broader societal tensions.",
-          "whyItMatters": "The rise of far-right movements in Europe highlights the complex interplay between political ideology, social division, and the need for inclusive governance.",
+          "title": "Marseille ordered to play European games in empty stadium over fan violence",
+          "body": "French football club Marseille was ordered to play its European games in an empty stadium due to fan violence. The decision reflects the ongoing tensions in French football and the impact of public unrest on sports events.",
+          "whyItMatters": "The incident highlights the challenges of maintaining sports events amid social unrest, affecting both the sporting community and local communities.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/18/europes-far-right-movements-are-gaining-power-can-they-work-together?traffic_source=rss"
+              "url": "https://www.aljazeera.com/sports/2026/12/18/marseille-ordered-to-play-european-games-in-empty-stadium-over-fan-violence?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Cuba Strengthens Defenses in Response to US Pressure",
-          "body": "Cuba has announced increased military readiness in response to ongoing US military pressure. This development reflects the country's strategic focus on defense and its commitment to maintaining sovereignty in the face of external challenges.",
-          "whyItMatters": "Cuba's defense strengthening underscores the broader dynamics of international relations and the balance of power in the global arena.",
+          "title": "Al Jazeera tracks growth of Israeli weapons factories overseas",
+          "body": "Al Jazeera reports on the growing presence of Israeli weapons factories abroad, emphasizing the strategic and military implications of this development. The report notes the increasing global reach of Israeli defense industries.",
+          "whyItMatters": "The growth of Israeli weapons factories overseas raises concerns about the militarization of global supply chains and the potential for increased regional tensions.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/al-jazeera-tracks-growth-of-israeli-weapons-factories-overseas?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-18T05:38:54.859Z"
+      "updatedAt": "2026-12-18T15:08:08.755Z"
     },
     "science": {
-      "kicker": "Science & Technology",
-      "summary": "Today's lens covers advancements in science, climate impacts, and academic freedom, with a focus on discoveries, policies, and global events.",
+      "kicker": "Science & Nature",
+      "summary": "Today's lens covers climate change, environmental science, and technological advancements, with a focus on global events and discoveries.",
       "stories": [
         {
-          "title": "Plastic Wet Wipes Ban in Wales",
-          "body": "Wales has initiated a ban on plastic wet wipes, despite legal limits on enforcement, to address environmental concerns. The decision reflects growing awareness of plastic waste's impact on ecosystems and public health. This move highlights the tension between regulatory frameworks and practical implementation.",
-          "whyItMatters": "The ban underscores the importance of policy alignment with environmental goals and the role of local governance in addressing global issues.",
+          "title": "Tanzania's Floods Claim 8 Lives",
+          "body": "Floods in Tanzania's main city killed eight people, highlighting the increasing severity of natural disasters. The event underscores the vulnerability of urban populations to climate-related risks.",
+          "whyItMatters": "Understanding climate impacts is critical for developing resilient infrastructure and disaster preparedness strategies.",
           "sources": [
             {
               "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss"
             },
             {
               "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Arctic Microbe Discovery",
-          "body": "Scientists have identified a unique microbe in the Arctic that can consume waste and capture carbon, offering potential solutions for climate change. This discovery could provide new insights into biotechnological applications and carbon sequestration methods.",
-          "whyItMatters": "This finding may lead to innovative approaches in combating climate change and improving environmental sustainability.",
+          "title": "Arctic Microbe Discovered That Eats Like an Animal and Captures Carbon Like a Plant",
+          "body": "Scientists identified a unique microbe in the Arctic that exhibits both animal-like eating and plant-like carbon capture abilities, offering insights into potential biological solutions for environmental challenges.",
+          "whyItMatters": "Such discoveries could lead to innovative approaches for carbon sequestration and sustainable resource management.",
           "sources": [
             {
               "name": "ScienceDaily",
               "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm"
+            },
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm"
             }
           ]
         },
         {
-          "title": "Ancient Human Discovery",
-          "body": "A 146,000-year-old discovery reveals advanced human capabilities, challenging previous assumptions about early human evolution. This finding provides critical insights into the development of human cognition and technological innovation.",
-          "whyItMatters": "The discovery may reshape our understanding of human evolution and the complexity of early human societies.",
+          "title": "AI Breakthroughs at the World's Largest Machine-Learning Conference",
+          "body": "Researchers presented five significant AI discoveries at the largest machine-learning conference, marking progress in artificial intelligence and its applications across various fields.",
+          "whyItMatters": "AI advancements can drive innovations in technology, healthcare, and other industries, shaping the future of scientific and technological development.",
           "sources": [
             {
+              "name": "Nature",
+              "url": "https://www.nature.com/articles/d41586-026-04106-8"
+            },
+            {
               "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm"
+              "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-18T05:38:54.859Z"
+      "updatedAt": "2026-12-18T15:08:08.755Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Today's lens covers a mix of economic developments, including climate-related disasters, cybersecurity threats, and political tensions, all observed through the lens of Al Jazeera and BBC Business.",
+      "summary": "Today's lens covers economic developments, including a shipwreck in the Mediterranean, a rise in cyber-attacks, and a competition between Amazon and Walmart for faster delivery.",
       "stories": [
         {
-          "title": "Tanzania floods displace hundreds",
-          "body": "In Tanzania's Dar es Salaam, deadly flooding has left hundreds homeless, disrupting local infrastructure and livelihoods. The disaster highlights the vulnerability of low-lying regions to climate change impacts, raising concerns about long-term economic and social consequences.",
-          "whyItMatters": "The displacement of thousands underscores the urgent need for climate resilience and disaster preparedness in vulnerable communities.",
+          "title": "Shipwreck off Lampedusa kills at least 15 migrants",
+          "body": "A shipwreck off Italy's Lampedusa killed at least 15 migrants, with Al Jazeera reporting the incident. The event highlights the ongoing challenges faced by migrants seeking refuge in Europe. The tragedy underscores the human cost of maritime disasters and the risks associated with crossing the Mediterranean.",
+          "whyItMatters": "The incident highlights the humanitarian crisis and the dangers migrants face when attempting to reach European shores.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/hundreds-left-homeless-by-deadly-flooding-in-tanzanias-dar-es-salaam?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Cybersecurity threats rise as crypto thefts hit $9bn",
-          "body": "Global cyber threats have increased, with crypto thefts reaching over $9 billion. Researchers warn of evolving attack methods and the need for stronger digital security measures to protect financial systems and personal data.",
-          "whyItMatters": "The growing threat of cyberattacks highlights the importance of investing in cybersecurity infrastructure and digital literacy to safeguard economic stability.",
+          "title": "Cyber-attacks surge as businesses face increased security threats",
+          "body": "A surge in cyber-attacks has been reported, with the BBC Business noting that the number of attacks has reached unprecedented levels. Businesses are now investing more in cybersecurity measures to protect against these threats, reflecting a growing concern about digital security in the global economy.",
+          "whyItMatters": "The rise in cyber-attacks highlights the evolving nature of economic security and the need for robust digital defenses in the global marketplace.",
           "sources": [
             {
               "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Romania foils Russian-linked sabotage attempts",
-          "body": "Romania has successfully thwarted multiple Russian-linked sabotage attempts, demonstrating the country's ability to counter foreign threats. This highlights the ongoing challenge of balancing national security with international cooperation.",
-          "whyItMatters": "The successful prevention of cyber and physical attacks underscores the importance of robust security strategies and international collaboration in protecting critical infrastructure.",
+          "title": "Amazon vs. Walmart: Faster delivery race",
+          "body": "Amazon and Walmart are competing to deliver faster, with the BBC Business reporting that demand for faster delivery services is driving the race. This competition reflects broader trends in the retail and logistics industry, where speed and efficiency are becoming critical for consumer satisfaction and market competitiveness.",
+          "whyItMatters": "The competition between Amazon and Walmart highlights the importance of innovation and efficiency in the retail sector, shaping future business strategies and consumer expectations.",
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss"
+              "name": "BBC Business",
+              "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-18T05:38:54.859Z"
+      "updatedAt": "2026-12-18T15:08:08.755Z"
     }
   }
 }
