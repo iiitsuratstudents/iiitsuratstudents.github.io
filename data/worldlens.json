@@ -1,65 +1,72 @@
 {
-  "generatedAt": "2026-12-18T20:38:48.742Z",
+  "generatedAt": "2026-12-19T05:29:11.325Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
-      "kicker": "Global Brief",
-      "summary": "Today's lens covers a mix of international events, including political developments, humanitarian updates, and cultural news, highlighting the interconnected nature of global affairs.",
+      "kicker": "Global Affairs",
+      "summary": "Today's lens covers a mix of geopolitical developments, including conflicts, legal rulings, and international crises.",
       "stories": [
         {
-          "title": "Rihanna's 'Spirit' Statement",
-          "body": "British singer Rihanna shared a personal statement about her 'spirit falling out of her body' during a shooting at her house, emphasizing emotional and physical vulnerability. The incident sparked discussions about personal safety and mental health.",
-          "whyItMatters": "This event highlights the intersection of personal vulnerability and public safety, prompting reflection on individual and collective well-being.",
+          "title": "Ukraine strikes Russian bridge to Crimea",
+          "body": "Ukraine launched a strike on a Russian bridge in Crimea, prompting Russia to condemn the action as a violation of international law. The strike comes amid ongoing tensions in the region, with both sides asserting their claims over the territory.",
+          "whyItMatters": "The incident highlights the complex dynamics of territorial disputes and the potential for escalation in the region.",
           "sources": [
             {
               "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Israeli Troops in Gaza and Hamas Disarmament",
-          "body": "Israeli Prime Minister Benjamin Netanyahu announced that Israeli troops will remain in Gaza, with a commitment to dismantle Hamas. This decision raises concerns about long-term stability and the potential for renewed conflict in the region.",
-          "whyItMatters": "The decision underscores the complex dynamics of military presence and political reconciliation in conflict zones, affecting regional security and international relations.",
+          "title": "US judge bars use of Guantanamo to hold immigrants awaiting deportation",
+          "body": "A US judge has ruled that the use of the Guantanamo Bay detention camp to hold immigrants awaiting deportation is no longer permissible. This decision follows legal challenges and debates over the treatment of detainees under U.S. law.",
+          "whyItMatters": "The ruling reflects ongoing legal and ethical discussions about the treatment of immigrants and the role of detention facilities in the justice system.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Lebanon and UN Peacekeeper Withdrawal",
-          "body": "Lebanon cautiously welcomed a UN resolution allowing the phased withdrawal of peacekeepers. The move is seen as a step toward reducing military presence and improving local governance, though challenges remain in implementing the plan.",
-          "whyItMatters": "This development reflects the ongoing efforts to balance security and stability in conflict-prone regions, with implications for regional cooperation and peacekeeping operations.",
+          "title": "Hezbollah supporters launch fireworks toward govt headquarters",
+          "body": "Hezbollah supporters in Lebanon launched fireworks toward the government headquarters, marking a symbolic act of defiance against the ruling government. The action comes amid growing tensions in the region.",
+          "whyItMatters": "The incident underscores the political and social unrest in Lebanon and the potential for further escalation in regional conflicts.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss"
-            },
-            {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hezbollah-supporters-launch-fireworks-toward-govt-headquarters?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-18T20:38:48.742Z"
+      "updatedAt": "2026-12-19T05:29:11.325Z"
     },
     "science": {
       "kicker": "Science & Nature",
-      "summary": "Today's lens covers natural disasters, climate change, scientific discoveries, and technological advancements.",
+      "summary": "Today's lens covers scientific discoveries, climate impacts, and cultural insights, highlighting advancements in biology, climate science, and technology.",
       "stories": [
         {
+          "title": "Honeybee semen contains a secret weapon against a deadly parasite",
+          "body": "A study reveals that honeybee semen contains a unique protein that can protect against a deadly parasite, offering new insights into bee health and potential applications in agriculture. The discovery could help improve bee populations, which are vital for pollination and food security.",
+          "whyItMatters": "This finding could lead to innovative solutions for preserving bee populations and supporting global food systems.",
+          "sources": [
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"
+            },
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm"
+            }
+          ]
+        },
+        {
           "title": "Mudslide kills at least 21 in Peruvian Andes",
-          "body": "A mudslide in the Peruvian Andes killed at least 21 people, highlighting the risks of geological instability in mountainous regions. The event occurred in a area prone to landslides, underscoring the need for disaster preparedness and environmental monitoring.",
-          "whyItMatters": "Natural disasters can have severe human and ecological impacts, emphasizing the importance of early warning systems and sustainable land management practices.",
+          "body": "A severe mudslide in the Peruvian Andes killed at least 21 people, highlighting the risks of natural disasters in mountainous regions. The incident underscores the importance of disaster preparedness and climate change impacts on vulnerable areas.",
+          "whyItMatters": "Such events emphasize the need for better disaster response strategies and climate resilience in developing regions.",
           "sources": [
             {
               "name": "BBC Science",
@@ -68,20 +75,9 @@
           ]
         },
         {
-          "title": "Australian frog gains color-shifting superpower",
-          "body": "A new study reveals that an Australian frog can change its color and pattern to blend into its environment, showcasing the evolutionary adaptations that help species survive in diverse habitats.",
-          "whyItMatters": "Such biological adaptations highlight the complexity of life and the importance of preserving biodiversity, which is crucial for ecosystem resilience and scientific understanding.",
-          "sources": [
-            {
-              "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm"
-            }
-          ]
-        },
-        {
-          "title": "Artemis mission targets lunar surface for scientific exploration",
-          "body": "The Artemis program, a U.S. initiative, aims to establish a sustainable human presence on the Moon by 2025, focusing on scientific research and exploration of lunar resources.",
-          "whyItMatters": "The Moon remains a key target for scientific research, offering insights into planetary formation, potential for future colonization, and the study of extraterrestrial materials.",
+          "title": "Arctic microbe discovered that eats like an animal and captures carbon like a plant",
+          "body": "Scientists have identified a unique microbe in the Arctic that can break down organic matter and capture carbon, offering potential solutions for mitigating climate change. This discovery could provide new approaches to carbon sequestration and environmental sustainability.",
+          "whyItMatters": "Understanding such microorganisms could lead to innovative strategies for combating climate change and preserving ecosystems.",
           "sources": [
             {
               "name": "ScienceDaily",
@@ -91,48 +87,48 @@
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-18T20:38:48.742Z"
+      "updatedAt": "2026-12-19T05:29:11.325Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Today's lens covers economic developments, including cyber-attacks, infrastructure costs, and international relations, providing insights into global economic trends and their potential impacts.",
+      "summary": "Today's lens covers economic developments, including cyber-attacks, education reforms, and political decisions affecting global markets.",
       "stories": [
         {
-          "title": "Cyber-attacks surge as businesses face increased security risks",
-          "body": "A report from BBC Business highlights a rise in cyber-attacks, with experts warning of the growing threat to businesses and critical infrastructure. The surge is attributed to increased digital activity and evolving cyber threats. The situation underscores the need for robust cybersecurity measures and investment in digital resilience.",
-          "whyItMatters": "The rise in cyber-attacks highlights the importance of cybersecurity strategies and the need for businesses to adapt to evolving digital threats.",
+          "title": "US judge bars use of Guantanamo to hold immigrants awaiting deportation",
+          "body": "A US judge has ruled that the U.S. military facility Guantanamo Bay cannot be used to hold immigrants who are awaiting deportation. The decision aims to address concerns about the legality and fairness of using the facility for such purposes, reflecting broader debates over immigration policies and detention practices.",
+          "whyItMatters": "This ruling highlights ongoing tensions in U.S. immigration policy and the legal challenges faced by individuals awaiting deportation.",
           "sources": [
             {
-              "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Lebanon cautiously welcomes UN resolution on peacekeeper withdrawal",
-          "body": "Al Jazeera reports that Lebanon has cautiously welcomed a UN resolution calling for a phased withdrawal of peacekeepers from the country. The resolution aims to address ongoing security concerns and promote regional stability. The decision reflects a balance between the need for international support and the desire to maintain local security.",
-          "whyItMatters": "The UN resolution highlights the complex dynamics of international peacekeeping and the challenges of balancing security needs with regional stability.",
+          "title": "Bolivian teachers clash with police at rally against education reforms",
+          "body": "Bolivian teachers protested against recent education reforms, leading to a violent clash with police. The incident underscores the growing tensions between government policies and the demands of educators, raising questions about the impact of reform on education systems and labor rights.",
+          "whyItMatters": "The clash highlights the challenges of implementing educational reforms and the role of civil society in shaping policy outcomes.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Serbia raises death toll from arms factory explosions to 16",
-          "body": "Al Jazeera reports that the death toll from explosions at a Serbian arms factory has been raised to 16, following initial reports of 10. The incident underscores the risks associated with industrial accidents and the importance of safety protocols in high-risk environments.",
-          "whyItMatters": "The incident highlights the potential dangers of industrial accidents and the need for improved safety measures in high-risk facilities.",
+          "title": "Secret burial sites found in Mexico amid outcry over missing",
+          "body": "Mexican authorities discovered secret burial sites containing remains of individuals missing from the 2022 mass disappearance. The discovery has sparked widespread public outrage and calls for transparency, as it raises questions about the safety and treatment of missing persons in the country.",
+          "whyItMatters": "This finding underscores the importance of addressing missing persons' welfare and the need for improved investigative processes in cases of mass disappearance.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/secret-burial-sites-found-in-mexico-amid-outcry-over-missing?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-18T20:38:48.742Z"
+      "updatedAt": "2026-12-19T05:29:11.325Z"
     }
   }
 }
