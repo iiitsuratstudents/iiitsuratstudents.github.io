@@ -1,61 +1,61 @@
 {
-  "generatedAt": "2026-12-19T19:54:29.246Z",
+  "generatedAt": "2026-12-19T23:12:09.841Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
-      "kicker": "Geopolitics",
-      "summary": "Today's lens covers a mix of regional conflicts, humanitarian crises, and geopolitical tensions, highlighting the complex interplay of political, military, and humanitarian factors affecting global stability.",
+      "kicker": "Global Briefing",
+      "summary": "Today's lens covers a mix of international events, including sports, conflict, environmental concerns, and geopolitical tensions, reflecting the diverse global situation.",
       "stories": [
         {
-          "title": "Nigeria's Bight State Split Ahead of Elections",
-          "body": "Nigeria's Bight State, a battleground region, faces political instability as tensions between ethnic groups and security forces escalate. The state's division has led to heightened violence and political uncertainty, with local leaders and international observers warning of potential electoral disruptions. The situation reflects broader challenges in maintaining stability in conflict-prone regions.",
-          "whyItMatters": "The political instability in Nigeria's Bight State could impact regional security and the integrity of upcoming elections, highlighting the risks of conflict in politically fragile areas.",
+          "title": "Arsenal vs Manchester United: Premier League Prediction",
+          "body": "Al Jazeera reports on a Premier League match between Arsenal and Manchester United, with predictions and lineup details. The match is expected to be a high-stakes encounter, highlighting the competitive nature of English football. The outcome is not yet determined, but the match is anticipated to be closely watched by fans and analysts.",
+          "whyItMatters": "The match reflects the competitive dynamics of European football and the importance of high-profile fixtures in shaping sports narratives.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss"
+              "url": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss"
             },
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "US Arms Deal with Israel Sparks Political Controversy",
-          "body": "The U.S. has announced plans to deliver $6 billion in arms to Israel, igniting outrage among Democrats who view the deal as a violation of international norms and a threat to global peace. Critics argue that such arms transfers could exacerbate regional tensions and destabilize the Middle East. The controversy underscores the complex geopolitical dynamics between the U.S. and its allies.",
-          "whyItMatters": "The U.S. arms deal with Israel raises critical questions about international relations, military spending, and the balance of power in global politics.",
+          "title": "Bangladeshi Forces Kill Five and Injure 61 at Pro-Sheikh Hasina Protests",
+          "body": "Al Jazeera reports on violent protests in Bangladesh, where government forces killed five and injured 61 people. The protests are against the ruling party, and the violence has raised concerns about political stability and human rights. The situation highlights the tensions between the government and opposition groups in Bangladesh.",
+          "whyItMatters": "The violence underscores the challenges of maintaining political stability in a country with a history of political conflict and social unrest.",
           "sources": [
             {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Chile's Copper Mine Suspends Operations Due to Spill",
-          "body": "A spill at an Anglo American copper mine in Chile has led to the temporary suspension of operations, prompting environmental concerns and calls for stricter safety regulations. The incident highlights the risks associated with large-scale mining activities and the need for robust environmental safeguards in resource extraction industries.",
-          "whyItMatters": "The spill at Chile's copper mine underscores the environmental and safety challenges of industrial operations, emphasizing the importance of sustainable practices in global resource extraction.",
+          "title": "Police Fire Tear Gas as Anti-Government Protests Sweep France",
+          "body": "Al Jazeera reports on anti-government protests in France, where police used tear gas to disperse crowds. The protests are part of a broader movement against the government, and the use of force has sparked debates about civil liberties and the role of law enforcement in democratic societies.",
+          "whyItMatters": "The use of tear gas in France highlights the tensions between government authority and public dissent, a recurring theme in modern democracies.",
           "sources": [
             {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-19T19:54:29.246Z"
+      "updatedAt": "2026-12-19T23:12:09.841Z"
     },
     "science": {
       "kicker": "Science & Nature",
-      "summary": "Today's lens covers climate, environmental, and scientific developments, including droughts, climate impacts, new discoveries, and technological advances.",
+      "summary": "Today's lens covers climate, environmental, and scientific advancements, including droughts, ecological discoveries, and technological innovations.",
       "stories": [
         {
           "title": "Wales' longest drought in 20 years comes to an end",
-          "body": "Wales has experienced its longest drought in 20 years, with rainfall returning to normal levels after a dry period. The BBC Science report highlights the impact on local ecosystems and agriculture, emphasizing the importance of water conservation and climate resilience.",
-          "whyItMatters": "The end of a prolonged drought underscores the vulnerability of ecosystems and the need for sustainable water management practices.",
+          "body": "Wales has experienced its longest drought in 20 years, with rainfall returning to normal levels after a severe dry period. The BBC reported that the weather has stabilized, marking the end of the prolonged dry spell that affected agriculture and ecosystems in the region.",
+          "whyItMatters": "The recovery of rainfall in Wales highlights the importance of climate resilience and the impact of extreme weather events on local communities and agriculture.",
           "sources": [
             {
               "name": "BBC Science",
@@ -65,8 +65,8 @@
         },
         {
           "title": "Honeybee semen contains a secret weapon against a deadly parasite",
-          "body": "A study reveals that honeybee semen contains a unique protein that protects against a deadly parasite. This discovery could have implications for beekeeping and agricultural sustainability, as it offers a potential solution to declining bee populations due to disease and environmental stressors.",
-          "whyItMatters": "This breakthrough could lead to more effective strategies for preserving bee populations, which are vital for global food security and biodiversity.",
+          "body": "A study published in ScienceDaily reveals that honeybee semen contains a unique protein that can combat a deadly parasite affecting bee populations. This discovery could lead to new methods for preserving and enhancing bee health, which is critical for global food security and biodiversity.",
+          "whyItMatters": "This scientific breakthrough underscores the importance of understanding and protecting pollinators, which play a vital role in ecosystems and agricultural productivity.",
           "sources": [
             {
               "name": "ScienceDaily",
@@ -75,64 +75,64 @@
           ]
         },
         {
-          "title": "Astronomers discover the most chemically pristine galaxy ever seen",
-          "body": "Astronomers have identified a galaxy with an exceptionally pristine chemical composition, offering insights into the early stages of galaxy formation and the role of star formation in the universe. This discovery could reshape our understanding of cosmic evolution and the formation of the first stars.",
-          "whyItMatters": "This finding provides critical data for cosmological models and helps explain the origins of the universe's chemical diversity.",
+          "title": "Ancient 'penis worms' hold genetic secrets from the dawn of animal life",
+          "body": "A study from ScienceDaily highlights the discovery of ancient 'penis worms' that provide genetic insights into the evolution of animal life. These fossils, found in the Earth's earliest known sedimentary layers, offer clues about the development of reproductive systems and the origins of complex life forms.",
+          "whyItMatters": "This finding contributes to our understanding of evolutionary biology and the origins of life, emphasizing the importance of preserving and studying ancient biological specimens.",
           "sources": [
             {
               "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm"
+              "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-19T19:54:29.246Z"
+      "updatedAt": "2026-12-19T23:12:09.841Z"
     },
     "economy": {
-      "kicker": "Economic",
-      "summary": "Today's lens covers a mix of economic developments, including a sports match, a cybersecurity threat, and a political situation in Nigeria, alongside business and technology news.",
+      "kicker": "Global Brief",
+      "summary": "Today's lens covers a mix of international events, economic developments, and global trends, highlighting key stories from Al Jazeera and BBC Business.",
       "stories": [
         {
-          "title": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
-          "body": "Liverpool secured a crucial win against Tottenham Hotspur in a tightly contested match, with Nigerian forward Gakpo scoring two goals. The victory highlights the competitive nature of football and the importance of key players in high-stakes games.",
-          "whyItMatters": "The match underscores the significance of individual performances in determining competitive outcomes, especially in crucial moments of the season.",
+          "title": "Arsenal vs Manchester United: Premier League Prediction",
+          "body": "Al Jazeera reports on a Premier League match between Arsenal and Manchester United, with predictions and lineup details. The match is expected to be a high-stakes encounter, with both teams aiming for a strong performance. The outcome is still uncertain, but the match is anticipated to be competitive and widely watched.",
+          "whyItMatters": "The match highlights the competitive nature of football and the importance of predicting outcomes in sports, which can influence public interest and media coverage.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss"
+              "url": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss"
             },
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "China scraps 'Dune' premiere amid Dalai Lama-inspired costume controversy",
-          "body": "China has canceled the premiere of the film 'Dune' due to a controversy over a costume inspired by the Dalai Lama. The decision reflects the sensitivity of cultural and religious symbols in the film industry.",
-          "whyItMatters": "The controversy highlights the challenges of balancing artistic expression with cultural sensitivities, particularly in global media contexts.",
+          "title": "Bangladeshi Forces Kill Five and Injure 61 at Pro-Sheikh Hasina Protests",
+          "body": "Al Jazeera reports on violent clashes in Bangladesh, where pro-Sheikh Hasina protesters were attacked by forces loyal to the government. At least five people were killed, and 61 were injured. The incident has sparked widespread concern over political violence and the stability of the country.",
+          "whyItMatters": "The violence underscores the risks of political unrest and the impact of conflict on civilian lives, highlighting the need for peaceful dialogue and governance.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "As the US slashes food aid, charities in its capital struggle to keep up",
-          "body": "The U.S. has reduced food aid to charities in its capital, leading to a crisis in food distribution. Charities are struggling to meet the demand, highlighting the impact of government policy on humanitarian efforts.",
-          "whyItMatters": "The reduction in food aid underscores the complexities of international aid and the challenges faced by organizations in providing essential support during times of crisis.",
+          "title": "Police Fire Tear Gas as Anti-Government Protests Sweep France",
+          "body": "Al Jazeera reports on anti-government protests in France, where police used tear gas to disperse crowds. The protests, which began in the early morning, have drawn attention to the growing tensions between the government and citizens. The use of tear gas has raised concerns about the safety of demonstrators and the government's response to unrest.",
+          "whyItMatters": "The use of tear gas in protests reflects the challenges of maintaining public order during political demonstrations, and highlights the potential for violence in the name of political expression.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-19T19:54:29.246Z"
+      "updatedAt": "2026-12-19T23:12:09.841Z"
     }
   }
 }
