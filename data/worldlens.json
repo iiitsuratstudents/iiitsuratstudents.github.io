@@ -1,57 +1,61 @@
 {
-  "generatedAt": "2026-12-19T05:29:11.325Z",
+  "generatedAt": "2026-12-19T14:22:49.649Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
-      "kicker": "Global Affairs",
-      "summary": "Today's lens covers a mix of geopolitical developments, including conflicts, legal rulings, and international crises.",
+      "kicker": "Geopolitics",
+      "summary": "Three key developments in geopolitics: Israel and Syria press for accountability over peacekeepers' deaths, Iran targets ship-to-ship transfers, and France deploys police ahead of cost-of-living protests.",
       "stories": [
         {
-          "title": "Ukraine strikes Russian bridge to Crimea",
-          "body": "Ukraine launched a strike on a Russian bridge in Crimea, prompting Russia to condemn the action as a violation of international law. The strike comes amid ongoing tensions in the region, with both sides asserting their claims over the territory.",
-          "whyItMatters": "The incident highlights the complex dynamics of territorial disputes and the potential for escalation in the region.",
+          "title": "Nepal and Syria press Israel for accountability over peacekeepers' deaths",
+          "body": "Nepal and Syria have called on Israel to investigate the deaths of peacekeepers, citing concerns over the conduct of military operations in the region. The issue highlights tensions between neighboring countries and the international community's role in mediating conflicts.",
+          "whyItMatters": "The international response to peacekeeping operations can influence regional stability and diplomatic relations.",
           "sources": [
             {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "US judge bars use of Guantanamo to hold immigrants awaiting deportation",
-          "body": "A US judge has ruled that the use of the Guantanamo Bay detention camp to hold immigrants awaiting deportation is no longer permissible. This decision follows legal challenges and debates over the treatment of detainees under U.S. law.",
-          "whyItMatters": "The ruling reflects ongoing legal and ethical discussions about the treatment of immigrants and the role of detention facilities in the justice system.",
+          "title": "Iran targets ship-to-ship transfers to reduce Hormuz shipping costs",
+          "body": "Iran has announced plans to target ship-to-ship transfers in the Hormuz Strait, aiming to reduce shipping costs and increase maritime trade efficiency. This move could have significant implications for global trade routes and energy security.",
+          "whyItMatters": "Maritime trade routes are critical for global commerce, and disruptions can impact economic stability and energy supply.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Hezbollah supporters launch fireworks toward govt headquarters",
-          "body": "Hezbollah supporters in Lebanon launched fireworks toward the government headquarters, marking a symbolic act of defiance against the ruling government. The action comes amid growing tensions in the region.",
-          "whyItMatters": "The incident underscores the political and social unrest in Lebanon and the potential for further escalation in regional conflicts.",
+          "title": "France deploys police nationwide ahead of cost-of-living protests",
+          "body": "France has deployed police nationwide to manage anticipated cost-of-living protests, reflecting growing public unrest and the government's response to economic pressures. This action highlights the challenges of maintaining public order in times of social tension.",
+          "whyItMatters": "Public order and economic stability are closely linked, and government actions can have far-reaching effects on societal cohesion and political dynamics.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hezbollah-supporters-launch-fireworks-toward-govt-headquarters?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-19T05:29:11.325Z"
+      "updatedAt": "2026-12-19T14:22:49.649Z"
     },
     "science": {
-      "kicker": "Science & Nature",
-      "summary": "Today's lens covers scientific discoveries, climate impacts, and cultural insights, highlighting advancements in biology, climate science, and technology.",
+      "kicker": "Science & Environment",
+      "summary": "Today's lens covers scientific discoveries, environmental events, and climate-related updates.",
       "stories": [
         {
           "title": "Honeybee semen contains a secret weapon against a deadly parasite",
-          "body": "A study reveals that honeybee semen contains a unique protein that can protect against a deadly parasite, offering new insights into bee health and potential applications in agriculture. The discovery could help improve bee populations, which are vital for pollination and food security.",
-          "whyItMatters": "This finding could lead to innovative solutions for preserving bee populations and supporting global food systems.",
+          "body": "A study reveals that honeybee semen contains a unique protein that can protect against a deadly parasite, offering potential for improved bee health and agricultural sustainability.",
+          "whyItMatters": "This discovery could lead to new strategies for preserving bee populations, which are vital for global food security.",
           "sources": [
             {
               "name": "ScienceDaily",
@@ -65,70 +69,82 @@
         },
         {
           "title": "Mudslide kills at least 21 in Peruvian Andes",
-          "body": "A severe mudslide in the Peruvian Andes killed at least 21 people, highlighting the risks of natural disasters in mountainous regions. The incident underscores the importance of disaster preparedness and climate change impacts on vulnerable areas.",
-          "whyItMatters": "Such events emphasize the need for better disaster response strategies and climate resilience in developing regions.",
+          "body": "A severe mudslide in the Peruvian Andes killed at least 21 people, highlighting the increasing risks of natural disasters in regions prone to geological instability.",
+          "whyItMatters": "Such events underscore the importance of disaster preparedness and climate change mitigation in vulnerable areas.",
           "sources": [
             {
               "name": "BBC Science",
               "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
           "title": "Arctic microbe discovered that eats like an animal and captures carbon like a plant",
-          "body": "Scientists have identified a unique microbe in the Arctic that can break down organic matter and capture carbon, offering potential solutions for mitigating climate change. This discovery could provide new approaches to carbon sequestration and environmental sustainability.",
-          "whyItMatters": "Understanding such microorganisms could lead to innovative strategies for combating climate change and preserving ecosystems.",
+          "body": "Scientists identified a novel microbe in the Arctic that exhibits both animal-like eating habits and plant-like carbon capture capabilities, offering insights into potential biotechnological applications.",
+          "whyItMatters": "This discovery could lead to new approaches in bioengineering and carbon sequestration technologies.",
           "sources": [
             {
               "name": "ScienceDaily",
               "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm"
+            },
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-19T05:29:11.325Z"
+      "updatedAt": "2026-12-19T14:22:49.649Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Today's lens covers economic developments, including cyber-attacks, education reforms, and political decisions affecting global markets.",
+      "summary": "Today's lens covers a mix of economic developments, including cyber-attacks, infrastructure costs, and global trade dynamics, while highlighting ongoing conflicts and social unrest.",
       "stories": [
         {
-          "title": "US judge bars use of Guantanamo to hold immigrants awaiting deportation",
-          "body": "A US judge has ruled that the U.S. military facility Guantanamo Bay cannot be used to hold immigrants who are awaiting deportation. The decision aims to address concerns about the legality and fairness of using the facility for such purposes, reflecting broader debates over immigration policies and detention practices.",
-          "whyItMatters": "This ruling highlights ongoing tensions in U.S. immigration policy and the legal challenges faced by individuals awaiting deportation.",
+          "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+          "body": "Al Jazeera reports a Russian strike in Ukraine’s Zaporizhzhia region killed a child, raising concerns about the humanitarian impact of ongoing conflict. The incident highlights the ongoing tensions in the region and the potential for further casualties.",
+          "whyItMatters": "The incident underscores the human cost of conflict and the need for international intervention to prevent further loss of life.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Bolivian teachers clash with police at rally against education reforms",
-          "body": "Bolivian teachers protested against recent education reforms, leading to a violent clash with police. The incident underscores the growing tensions between government policies and the demands of educators, raising questions about the impact of reform on education systems and labor rights.",
-          "whyItMatters": "The clash highlights the challenges of implementing educational reforms and the role of civil society in shaping policy outcomes.",
+          "title": "France deploys police nationwide ahead of cost-of-living protests",
+          "body": "Al Jazeera reports that France has deployed police nationwide to address rising tensions over cost-of-living protests. This reflects growing social unrest and the government's response to public dissatisfaction.",
+          "whyItMatters": "The deployment of police highlights the challenges of managing public protests and the potential for increased social instability in the coming weeks.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Secret burial sites found in Mexico amid outcry over missing",
-          "body": "Mexican authorities discovered secret burial sites containing remains of individuals missing from the 2022 mass disappearance. The discovery has sparked widespread public outrage and calls for transparency, as it raises questions about the safety and treatment of missing persons in the country.",
-          "whyItMatters": "This finding underscores the importance of addressing missing persons' welfare and the need for improved investigative processes in cases of mass disappearance.",
+          "title": "Cyber-attacks surge as businesses face increased security risks",
+          "body": "BBC Business reports a surge in cyber-attacks, with experts attributing the increase to evolving threats and the need for stronger cybersecurity measures. This highlights the growing importance of digital security in the business landscape.",
+          "whyItMatters": "The rise in cyber-attacks underscores the need for businesses to invest in robust cybersecurity strategies to protect sensitive data and maintain operational integrity.",
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/secret-burial-sites-found-in-mexico-amid-outcry-over-missing?traffic_source=rss"
+              "name": "BBC Business",
+              "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-19T05:29:11.325Z"
+      "updatedAt": "2026-12-19T14:22:49.649Z"
     }
   }
 }
