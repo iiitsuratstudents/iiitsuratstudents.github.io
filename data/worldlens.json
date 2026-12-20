@@ -1,142 +1,134 @@
 {
-  "generatedAt": "2026-12-20T14:40:51.720Z",
+  "generatedAt": "2026-12-20T20:12:41.365Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
-      "kicker": "Global Brief",
-      "summary": "Today's lens covers a mix of geopolitical events, humanitarian crises, and sports updates, highlighting tensions, security concerns, and international responses.",
+      "kicker": "Global Events",
+      "summary": "Today's lens covers a mix of regional conflicts, environmental issues, and international politics, highlighting ongoing tensions and developments affecting global students.",
       "stories": [
         {
-          "title": "Hezbollah Protests in Beirut",
-          "body": "Tens of thousands of Hezbollah supporters gathered in central Beirut for a mass protest, reflecting ongoing tensions in the region. The event drew attention to the political and social dynamics in Lebanon, with local authorities monitoring the situation to prevent potential unrest.",
-          "whyItMatters": "The protest underscores the complex interplay of political factions and public sentiment in Lebanon, which could influence regional stability.",
+          "title": "Beirut Shooting After Hezbollah Rally",
+          "body": "A shooting occurred in Beirut after a Hezbollah rally, resulting in one death. The incident highlights ongoing tensions in the region, with Al Jazeera reporting the event. The rally was a peaceful demonstration, but the shooting raised concerns about security and political instability.",
+          "whyItMatters": "The incident underscores the risks of political demonstrations and the potential for violence in conflict-prone areas.",
           "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss"
+            },
             {
               "name": "BBC World",
               "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
-            },
+            }
+          ]
+        },
+        {
+          "title": "Chile Suspends Copper Mine Due to Toxic River Spill",
+          "body": "Chile has suspended operations of an Anglo American copper mine after a toxic spill in a river. The spill, caused by mining activities, has raised environmental concerns and sparked debates about corporate responsibility and environmental protection. Al Jazeera reports the incident, emphasizing the impact on local communities and the environment.",
+          "whyItMatters": "The spill highlights the environmental and social consequences of industrial activities and the need for stricter regulations in mining operations.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "Serbia Seeks International Help to Investigate Factory Explosion",
+          "body": "Serbia has requested international assistance to investigate a factory explosion that caused significant damage. The incident has raised concerns about safety standards and industrial safety in the region. Al Jazeera reports the request, emphasizing the importance of transparency and accountability in industrial operations.",
+          "whyItMatters": "The explosion underscores the need for improved safety measures and regulatory oversight in industrial settings, which can have broader implications for global safety standards.",
+          "sources": [
             {
               "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "Fire at Furniture Factory in India",
-          "body": "A fire at a furniture factory in India resulted in the deaths of several workers, highlighting the risks associated with industrial operations and the need for improved safety measures. The incident has raised concerns about workplace safety and the impact of industrial accidents on local communities.",
-          "whyItMatters": "The fire underscores the importance of safety regulations and the potential for industrial accidents to affect workers' lives and the broader economy.",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/fire-kills-furniture-factory-workers-in-india?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "title": "US Border Security and Deportation Policies",
-          "body": "The US border security chief announced plans to increase ICE arrests, signaling a shift in U.S. immigration policy. This move has sparked debates about border security, deportation practices, and the impact on immigrant communities.",
-          "whyItMatters": "The policy shift reflects broader discussions on immigration and national security, which could influence public opinion and political decisions.",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss"
+              "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-20T14:40:51.720Z"
+      "updatedAt": "2026-12-20T20:12:41.365Z"
     },
     "science": {
       "kicker": "Science & Nature",
-      "summary": "Today's lens covers scientific discoveries, environmental events, and policy updates, highlighting advancements in biology, climate, and technology.",
+      "summary": "Today's lens covers climate, ecology, and scientific discoveries, highlighting both environmental challenges and cutting-edge research.",
       "stories": [
         {
-          "title": "Birdsong's Secret Language Discovered",
-          "body": "A study by the BBC Science team reveals that birds use a complex vocalization system to communicate, revealing new insights into animal cognition and communication.",
-          "whyItMatters": "This discovery could enhance our understanding of animal behavior and evolution.",
+          "title": "US travel disrupted by storm",
+          "body": "A storm is expected to cause disruptions to Christmas travel in the US, with potential delays and cancellations affecting multiple regions. The storm's impact is expected to be felt in the coming weeks, affecting both domestic and international travel plans.",
+          "whyItMatters": "Travel disruptions can have economic and logistical implications, highlighting the importance of weather forecasting and disaster preparedness.",
           "sources": [
             {
               "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Wales' Longest Drought Ends",
-          "body": "The BBC Science reports that Wales has experienced its longest drought in 20 years, with rainfall returning to levels seen in the 1950s, offering hope for future agricultural and ecological recovery.",
-          "whyItMatters": "This event highlights the impact of climate variability on regional water resources and agriculture.",
-          "sources": [
-            {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "Honeybee Semen Contains a Secret Weapon",
-          "body": "A study by ScienceDaily finds that honeybee semen contains a unique protein that protects against a deadly parasite, potentially revolutionizing beekeeping and biodiversity conservation.",
-          "whyItMatters": "This breakthrough could lead to more sustainable and resilient bee populations, crucial for pollination and food security.",
+          "title": "Honeybee semen contains a secret weapon against a deadly parasite",
+          "body": "A study reveals that honeybee semen contains a unique protein that can protect against a deadly parasite. This discovery could have implications for both agricultural practices and the conservation of bee populations.",
+          "whyItMatters": "Understanding natural defenses in bees could lead to more sustainable farming and conservation strategies, contributing to global food security.",
           "sources": [
             {
               "name": "ScienceDaily",
               "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"
             }
           ]
+        },
+        {
+          "title": "Wales' longest drought in 20 years comes to an end",
+          "body": "A prolonged drought in Wales has ended, marking a significant relief for the region. The end of the drought could lead to improved agricultural yields and increased water availability for local communities.",
+          "whyItMatters": "Droughts can have severe impacts on agriculture and water resources, making this development particularly important for understanding climate change and its effects on ecosystems.",
+          "sources": [
+            {
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-20T14:40:51.720Z"
+      "updatedAt": "2026-12-20T20:12:41.365Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Today's lens covers a mix of economic developments, including a fire at a furniture factory in India, US border security measures, a Premier League football match, and cyberattacks on banks.",
+      "summary": "Today's lens covers a mix of economic developments, including environmental concerns, technological advancements, and political events affecting global markets.",
       "stories": [
         {
-          "title": "Fire at Furniture Factory in India Claims Lives",
-          "body": "A fire at a furniture factory in India resulted in the death of several workers. The incident highlights the risks associated with industrial operations and the importance of safety protocols in manufacturing environments.",
-          "whyItMatters": "This incident underscores the need for improved safety measures in workplaces to prevent such tragedies.",
+          "title": "Beirut Shooting Leaves One Person Dead After Hezbollah Rally",
+          "body": "A shooting occurred during a Hezbollah rally in Beirut, resulting in one death. The incident highlights ongoing tensions in the region, with Al Jazeera reporting the event. The shooting occurred in a public space, raising concerns about safety and security in the area.",
+          "whyItMatters": "The incident underscores the risks of public gatherings and the need for improved safety measures in conflict zones.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/fire-kills-furniture-factory-workers-in-india?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "US Border Security Chief Vows to Increase ICE Arrests",
-          "body": "The US border security chief announced plans to increase ICE arrests in the coming year, emphasizing the importance of combating illegal immigration and ensuring border security.",
-          "whyItMatters": "This decision reflects the ongoing debate around border security and immigration policies, which can impact both domestic and international relations.",
+          "title": "Chile Suspends Anglo American Copper Mine After Toxic River Spill",
+          "body": "Chile has suspended operations at the Anglo American copper mine due to a toxic spill in a river. The spill, which occurred in the region, has raised environmental concerns and prompted regulatory action. The mine is a significant source of copper production in the country.",
+          "whyItMatters": "The spill highlights the environmental impact of mining activities and the importance of regulatory oversight in ensuring environmental safety.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Cyberattack on Bank in India Recovers Funds",
-          "body": "The Indian cricket board reported that funds were recovered after a cyberattack on a bank, highlighting the growing concern over digital security and the need for robust financial protection measures.",
-          "whyItMatters": "This event demonstrates the importance of cybersecurity in protecting financial systems and the potential consequences of cyber threats on national economies.",
+          "title": "Manchester United Go Bottom of Premier League Table After Defeat to Arsenal",
+          "body": "Manchester United suffered a 2-1 defeat to Arsenal, ending their hopes of securing a top-four finish in the Premier League. The loss marks a significant setback for the team, with fans and analysts discussing the impact on their season and future strategy.",
+          "whyItMatters": "The defeat reflects the competitive nature of football and the challenges faced by teams in securing a strong finish in the league.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack?traffic_source=rss"
+              "url": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-20T14:40:51.720Z"
+      "updatedAt": "2026-12-20T20:12:41.365Z"
     }
   }
 }
