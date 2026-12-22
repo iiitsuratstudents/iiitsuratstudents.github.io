@@ -1,84 +1,61 @@
 {
-  "generatedAt": "2026-12-21T18:00:03.917Z",
+  "generatedAt": "2026-12-22T02:14:20.959Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
-      "kicker": "Geopolitics",
-      "summary": "Today's lens covers geopolitical developments, including a gold mine collapse in Sudan, accusations of involvement in Serbia factory blasts, and a foreign minister visit to Gaza. These events highlight tensions and complexities in global relations.",
+      "kicker": "Global Brief",
+      "summary": "Today's lens covers geopolitical developments, including a detained journalist, AI chip restrictions, a building collapse, and ongoing conflicts in various regions.",
       "stories": [
         {
-          "title": "Sudan Gold Mine Collapse Claims 30 Deaths",
-          "body": "A gold mine collapse in Sudan resulted in at least 30 fatalities, raising concerns about safety standards and economic activity in the region. The incident occurred in a remote area, and the exact cause remains under investigation.",
-          "whyItMatters": "The incident underscores the risks of mining operations and the need for improved safety protocols in volatile regions.",
+          "title": "Azerbaijani journalist jailed and dies in custody",
+          "body": "A Azerbaijani journalist was jailed in custody and died after being detained by authorities. Prosecutors have launched a probe into the incident, raising concerns about the treatment of journalists in the region. The case highlights ongoing tensions and legal challenges faced by journalists in the country.",
+          "whyItMatters": "The incident underscores the risks faced by journalists in politically sensitive regions and the importance of protecting press freedom.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss"
             },
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/21/rory-stewart-the-united-states-may-no-longer-be-on-our-side?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Russia Accused of Involvement in Serbia Factory Blasts",
-          "body": "Serbian police have accused Russia of involvement in a series of deadly factory blasts. The accusations, though not yet confirmed, highlight ongoing tensions between Russia and Serbia, and the potential for cross-border conflicts.",
-          "whyItMatters": "The allegations could escalate regional tensions and impact diplomatic relations between the two countries.",
+          "title": "US Congress passes AI chip export restrictions",
+          "body": "The US Congress passed new restrictions on the export of AI chips, following a scandal involving Nvidia. The move aims to limit the flow of advanced technology to countries that may be used for military or other purposes. This development reflects growing concerns about the geopolitical implications of AI technology.",
+          "whyItMatters": "The restrictions highlight the complex balance between technological advancement and national security, and their potential impact on global tech industries.",
           "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "title": "France's Foreign Minister Visits Gaza",
-          "body": "France's foreign minister briefly visited Gaza, signaling renewed international attention to the region. The visit follows a series of diplomatic efforts to address the humanitarian crisis and support Palestinian refugees.",
-          "whyItMatters": "The visit reflects the international community's ongoing commitment to humanitarian aid and peace in the Middle East.",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss"
-            },
             {
               "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Six-storey building collapses in Konya, Turkey",
+          "body": "A six-storey building collapsed in Konya, Turkey, causing significant damage. The incident raises concerns about infrastructure safety and the potential for similar events in the region. The collapse also highlights the vulnerability of urban structures in areas with historical and cultural significance.",
+          "whyItMatters": "The collapse underscores the importance of infrastructure maintenance and the risks associated with aging or poorly maintained buildings, particularly in regions with historical and cultural value.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-21T18:00:03.917Z"
+      "updatedAt": "2026-12-22T02:14:20.959Z"
     },
     "science": {
-      "kicker": "Science & Nature",
-      "summary": "Today's lens covers a mix of scientific discoveries, environmental events, and technological advancements, highlighting both current research and real-world impacts.",
+      "kicker": "Science",
+      "summary": "Today's lens highlights groundbreaking scientific discoveries, environmental concerns, and technological advancements impacting global research and public awareness.",
       "stories": [
         {
-          "title": "Winter storm threatens Christmas travel in US",
-          "body": "A severe winter storm is impacting the northwest US, causing power outages and disrupting travel plans. The storm, which is expected to affect major highways and airports, has raised concerns about holiday travel logistics. The situation underscores the vulnerability of infrastructure to extreme weather conditions.",
-          "whyItMatters": "Extreme weather events increasingly impact global travel and infrastructure, highlighting the need for climate resilience and preparedness.",
-          "sources": [
-            {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
           "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
-          "body": "A new study reveals a worm species that can delete up to 61% of its genetic material, an unusual mechanism that could provide insights into gene regulation and evolutionary biology. The discovery adds to the growing body of research on genetic complexity and natural selection.",
-          "whyItMatters": "This finding contributes to our understanding of genetic mechanisms and may have implications for biotechnology and evolutionary biology research.",
+          "body": "A team of researchers identified a species of worm that can delete 61% of its genetic material, an unusual adaptation that may help it survive in extreme environments. The discovery adds to the growing body of knowledge about genetic flexibility and evolutionary mechanisms.",
+          "whyItMatters": "This finding could provide insights into how organisms adapt to environmental changes and may inspire new approaches in genetic engineering and biotechnology.",
           "sources": [
             {
               "name": "ScienceDaily",
@@ -87,60 +64,70 @@
           ]
         },
         {
-          "title": "James Webb Telescope's Little Red Dots may not be what we thought",
-          "body": "A recent study challenges the interpretation of the mysterious 'Little Red Dots' observed by the James Webb Space Telescope. The findings suggest that these objects may not be as enigmatic as previously thought, offering new perspectives on distant celestial phenomena.",
-          "whyItMatters": "This study highlights the importance of re-evaluating astronomical observations and the need for continued exploration of the universe's mysteries.",
+          "title": "Winter storm threatens holiday travel in US",
+          "body": "A severe winter storm is causing widespread power outages and disrupting travel plans across the northwest US. The situation highlights the vulnerability of infrastructure to extreme weather conditions and the importance of preparedness in regions prone to such events.",
+          "whyItMatters": "This event underscores the need for robust disaster response strategies and the impact of climate-related weather patterns on daily life and economic activities.",
           "sources": [
             {
-              "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm"
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/videos/ck244pj0lv3eo?at_medium=RSS&at_campaign=rss"
             }
           ]
+        },
+        {
+          "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
+          "body": "A study challenges the prevailing theory about the origin of the",
+          "whyItMatters": "",
+          "sources": []
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-21T18:00:03.917Z"
+      "updatedAt": "2026-12-22T02:14:20.959Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Today's lens covers a mix of economic developments, including a gold mine collapse in Sudan, a corruption investigation in Serbia, and a shift in US-China relations.",
+      "summary": "Today's lens covers a mix of economic developments, including AI chip restrictions, building collapses, and workplace-related topics, highlighting both global and local events.",
       "stories": [
         {
-          "title": "Sudan Gold Mine Collapse Claims 30 Lives",
-          "body": "A gold mine collapse in Sudan killed at least 30 people, according to Al Jazeera. The incident occurred in a remote area, and the exact cause is under investigation. The event highlights ongoing risks in resource-rich regions and the potential for industrial accidents.",
-          "whyItMatters": "The incident underscores the importance of safety protocols in high-risk mining operations and the need for transparency in such events.",
+          "title": "Azerbaijani journalist jailed and dies in custody",
+          "body": "A Azerbaijani journalist was jailed in custody and died after being detained, with prosecutors launching a probe into the incident. The event highlights tensions in the region and the legal challenges faced by journalists.",
+          "whyItMatters": "The incident underscores the risks faced by journalists in conflict zones and the potential impact on media freedom.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Serbian Police Arrest Former PM Over Corruption",
-          "body": "Serbian police arrested former Prime Minister and eight others over corruption allegations, per Al Jazeera. The case is part of a broader effort to address systemic issues in the country's political and economic systems. The arrest could impact public trust in the government.",
-          "whyItMatters": "The arrest may signal a shift in political accountability and the potential for reform in Serbia's governance structure.",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "title": "China Vows to Restrict US AI Chip Exports",
-          "body": "China has pledged to take measures against US laws that restrict the export of AI chips, per BBC Business. This move is part of a broader strategy to protect domestic technology and reduce reliance on foreign components. The decision could influence global semiconductor markets.",
-          "whyItMatters": "China's response to US trade restrictions may shape the future of global semiconductor supply chains and technological competition.",
+          "title": "US Congress passes AI chip export restrictions",
+          "body": "The US Congress passed restrictions on the export of AI chips in response to the Nvidia scandal, aiming to curb the development of advanced AI technologies and protect national security interests.",
+          "whyItMatters": "These restrictions could influence global AI industry dynamics and affect technology companies operating in the US market.",
           "sources": [
             {
               "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Six-storey building collapses in Konya, Turkey",
+          "body": "A six-storey building collapsed in Konya, Turkey, causing significant damage and raising concerns about structural safety and building codes in the region.",
+          "whyItMatters": "The incident highlights the importance of infrastructure safety and the potential risks associated with aging or poorly maintained buildings.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-21T18:00:03.917Z"
+      "updatedAt": "2026-12-22T02:14:20.959Z"
     }
   }
 }
