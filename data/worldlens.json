@@ -1,61 +1,72 @@
 {
-  "generatedAt": "2026-12-22T02:14:20.959Z",
+  "generatedAt": "2026-12-22T11:49:08.464Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
-      "kicker": "Global Brief",
-      "summary": "Today's lens covers geopolitical developments, including a detained journalist, AI chip restrictions, a building collapse, and ongoing conflicts in various regions.",
+      "kicker": "Geopolitics",
+      "summary": "Today's lens covers international developments, including US-China tensions, regional conflicts, and global events impacting students.",
       "stories": [
         {
-          "title": "Azerbaijani journalist jailed and dies in custody",
-          "body": "A Azerbaijani journalist was jailed in custody and died after being detained by authorities. Prosecutors have launched a probe into the incident, raising concerns about the treatment of journalists in the region. The case highlights ongoing tensions and legal challenges faced by journalists in the country.",
-          "whyItMatters": "The incident underscores the risks faced by journalists in politically sensitive regions and the importance of protecting press freedom.",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "title": "US Congress passes AI chip export restrictions",
-          "body": "The US Congress passed new restrictions on the export of AI chips, following a scandal involving Nvidia. The move aims to limit the flow of advanced technology to countries that may be used for military or other purposes. This development reflects growing concerns about the geopolitical implications of AI technology.",
-          "whyItMatters": "The restrictions highlight the complex balance between technological advancement and national security, and their potential impact on global tech industries.",
+          "title": "US Congress Passes AI Chip Export Restrictions",
+          "body": "The US Congress passed new restrictions on the export of AI chips, in response to a scandal involving Nvidia. The move aims to limit the flow of advanced technology to countries that are perceived as posing a threat to US interests. This development highlights the growing concern over the geopolitical implications of technological advancements.",
+          "whyItMatters": "The restrictions could impact global tech trade and influence how nations approach AI development.",
           "sources": [
             {
               "name": "BBC World",
               "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Six-storey building collapses in Konya, Turkey",
-          "body": "A six-storey building collapsed in Konya, Turkey, causing significant damage. The incident raises concerns about infrastructure safety and the potential for similar events in the region. The collapse also highlights the vulnerability of urban structures in areas with historical and cultural significance.",
-          "whyItMatters": "The collapse underscores the importance of infrastructure maintenance and the risks associated with aging or poorly maintained buildings, particularly in regions with historical and cultural value.",
+          "title": "India vs Sri Lanka Cricket Match",
+          "body": "India and Sri Lanka are set to play their first T20 cricket international, marking a significant event in regional sports. The match is expected to showcase the competitive spirit of cricket and the growing rivalry between the two nations. This event highlights the importance of sports in fostering international relations.",
+          "whyItMatters": "The match could serve as a platform for cultural exchange and promote sports diplomacy between India and Sri Lanka.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss"
+              "url": "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "Iran Blames US for Iraq Strike",
+          "body": "Iran has accused the United States of orchestrating a strike in Iraq that resulted in the deaths of three Iranians and an Iraqi citizen. This incident underscores the complex dynamics of regional conflicts and the impact of geopolitical tensions on civilian lives.",
+          "whyItMatters": "The incident highlights the potential for conflict and the role of external actors in shaping regional stability.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-22T02:14:20.959Z"
+      "updatedAt": "2026-12-22T11:49:08.464Z"
     },
     "science": {
-      "kicker": "Science",
-      "summary": "Today's lens highlights groundbreaking scientific discoveries, environmental concerns, and technological advancements impacting global research and public awareness.",
+      "kicker": "Science & Technology",
+      "summary": "Today's lens covers scientific advancements, environmental concerns, and research breakthroughs impacting academia and technology.",
       "stories": [
         {
+          "title": "Charity raises £13m to save historic estate",
+          "body": "A charity has raised £13 million to save a historic estate, highlighting the importance of preserving cultural heritage. The initiative aims to protect the estate from potential environmental threats and ensure its preservation for future generations.",
+          "whyItMatters": "Preserving cultural heritage is vital for maintaining historical and educational value, and such efforts can inspire public support for conservation initiatives.",
+          "sources": [
+            {
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
           "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
-          "body": "A team of researchers identified a species of worm that can delete 61% of its genetic material, an unusual adaptation that may help it survive in extreme environments. The discovery adds to the growing body of knowledge about genetic flexibility and evolutionary mechanisms.",
-          "whyItMatters": "This finding could provide insights into how organisms adapt to environmental changes and may inspire new approaches in genetic engineering and biotechnology.",
+          "body": "A team of scientists has identified a worm that deletes 61% of its own DNA, revealing new insights into genetic mechanisms and potential applications in biotechnology. The discovery could lead to breakthroughs in understanding DNA repair and genetic engineering.",
+          "whyItMatters": "This discovery may advance research in genetics and biotechnology, offering possibilities for medical treatments and evolutionary studies.",
           "sources": [
             {
               "name": "ScienceDaily",
@@ -64,70 +75,64 @@
           ]
         },
         {
-          "title": "Winter storm threatens holiday travel in US",
-          "body": "A severe winter storm is causing widespread power outages and disrupting travel plans across the northwest US. The situation highlights the vulnerability of infrastructure to extreme weather conditions and the importance of preparedness in regions prone to such events.",
-          "whyItMatters": "This event underscores the need for robust disaster response strategies and the impact of climate-related weather patterns on daily life and economic activities.",
+          "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
+          "body": "A research team uncovered a 416,000-year-old warning beneath Greenland’s ice, providing insights into past climate patterns and potential future climate changes. The findings could help scientists better predict and understand global climate shifts.",
+          "whyItMatters": "Understanding past climate patterns is crucial for forecasting future environmental changes and informing climate policy and research.",
           "sources": [
             {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/videos/ck244pj0lv3eo?at_medium=RSS&at_campaign=rss"
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm"
             }
           ]
-        },
-        {
-          "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
-          "body": "A study challenges the prevailing theory about the origin of the",
-          "whyItMatters": "",
-          "sources": []
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-22T02:14:20.959Z"
+      "updatedAt": "2026-12-22T11:49:08.464Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Today's lens covers a mix of economic developments, including AI chip restrictions, building collapses, and workplace-related topics, highlighting both global and local events.",
+      "summary": "Today's lens covers key economic developments, including US Congress passing AI chip export restrictions, UK government borrowing, and Japan's defense spending.",
       "stories": [
         {
-          "title": "Azerbaijani journalist jailed and dies in custody",
-          "body": "A Azerbaijani journalist was jailed in custody and died after being detained, with prosecutors launching a probe into the incident. The event highlights tensions in the region and the legal challenges faced by journalists.",
-          "whyItMatters": "The incident underscores the risks faced by journalists in conflict zones and the potential impact on media freedom.",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "title": "US Congress passes AI chip export restrictions",
-          "body": "The US Congress passed restrictions on the export of AI chips in response to the Nvidia scandal, aiming to curb the development of advanced AI technologies and protect national security interests.",
-          "whyItMatters": "These restrictions could influence global AI industry dynamics and affect technology companies operating in the US market.",
+          "title": "US Congress Passes AI Chip Export Restrictions",
+          "body": "The US Congress has passed legislation restricting the export of AI chips, in response to a scandal involving Nvidia, which faced scrutiny over its supply chain practices. The move aims to address concerns about the potential misuse of advanced technology and ensure ethical standards in the semiconductor industry.",
+          "whyItMatters": "This legislation reflects growing global concerns about the ethical and geopolitical implications of AI technology.",
           "sources": [
             {
               "name": "BBC Business",
               "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Business",
+              "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Six-storey building collapses in Konya, Turkey",
-          "body": "A six-storey building collapsed in Konya, Turkey, causing significant damage and raising concerns about structural safety and building codes in the region.",
-          "whyItMatters": "The incident highlights the importance of infrastructure safety and the potential risks associated with aging or poorly maintained buildings.",
+          "title": "UK Government Borrows Less Than Expected in November",
+          "body": "The UK government reported lower borrowing levels in November 2026, indicating improved financial management and reduced reliance on public debt. This development could signal a shift in fiscal policy and economic stability in the UK.",
+          "whyItMatters": "Lower government borrowing may indicate a more resilient financial system, which could have implications for future economic planning and public spending.",
+          "sources": [
+            {
+              "name": "BBC Business",
+              "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Japan's $410bn Defence Overhaul",
+          "body": "Japan has announced a $410 billion defense overhaul, aimed at modernizing its military capabilities and countering potential threats from China. This investment underscores Japan's strategic focus on national security and technological advancement.",
+          "whyItMatters": "Japan's defense spending reflects its commitment to maintaining a strong military and adapting to evolving regional security dynamics.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-22T02:14:20.959Z"
+      "updatedAt": "2026-12-22T11:49:08.464Z"
     }
   }
 }
