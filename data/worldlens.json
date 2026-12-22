@@ -1,117 +1,102 @@
 {
-  "generatedAt": "2026-12-22T11:49:08.464Z",
+  "generatedAt": "2026-12-22T19:29:11.942Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
       "kicker": "Geopolitics",
-      "summary": "Today's lens covers international developments, including US-China tensions, regional conflicts, and global events impacting students.",
+      "summary": "Today's lens covers a range of geopolitical developments, including legal and human rights issues, international relations, and sports events.",
       "stories": [
         {
-          "title": "US Congress Passes AI Chip Export Restrictions",
-          "body": "The US Congress passed new restrictions on the export of AI chips, in response to a scandal involving Nvidia. The move aims to limit the flow of advanced technology to countries that are perceived as posing a threat to US interests. This development highlights the growing concern over the geopolitical implications of technological advancements.",
-          "whyItMatters": "The restrictions could impact global tech trade and influence how nations approach AI development.",
+          "title": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
+          "body": "A sixth man has been jailed in a case involving the sexual abuse of a British woman, similar to the Pelicot case. The case highlights ongoing concerns about sexual misconduct and legal accountability in the UK.",
+          "whyItMatters": "This case underscores the importance of legal justice and the prevention of sexual abuse, particularly in contexts where such crimes may go unnoticed or unaddressed.",
           "sources": [
             {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
-            },
-            {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "India vs Sri Lanka Cricket Match",
-          "body": "India and Sri Lanka are set to play their first T20 cricket international, marking a significant event in regional sports. The match is expected to showcase the competitive spirit of cricket and the growing rivalry between the two nations. This event highlights the importance of sports in fostering international relations.",
-          "whyItMatters": "The match could serve as a platform for cultural exchange and promote sports diplomacy between India and Sri Lanka.",
+          "title": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
+          "body": "A Serbian ex-PM has been arrested for alleged corruption, raising questions about the political landscape in Serbia. This development could influence future political dynamics and public trust in leadership.",
+          "whyItMatters": "This arrest highlights the complexities of corruption and its potential impact on political stability and public perception in Serbia.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Iran Blames US for Iraq Strike",
-          "body": "Iran has accused the United States of orchestrating a strike in Iraq that resulted in the deaths of three Iranians and an Iraqi citizen. This incident underscores the complex dynamics of regional conflicts and the impact of geopolitical tensions on civilian lives.",
-          "whyItMatters": "The incident highlights the potential for conflict and the role of external actors in shaping regional stability.",
+          "title": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
+          "body": "The US Red Cross has criticized a $25 million sale of its historic headquarters to a Trump family organization, emphasizing the importance of preserving cultural heritage and public service values.",
+          "whyItMatters": "This event reflects broader concerns about the preservation of historical landmarks and the role of international organizations in maintaining cultural integrity.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-22T11:49:08.464Z"
+      "updatedAt": "2026-12-22T19:29:11.942Z"
     },
     "science": {
-      "kicker": "Science & Technology",
-      "summary": "Today's lens covers scientific advancements, environmental concerns, and research breakthroughs impacting academia and technology.",
+      "kicker": "Science & Nature",
+      "summary": "Today's lens covers environmental disasters, scientific breakthroughs, and celestial events impacting students globally.",
       "stories": [
         {
-          "title": "Charity raises £13m to save historic estate",
-          "body": "A charity has raised £13 million to save a historic estate, highlighting the importance of preserving cultural heritage. The initiative aims to protect the estate from potential environmental threats and ensure its preservation for future generations.",
-          "whyItMatters": "Preserving cultural heritage is vital for maintaining historical and educational value, and such efforts can inspire public support for conservation initiatives.",
+          "title": "Peru's Second Deadly Mudslide Claims 23 Lives",
+          "body": "A second deadly mudslide struck Peru on December 22, 2026, killing at least 23 people. The disaster occurred in the Andean region, where heavy rainfall and unstable terrain contribute to frequent landslides. This follows a similar incident in 2025, highlighting the vulnerability of mountainous regions to natural disasters.",
+          "whyItMatters": "Understanding the impact of climate-related natural disasters is crucial for disaster preparedness and environmental policy.",
           "sources": [
             {
               "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
-          "body": "A team of scientists has identified a worm that deletes 61% of its own DNA, revealing new insights into genetic mechanisms and potential applications in biotechnology. The discovery could lead to breakthroughs in understanding DNA repair and genetic engineering.",
-          "whyItMatters": "This discovery may advance research in genetics and biotechnology, offering possibilities for medical treatments and evolutionary studies.",
+          "title": "Stanford Scientists Discover Seafood That May Reverse Aging",
+          "body": "Stanford University researchers have identified a type of seafood that may reverse aging signs in animals. The discovery, made through laboratory experiments, suggests potential applications in anti-aging research and medicine. The findings could lead to new treatments for age-related diseases.",
+          "whyItMatters": "Advancements in anti-aging research may revolutionize healthcare and extend human lifespan, influencing future medical and biological research.",
           "sources": [
             {
               "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm"
+              "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm"
             }
           ]
         },
         {
-          "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
-          "body": "A research team uncovered a 416,000-year-old warning beneath Greenland’s ice, providing insights into past climate patterns and potential future climate changes. The findings could help scientists better predict and understand global climate shifts.",
-          "whyItMatters": "Understanding past climate patterns is crucial for forecasting future environmental changes and informing climate policy and research.",
+          "title": "Moon Rocks Reveal Unique Chemical Signature",
+          "body": "A study of moon rocks sealed since 1972 has revealed a chemical signature unlike any found on Earth. The findings provide insights into the moon's composition and the history of its formation. This discovery could enhance our understanding of planetary science and the early solar system.",
+          "whyItMatters": "Understanding the composition of celestial bodies can inform planetary science and space exploration, guiding future missions and research.",
           "sources": [
             {
               "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm"
+              "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-22T11:49:08.464Z"
+      "updatedAt": "2026-12-22T19:29:11.942Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Today's lens covers key economic developments, including US Congress passing AI chip export restrictions, UK government borrowing, and Japan's defense spending.",
+      "summary": "Today's lens covers economic developments, including a UK government borrowing less than expected, a US Red Cross criticism of a Trump family organization's sale, and a French proposal for a multinational force in Lebanon.",
       "stories": [
         {
-          "title": "US Congress Passes AI Chip Export Restrictions",
-          "body": "The US Congress has passed legislation restricting the export of AI chips, in response to a scandal involving Nvidia, which faced scrutiny over its supply chain practices. The move aims to address concerns about the potential misuse of advanced technology and ensure ethical standards in the semiconductor industry.",
-          "whyItMatters": "This legislation reflects growing global concerns about the ethical and geopolitical implications of AI technology.",
-          "sources": [
-            {
-              "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "UK Government Borrows Less Than Expected in November",
-          "body": "The UK government reported lower borrowing levels in November 2026, indicating improved financial management and reduced reliance on public debt. This development could signal a shift in fiscal policy and economic stability in the UK.",
-          "whyItMatters": "Lower government borrowing may indicate a more resilient financial system, which could have implications for future economic planning and public spending.",
+          "title": "UK government borrows less than expected in November",
+          "body": "The UK government reported borrowing less than expected in November 2026, reflecting a potential shift in fiscal policy or improved economic conditions. This could signal a trend of reduced public debt or increased financial stability.",
+          "whyItMatters": "A reduction in government borrowing may indicate improved economic confidence or a shift in fiscal strategy.",
           "sources": [
             {
               "name": "BBC Business",
@@ -120,19 +105,30 @@
           ]
         },
         {
-          "title": "Japan's $410bn Defence Overhaul",
-          "body": "Japan has announced a $410 billion defense overhaul, aimed at modernizing its military capabilities and countering potential threats from China. This investment underscores Japan's strategic focus on national security and technological advancement.",
-          "whyItMatters": "Japan's defense spending reflects its commitment to maintaining a strong military and adapting to evolving regional security dynamics.",
+          "title": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
+          "body": "The US Red Cross criticized the sale of its historic headquarters to a Trump family organization, highlighting concerns over the preservation of cultural heritage and the potential impact on the organization's mission and reputation.",
+          "whyItMatters": "The sale raises questions about the balance between corporate interests and public good, and the role of non-profits in preserving historical landmarks.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "France’s Macron proposes new multinational force in Lebanon",
+          "body": "French President Macron proposed a new multinational force in Lebanon to address security concerns, signaling a potential shift in regional security strategies and the role of international cooperation in conflict zones.",
+          "whyItMatters": "This proposal reflects the growing importance of international collaboration in managing regional security and stability.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-22T11:49:08.464Z"
+      "updatedAt": "2026-12-22T19:29:11.942Z"
     }
   }
 }
