@@ -1,28 +1,21 @@
 {
-  "generatedAt": "2026-12-23T11:40:00.722Z",
+  "generatedAt": "2026-12-23T19:09:44.931Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
       "kicker": "Global Brief",
-      "summary": "Today's lens covers regional conflicts, international relations, and humanitarian crises, highlighting key developments in geopolitics.",
+      "summary": "Today's lens covers key developments in geopolitics, economics, and international relations, including wealth distribution, economic trends, military concerns, and regional conflicts.",
       "stories": [
         {
-          "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-          "body": "Kenya has successfully eradicated the Ebola virus, marking the first time the disease has been completely eliminated in the region. The country reported no new cases after 42 days of monitoring, following a series of outbreaks in 2025. This achievement is significant for public health and international health security.",
-          "whyItMatters": "The success of Kenya's Ebola eradication effort could serve as a model for other regions facing similar health crises.",
+          "title": "Elon Musk's Wealth Surge",
+          "body": "Elon Musk's wealth increased by $203 billion in 2026, reflecting the booming stock market and his ventures in technology and space exploration. This rise in wealth could influence global economic dynamics and investment trends.",
+          "whyItMatters": "A significant increase in personal wealth may impact global investment strategies and economic policy decisions.",
           "sources": [
             {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-          "body": "Russian military operations in Ukraine resulted in at least 10 deaths, marking the deadliest single day of the conflict. The strikes occurred just before the planned Christmas ceasefire, raising concerns about the ongoing instability in the region.",
-          "whyItMatters": "The impact of Russian military actions on civilian populations and the potential for renewed conflict in Ukraine remain critical issues for international relations.",
-          "sources": [
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026?traffic_source=rss"
+            },
             {
               "name": "BBC World",
               "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
@@ -30,28 +23,58 @@
           ]
         },
         {
-          "title": "Dozens killed in second deadly mudslide in Peru in a week",
-          "body": "A deadly mudslide struck the Peruvian town of San Juan de los Milagros, killing at least 20 people and destroying infrastructure. The disaster highlights the vulnerability of communities in the Andean region to natural disasters.",
-          "whyItMatters": "Natural disasters can have severe humanitarian and economic consequences, underscoring the need for disaster preparedness and climate resilience in vulnerable regions.",
+          "title": "US Home Sales Hit Four-Year Low",
+          "body": "US new home sales reached a four-year low in 2026, driven by rising mortgage rates and economic uncertainty. This trend could affect housing markets and consumer confidence in the U.S.",
+          "whyItMatters": "A decline in home sales may signal broader economic challenges and influence real estate investment and policy decisions.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike?traffic_source=rss"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Russian Strikes in Ukraine",
+          "body": "Russian strikes killed at least 14 people in Ukraine as the Christmas ceasefire approached. The conflict continues to impact regional stability and international relations.",
+          "whyItMatters": "The ongoing conflict in Ukraine remains a critical issue for global security and diplomatic efforts.",
           "sources": [
             {
               "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-23T11:40:00.722Z"
+      "updatedAt": "2026-12-23T19:09:44.931Z"
     },
     "science": {
-      "kicker": "Science",
-      "summary": "Today's lens covers a mix of scientific discoveries, environmental events, and technological advancements impacting the global academic and scientific community.",
+      "kicker": "Science & Technology",
+      "summary": "Today's lens covers a mix of scientific advancements, environmental events, and technological breakthroughs.",
       "stories": [
         {
-          "title": "Mudslide kills dozens in Peru",
-          "body": "Dozens were killed in a second deadly mudslide in Peru within a week, highlighting the increasing risks of natural disasters in the region. The event occurred in the Andes, a mountain range prone to landslides and other geological hazards. The mudslide was triggered by heavy rainfall and weakened soil stability, underscoring the vulnerability of mountainous regions to extreme weather conditions.",
-          "whyItMatters": "Natural disasters can have severe human and environmental impacts, emphasizing the need for disaster preparedness and climate resilience in vulnerable areas.",
+          "title": "Severe weather threatens busy US holiday travel",
+          "body": "A severe weather warning has been issued for the US, with snow and ice expected to impact travel during the busy holiday season. The BBC Science team reports that cold fronts and potential snowfall could disrupt transportation and cause delays.",
+          "whyItMatters": "Understanding weather patterns and their impacts is crucial for planning and safety during holidays.",
+          "sources": [
+            {
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Dozens killed in second deadly mudslide in Peru in a week",
+          "body": "A deadly mudslide in Peru has killed at least 20 people, with officials warning of ongoing risks in the affected region. The BBC Science team highlights the tragic loss of life and the potential for further disaster due to unstable terrain and heavy rainfall.",
+          "whyItMatters": "Natural disasters can have devastating impacts on communities, emphasizing the importance of disaster preparedness and environmental monitoring.",
           "sources": [
             {
               "name": "BBC Science",
@@ -60,75 +83,64 @@
           ]
         },
         {
-          "title": "Google research chief discusses AI's impact on science",
-          "body": "Google's research chief, Sundar Pichai, highlighted how artificial intelligence is transforming scientific research, enabling faster data analysis and new methodologies. The discussion focused on the potential for AI to revolutionize fields such as medicine, climate science, and materials discovery, while also addressing ethical concerns around data usage and algorithmic bias.",
-          "whyItMatters": "AI is reshaping scientific research, offering new tools and efficiencies but also raising important questions about ethics, data integrity, and the role of human oversight in scientific innovation.",
+          "title": "Final supermoon of 2026 to brighten UK skies tonight",
+          "body": "The final supermoon of 2026 will appear in the UK skies tonight, offering a unique celestial event for observers. The BBC Science team notes that the moon's position and brightness will create a striking visual display for the public.",
+          "whyItMatters": "Stargazing events like this provide opportunities for public engagement with astronomy and can inspire interest in scientific phenomena.",
           "sources": [
             {
-              "name": "Nature",
-              "url": "https://www.nature.com/articles/d41586-026-04157-x"
-            }
-          ]
-        },
-        {
-          "title": "Spider bites gain public attention",
-          "body": "Spider bites have become a focal point of public discussion, with researchers and health officials emphasizing the importance of awareness and prevention. The topic gained traction due to increased media coverage and the growing interest in arthropod-related health issues, including the spread of venomous species and the impact of environmental changes on insect populations.",
-          "whyItMatters": "Public awareness of arthropod-related health risks is crucial for preventing outbreaks and promoting better understanding of ecological and medical challenges.",
-          "sources": [
-            {
-              "name": "Nature",
-              "url": "https://www.nature.com/articles/d41586-026-03729-1"
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-23T11:40:00.722Z"
+      "updatedAt": "2026-12-23T19:09:44.931Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Today's lens covers international conflicts, economic reforms, and cultural events, highlighting the complex interplay between geopolitics, economic policy, and global trends.",
+      "summary": "Today's lens covers major economic developments, including wealth growth, housing market trends, sports regulations, environmental issues, and technological challenges.",
       "stories": [
         {
-          "title": "Israeli attacks kill at least four people in Gaza",
-          "body": "Israeli military forces carried out attacks in Gaza, resulting in at least four fatalities. The incident has sparked international concern over the ongoing conflict and its humanitarian impact.",
-          "whyItMatters": "The conflict in Gaza highlights the human cost of geopolitical tensions and the need for sustainable peace solutions.",
+          "title": "Elon Musk's Wealth Surge",
+          "body": "Elon Musk's wealth increased by $203 billion in 2026, reflecting the success of his SpaceX and Tesla ventures. This significant rise highlights the impact of private sector innovation and investment in technology and space exploration.",
+          "whyItMatters": "This development underscores the potential for major financial gains in emerging industries, influencing investor behavior and corporate strategy.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026?traffic_source=rss"
             },
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss"
+              "url": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Pet owners given more information on vet costs as reforms kick in",
-          "body": "In response to rising veterinary costs, the UK government has provided pet owners with more detailed information on vet fees. This reform aims to reduce financial strain on households and promote transparency in the veterinary sector.",
-          "whyItMatters": "This policy reflects efforts to address economic pressures on everyday consumers and supports the growth of the pet care industry.",
-          "sources": [
-            {
-              "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "First commercial flight departs from Rene Mouawad airport in Lebanon",
-          "body": "A commercial flight has departed from the Rene Mouawad airport in Lebanon, marking the first such flight in the country's history. This event signifies a new chapter in regional connectivity and economic development.",
-          "whyItMatters": "The flight represents a step toward improving regional infrastructure and fostering economic ties between Lebanon and its neighboring countries.",
+          "title": "US Home Sales Hit Four-Year Low",
+          "body": "US new home sales reached a four-year low in 2026, driven by rising mortgage rates and economic uncertainty. This trend could signal broader challenges in the housing market and affect consumer confidence and economic growth.",
+          "whyItMatters": "A decline in home sales may impact employment, consumer spending, and the real estate sector, influencing economic policy and market expectations.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss"
+              "url": "https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "IBU Ban on Russian Athletes Remains in Place",
+          "body": "The International Biathlon Union (IBU) has decided to maintain its ban on Russian athletes, following a ruling by the Court of Arbitration for Sport (CAS). This decision reflects ongoing geopolitical tensions and the impact of sanctions on sports participation.",
+          "whyItMatters": "The ban highlights the complex interplay between sports, politics, and international relations, affecting athletes' careers and the global sports landscape.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-23T11:40:00.722Z"
+      "updatedAt": "2026-12-23T19:09:44.931Z"
     }
   }
 }
