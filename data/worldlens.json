@@ -1,134 +1,154 @@
 {
-  "generatedAt": "2026-12-22T19:29:11.942Z",
+  "generatedAt": "2026-12-23T00:35:11.110Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
-      "kicker": "Geopolitics",
-      "summary": "Today's lens covers a range of geopolitical developments, including legal and human rights issues, international relations, and sports events.",
+      "kicker": "Global Brief",
+      "summary": "Today's lens covers a mix of geopolitical developments, including a potential escalation in the Ukraine-Russia conflict, a US military decision, and a public health crisis in Switzerland.",
       "stories": [
         {
-          "title": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
-          "body": "A sixth man has been jailed in a case involving the sexual abuse of a British woman, similar to the Pelicot case. The case highlights ongoing concerns about sexual misconduct and legal accountability in the UK.",
-          "whyItMatters": "This case underscores the importance of legal justice and the prevention of sexual abuse, particularly in contexts where such crimes may go unnoticed or unaddressed.",
+          "title": "Iranian military response to Iraq attack",
+          "body": "Iran's Islamic Revolutionary Guard Corps (IRGC) claimed four Iranian nationals were killed in a recent attack in Iraq. The IRGC vowed a strong response to the incident, which has raised concerns about regional tensions and potential military escalation in the Middle East.",
+          "whyItMatters": "The incident highlights the ongoing instability in the region and the potential for increased conflict between Iran and its regional allies.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
-          "body": "A Serbian ex-PM has been arrested for alleged corruption, raising questions about the political landscape in Serbia. This development could influence future political dynamics and public trust in leadership.",
-          "whyItMatters": "This arrest highlights the complexities of corruption and its potential impact on political stability and public perception in Serbia.",
+          "title": "US approves $12 billion ballistic warning system for Saudi Arabia",
+          "body": "The United States has approved a $12 billion ballistic warning system for Saudi Arabia, aimed at enhancing its defense capabilities. This decision is seen as a strategic move to bolster regional security and counter potential threats from Iran and other regional actors.",
+          "whyItMatters": "The system reflects the US's commitment to maintaining a strong military presence in the Middle East and addressing growing security concerns in the region.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
-          "body": "The US Red Cross has criticized a $25 million sale of its historic headquarters to a Trump family organization, emphasizing the importance of preserving cultural heritage and public service values.",
-          "whyItMatters": "This event reflects broader concerns about the preservation of historical landmarks and the role of international organizations in maintaining cultural integrity.",
+          "title": "Swiss border city quarantined due to measles outbreak",
+          "body": "More than 70 people in the Swiss border city of Lenzburg have been quarantined due to a measles outbreak. The outbreak has raised concerns about public health and the potential for further spread of the disease in the region.",
+          "whyItMatters": "The outbreak underscores the importance of public health measures and the need for vigilance in preventing the spread of infectious diseases in densely populated areas.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-22T19:29:11.942Z"
+      "updatedAt": "2026-12-23T00:35:11.110Z"
     },
     "science": {
-      "kicker": "Science & Nature",
-      "summary": "Today's lens covers environmental disasters, scientific breakthroughs, and celestial events impacting students globally.",
+      "kicker": "Science & Technology",
+      "summary": "Today's lens covers meteorological events, space exploration, environmental science, and advances in artificial intelligence and biotechnology.",
       "stories": [
         {
-          "title": "Peru's Second Deadly Mudslide Claims 23 Lives",
-          "body": "A second deadly mudslide struck Peru on December 22, 2026, killing at least 23 people. The disaster occurred in the Andean region, where heavy rainfall and unstable terrain contribute to frequent landslides. This follows a similar incident in 2025, highlighting the vulnerability of mountainous regions to natural disasters.",
-          "whyItMatters": "Understanding the impact of climate-related natural disasters is crucial for disaster preparedness and environmental policy.",
+          "title": "Meteor showers and a double rainbow",
+          "body": "In 2026, meteor showers are expected to be visible across the globe, with some observers reporting a double rainbow phenomenon. The BBC Science team notes that such events are often linked to atmospheric conditions and solar activity, though the exact cause of the double rainbow remains unclear.",
+          "whyItMatters": "Understanding meteorological patterns can help improve weather forecasting and public safety.",
           "sources": [
             {
               "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss"
             },
             {
               "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "SpaceX's historic double catch of Starship rocket",
+          "body": "SpaceX achieved a historic milestone by successfully catching two pieces of the Starship rocket during a test flight. This event highlights advancements in space exploration and the potential for future deep-space missions.",
+          "whyItMatters": "This achievement demonstrates progress in reusable spacecraft technology, which is critical for reducing the cost of space travel.",
+          "sources": [
+            {
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Alzheimer’s research breakthrough",
+          "body": "Scientists at Stanford have discovered a seafood that may reverse signs of aging, potentially offering new treatments for neurodegenerative diseases like Alzheimer’s. This discovery could revolutionize approaches to age-related cognitive decline.",
+          "whyItMatters": "Advances in biotechnology may lead to new therapies for age-related conditions, improving quality of life for aging populations.",
+          "sources": [
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm"
+            },
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm"
+            }
+          ]
+        }
+      ],
+      "mode": "GitHub Action · local Qwen",
+      "updatedAt": "2026-12-23T00:35:11.110Z"
+    },
+    "economy": {
+      "kicker": "Economic",
+      "summary": "Today's lens covers economic developments, including inflation, trade, and public health concerns, with a focus on global impacts.",
+      "stories": [
+        {
+          "title": "TV Prices Rise Amid Inflation",
+          "body": "British prices for television have been rising faster than inflation, according to the BBC. This could affect consumer spending and media consumption habits, potentially leading to shifts in how people access and pay for content.",
+          "whyItMatters": "The rising cost of TV could influence media consumption trends and economic spending patterns.",
+          "sources": [
+            {
+              "name": "BBC Business",
+              "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Business",
               "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Stanford Scientists Discover Seafood That May Reverse Aging",
-          "body": "Stanford University researchers have identified a type of seafood that may reverse aging signs in animals. The discovery, made through laboratory experiments, suggests potential applications in anti-aging research and medicine. The findings could lead to new treatments for age-related diseases.",
-          "whyItMatters": "Advancements in anti-aging research may revolutionize healthcare and extend human lifespan, influencing future medical and biological research.",
+          "title": "Iran Condemns Attack in Iraq",
+          "body": "Iranian officials condemned an attack in Iraq, claiming four Iranians were killed, and vowed to respond. This incident highlights ongoing tensions in the region, which could impact regional stability and international relations.",
+          "whyItMatters": "Regional conflicts can affect global security and trade dynamics, influencing political and economic decisions.",
           "sources": [
             {
-              "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Moon Rocks Reveal Unique Chemical Signature",
-          "body": "A study of moon rocks sealed since 1972 has revealed a chemical signature unlike any found on Earth. The findings provide insights into the moon's composition and the history of its formation. This discovery could enhance our understanding of planetary science and the early solar system.",
-          "whyItMatters": "Understanding the composition of celestial bodies can inform planetary science and space exploration, guiding future missions and research.",
+          "title": "US Approves $12bn Ballistic Warning System for Saudi Arabia",
+          "body": "The US has approved a $12 billion ballistic warning system for Saudi Arabia, aimed at enhancing defense capabilities. This development could influence regional security strategies and military spending in the Middle East.",
+          "whyItMatters": "Military spending and defense systems can impact regional stability and international trade relations.",
           "sources": [
             {
-              "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-22T19:29:11.942Z"
-    },
-    "economy": {
-      "kicker": "Economic",
-      "summary": "Today's lens covers economic developments, including a UK government borrowing less than expected, a US Red Cross criticism of a Trump family organization's sale, and a French proposal for a multinational force in Lebanon.",
-      "stories": [
-        {
-          "title": "UK government borrows less than expected in November",
-          "body": "The UK government reported borrowing less than expected in November 2026, reflecting a potential shift in fiscal policy or improved economic conditions. This could signal a trend of reduced public debt or increased financial stability.",
-          "whyItMatters": "A reduction in government borrowing may indicate improved economic confidence or a shift in fiscal strategy.",
-          "sources": [
-            {
-              "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
-          "body": "The US Red Cross criticized the sale of its historic headquarters to a Trump family organization, highlighting concerns over the preservation of cultural heritage and the potential impact on the organization's mission and reputation.",
-          "whyItMatters": "The sale raises questions about the balance between corporate interests and public good, and the role of non-profits in preserving historical landmarks.",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "title": "France’s Macron proposes new multinational force in Lebanon",
-          "body": "French President Macron proposed a new multinational force in Lebanon to address security concerns, signaling a potential shift in regional security strategies and the role of international cooperation in conflict zones.",
-          "whyItMatters": "This proposal reflects the growing importance of international collaboration in managing regional security and stability.",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss"
-            }
-          ]
-        }
-      ],
-      "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-22T19:29:11.942Z"
+      "updatedAt": "2026-12-23T00:35:11.110Z"
     }
   }
 }
