@@ -1,150 +1,142 @@
 {
-  "generatedAt": "2026-12-24T11:43:44.900Z",
+  "generatedAt": "2026-12-24T18:58:29.493Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
       "kicker": "Global Brief",
-      "summary": "Today's lens covers a mix of international events, including natural disasters, political developments, and global trade agreements, highlighting the interconnected nature of modern geopolitics.",
+      "summary": "Today's lens covers a range of international developments, including political tensions, sports events, and technological concerns.",
       "stories": [
         {
-          "title": "US Storms and Travel Delays",
-          "body": "A stormy Christmas Eve is expected to disrupt travel for millions of Americans, with the BBC World report noting potential delays and cancellations due to severe weather conditions. The Al Jazeera outlet also reports on holiday travel disruptions across the US, emphasizing the impact of weather on global mobility.",
-          "whyItMatters": "Weather-related disruptions can significantly affect global travel and economic activity, highlighting the vulnerability of international logistics and the importance of preparedness.",
+          "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+          "body": "Hezbollah has paused its protests in Lebanon for the holiday season, with the Prime Minister condemning the rioters. The decision comes as tensions in the region remain high, with ongoing conflicts and political instability affecting the country's stability.",
+          "whyItMatters": "The pause in protests highlights the fragile balance between security and civil unrest in Lebanon.",
           "sources": [
             {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss"
             },
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss"
+              "url": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Gaza and International Stabilization Force Deployment",
-          "body": "The Al Jazeera report highlights the deployment of the International Stabilization Force in Gaza by February, following an Israeli strike that killed two civilians. The BBC World report also notes the ongoing conflict in Gaza and the potential for extended truces, though the future of the ceasefire remains uncertain.",
-          "whyItMatters": "The deployment of international forces in conflict zones underscores the complex dynamics of peacekeeping and the challenges of achieving sustainable ceasefire agreements.",
+          "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+          "body": "Ethiopian President Abiy warns Sudan's paramilitary force, the RSF, to avoid the border to prevent potential conflict. This development comes amid growing tensions between the two countries, with historical disputes and regional instability contributing to the situation.",
+          "whyItMatters": "The warning underscores the potential for escalation in regional conflicts, particularly in the Horn of Africa.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss"
             },
             {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Russia-Ukraine Ceasefire and Trade Agreements",
-          "body": "The Al Jazeera report details the beginning of a Russia-Ukraine ceasefire, though it acknowledges the historical difficulty of such agreements. The BBC World report notes a trade truce between the US and China that is set to extend for six months, reflecting the geopolitical tensions and trade negotiations in the region.",
-          "whyItMatters": "The balance between ceasefire agreements and trade relations highlights the delicate interplay between military and economic diplomacy in conflict zones.",
+          "title": "India beats Sri Lanka in T20 series to seal 2-0 victory",
+          "body": "India secured a 30-run victory over Sri Lanka in a T20 match, marking their first series win in the competition. The win is significant for the team's morale and their bid to claim the title in the tournament.",
+          "whyItMatters": "The victory highlights the competitive nature of international cricket and the importance of performance under pressure.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss"
+              "url": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss"
             },
             {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-24T11:43:44.900Z"
+      "updatedAt": "2026-12-24T18:58:29.493Z"
     },
     "science": {
       "kicker": "Science & Nature",
-      "summary": "Today's lens covers weather disruptions, astronomical events, and scientific advancements impacting students.",
+      "summary": "Today's lens covers a range of scientific developments, from climate-related warnings to space discoveries and health research.",
       "stories": [
         {
-          "title": "Stormy Christmas Eve and travel disruptions",
-          "body": "A stormy Christmas Eve is expected, causing travel disruptions for millions of Americans. The BBC Science reports that weather conditions may affect travel plans, particularly in the US. This event highlights the impact of weather on daily life and the importance of preparedness.",
-          "whyItMatters": "Weather events can significantly affect travel and daily activities, emphasizing the need for awareness and planning.",
+          "title": "Flood Damage in Developing Nations",
+          "body": "In a developing nation, a couple was told to move their caravan due to flood damage. This highlights the increasing impact of climate change on vulnerable communities, with rising sea levels and extreme weather events threatening infrastructure and livelihoods.",
+          "whyItMatters": "Climate change is exacerbating natural disasters, affecting both human and ecological systems.",
           "sources": [
             {
               "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Final supermoon of 2026 lights up sky",
-          "body": "The final supermoon of 2026 will illuminate the sky across Scotland and the UK, offering a celestial event for observers. The BBC Science notes that supermoons occur when the Moon is at perigee, making it appear larger and brighter. This event provides an opportunity for public observation and appreciation of natural phenomena.",
-          "whyItMatters": "Supermoons are rare astronomical events that can captivate the public and foster an interest in astronomy and natural phenomena.",
+          "title": "Mediterranean Tsunami Warning",
+          "body": "UNESCO has issued a warning that a Mediterranean tsunami is inevitable due to tectonic activity. This underscores the need for improved early warning systems and disaster preparedness in coastal regions.",
+          "whyItMatters": "Tsunami warnings highlight the importance of geological monitoring and public education in mitigating risks from natural disasters.",
           "sources": [
             {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/c3zxxrypp5j7o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss"
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm"
             }
           ]
         },
         {
-          "title": "Scientific breakthroughs in organic photovoltaics",
-          "body": "A study in Nature highlights a breakthrough in stabilizing low work function materials using basic phenoxides, advancing the development of organic photovoltaics. This research could lead to more efficient solar energy technologies, contributing to sustainable energy solutions for students and researchers.",
-          "whyItMatters": "Scientific advancements in renewable energy technologies are crucial for addressing global energy needs and sustainability challenges.",
+          "title": "Space Discovery: Christmas Tree Star Cluster",
+          "body": "NASA released an image of the 'Christmas Tree' star cluster, a massive star formation visible in the night sky. This discovery offers insights into star formation processes and the evolution of galaxies.",
+          "whyItMatters": "Space discoveries contribute to our understanding of cosmic phenomena and can inspire public interest in astronomy and space exploration.",
           "sources": [
             {
-              "name": "Nature",
-              "url": "https://www.nature.com/articles/s41586-026-11569-2"
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-24T11:43:44.900Z"
+      "updatedAt": "2026-12-24T18:58:29.493Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Today's lens covers economic developments, including a potential UK exit from the EU, a trade truce between the US and China, and a flood disaster in Nepal. These events highlight the complex interplay between economic stability, geopolitical dynamics, and natural disasters.",
+      "summary": "Today's lens covers a mix of economic developments, including a ban on Meta smart glasses in the Netherlands, a trade truce extension, and a UK stock market takeover. It also includes sports and political news.",
       "stories": [
         {
-          "title": "Imperial Brands to Exit London in £30bn Takeover",
-          "body": "Tobacco giant Imperial Brands is set to leave London in a £30 billion takeover, marking a significant shift in the UK's economic landscape. The move is expected to impact the UK's tobacco industry and potentially affect employment and trade.",
-          "whyItMatters": "The potential exit of a major UK company could influence domestic economic policies and trade relations.",
+          "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+          "body": "Hezbollah has paused its protests in Lebanon for the holiday season, with the Prime Minister condemning the rioters. The decision comes as tensions in the region remain high, with ongoing conflicts and political instability. The pause is seen as a temporary measure to prevent further violence and ensure public safety.",
+          "whyItMatters": "The decision by Hezbollah to pause protests highlights the fragile balance between political demands and security concerns in Lebanon.",
           "sources": [
             {
-              "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "US and China Agree to Extend Trade Truce by Six Months",
-          "body": "The US and China have agreed to extend their trade truce by six months, aiming to stabilize trade relations amid ongoing geopolitical tensions. This agreement could have implications for global trade and economic cooperation.",
-          "whyItMatters": "A prolonged trade truce between two major economies could affect global trade flows and economic stability.",
+          "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+          "body": "A Dutch court has ordered Meta to halt the sale of smart glasses due to privacy concerns. The ruling comes as users express worries about data collection and surveillance practices. The decision is part of a broader trend of consumer skepticism toward tech companies' data handling policies.",
+          "whyItMatters": "The ruling reflects growing public concern over data privacy and the increasing role of technology in personal lives.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "US and China agree to extend trade truce by six months",
+          "body": "The United States and China have agreed to extend their trade truce by six months, signaling a temporary pause in trade disputes. The agreement aims to reduce tensions and facilitate negotiations on key trade issues. This development is significant for global trade relations and economic cooperation.",
+          "whyItMatters": "The extension of the trade truce represents a potential step toward resolving long-standing trade disputes and fostering economic stability in the region.",
           "sources": [
             {
               "name": "BBC Business",
               "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
             }
           ]
-        },
-        {
-          "title": "Nepal Floods Cause Death Toll of 4,568",
-          "body": "The death toll from the Nepal flood disaster has risen to 4,568, highlighting the devastating impact of natural disasters on vulnerable populations. The situation underscores the importance of disaster preparedness and humanitarian aid.",
-          "whyItMatters": "Natural disasters can have severe economic and social consequences, emphasizing the need for effective disaster response and relief efforts.",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss"
-            }
-          ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-24T11:43:44.900Z"
+      "updatedAt": "2026-12-24T18:58:29.493Z"
     }
   }
 }
