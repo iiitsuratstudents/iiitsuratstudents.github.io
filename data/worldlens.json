@@ -1,70 +1,62 @@
 {
-  "generatedAt": "2026-12-23T19:09:44.931Z",
+  "generatedAt": "2026-12-24T00:31:11.690Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
       "kicker": "Global Brief",
-      "summary": "Today's lens covers key developments in geopolitics, economics, and international relations, including wealth distribution, economic trends, military concerns, and regional conflicts.",
+      "summary": "Today's lens covers key developments in geopolitics, technology, and humanitarian issues, highlighting the complex interplay of international relations, technological advancements, and ongoing conflicts.",
       "stories": [
         {
-          "title": "Elon Musk's Wealth Surge",
-          "body": "Elon Musk's wealth increased by $203 billion in 2026, reflecting the booming stock market and his ventures in technology and space exploration. This rise in wealth could influence global economic dynamics and investment trends.",
-          "whyItMatters": "A significant increase in personal wealth may impact global investment strategies and economic policy decisions.",
+          "title": "Malaysia's Anwar survives Barisan Nasional exit, but tough tests lie ahead",
+          "body": "Malaysian Prime Minister Anwar Ibrahim has survived the exit of his ruling party, Barisan Nasional, from the national legislature, marking a significant political shift. The move signals the beginning of a new era for Malaysia's political landscape, with potential implications for governance and regional stability.",
+          "whyItMatters": "The political realignment in Malaysia could affect regional dynamics and the balance of power in Southeast Asia.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026?traffic_source=rss"
-            },
-            {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "US Home Sales Hit Four-Year Low",
-          "body": "US new home sales reached a four-year low in 2026, driven by rising mortgage rates and economic uncertainty. This trend could affect housing markets and consumer confidence in the U.S.",
-          "whyItMatters": "A decline in home sales may signal broader economic challenges and influence real estate investment and policy decisions.",
+          "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+          "body": "Iranian military forces have launched attacks on Saudi Arabia, with Houthi drones targeting Riyadh and four tankers ablaze in Hormuz Strait. These actions highlight the ongoing tensions in the Middle East and the potential for escalation in regional conflicts.",
+          "whyItMatters": "The conflict in the Middle East could impact global energy markets and regional stability, particularly for countries dependent on oil exports.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike?traffic_source=rss"
-            },
-            {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Russian Strikes in Ukraine",
-          "body": "Russian strikes killed at least 14 people in Ukraine as the Christmas ceasefire approached. The conflict continues to impact regional stability and international relations.",
-          "whyItMatters": "The ongoing conflict in Ukraine remains a critical issue for global security and diplomatic efforts.",
+          "title": "Musk's SpaceX restricts Starlink in Ukraine over drone use",
+          "body": "SpaceX has restricted the use of its Starlink satellite internet service in Ukraine due to concerns over drone use. This decision raises questions about the balance between technological capabilities and security concerns in conflict zones.",
+          "whyItMatters": "The restriction highlights the growing intersection of technology and military conflict, affecting global connectivity and cybersecurity.",
           "sources": [
             {
               "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-23T19:09:44.931Z"
+      "updatedAt": "2026-12-24T00:31:11.690Z"
     },
     "science": {
-      "kicker": "Science & Technology",
-      "summary": "Today's lens covers a mix of scientific advancements, environmental events, and technological breakthroughs.",
+      "kicker": "Science & Weather",
+      "summary": "Today's lens covers severe weather in the US, a deadly mudslide in Peru, and scientific advancements in biology and space.",
       "stories": [
         {
-          "title": "Severe weather threatens busy US holiday travel",
-          "body": "A severe weather warning has been issued for the US, with snow and ice expected to impact travel during the busy holiday season. The BBC Science team reports that cold fronts and potential snowfall could disrupt transportation and cause delays.",
-          "whyItMatters": "Understanding weather patterns and their impacts is crucial for planning and safety during holidays.",
+          "title": "Severe weather disrupts US holiday travel",
+          "body": "Severe weather swept across the US on the busiest travel day before Christmas, affecting thousands of travelers. The BBC Science reports that snow and ice storms disrupted flights and roadways, leading to delays and cancellations. This event highlights the vulnerability of transportation networks to extreme weather conditions.",
+          "whyItMatters": "Understanding the impact of extreme weather on travel can inform better disaster preparedness and infrastructure planning.",
           "sources": [
+            {
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
+            },
             {
               "name": "BBC Science",
               "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss"
@@ -72,9 +64,9 @@
           ]
         },
         {
-          "title": "Dozens killed in second deadly mudslide in Peru in a week",
-          "body": "A deadly mudslide in Peru has killed at least 20 people, with officials warning of ongoing risks in the affected region. The BBC Science team highlights the tragic loss of life and the potential for further disaster due to unstable terrain and heavy rainfall.",
-          "whyItMatters": "Natural disasters can have devastating impacts on communities, emphasizing the importance of disaster preparedness and environmental monitoring.",
+          "title": "Mudslide kills dozens in Peru",
+          "body": "A deadly mudslide occurred in Peru, killing at least dozens of people. The BBC Science notes that the event took place in a region prone to landslides, emphasizing the risks associated with geological instability. The incident underscores the need for improved disaster response and early warning systems in vulnerable areas.",
+          "whyItMatters": "Such disasters highlight the importance of geological research and community preparedness in mitigating risks.",
           "sources": [
             {
               "name": "BBC Science",
@@ -83,64 +75,64 @@
           ]
         },
         {
-          "title": "Final supermoon of 2026 to brighten UK skies tonight",
-          "body": "The final supermoon of 2026 will appear in the UK skies tonight, offering a unique celestial event for observers. The BBC Science team notes that the moon's position and brightness will create a striking visual display for the public.",
-          "whyItMatters": "Stargazing events like this provide opportunities for public engagement with astronomy and can inspire interest in scientific phenomena.",
+          "title": "Scientific breakthrough in organic photovoltaics",
+          "body": "A study published in Nature reveals that stabilizing low work function materials using basic phenoxides can significantly improve the efficiency of organic photovoltaic cells. This advancement could lead to more sustainable energy solutions and reduce reliance on traditional solar technologies.",
+          "whyItMatters": "Advancements in renewable energy technologies are critical for addressing climate change and energy sustainability.",
           "sources": [
             {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss"
+              "name": "Nature",
+              "url": "https://www.nature.com/articles/s41586-026-11569-2"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-23T19:09:44.931Z"
+      "updatedAt": "2026-12-24T00:31:11.690Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Today's lens covers major economic developments, including wealth growth, housing market trends, sports regulations, environmental issues, and technological challenges.",
+      "summary": "Today's lens covers economic developments, including trade negotiations, humanitarian efforts, and cultural events, highlighting the complex interplay of global economic forces.",
       "stories": [
         {
-          "title": "Elon Musk's Wealth Surge",
-          "body": "Elon Musk's wealth increased by $203 billion in 2026, reflecting the success of his SpaceX and Tesla ventures. This significant rise highlights the impact of private sector innovation and investment in technology and space exploration.",
-          "whyItMatters": "This development underscores the potential for major financial gains in emerging industries, influencing investor behavior and corporate strategy.",
+          "title": "Malaysia's Anwar survives Barisan Nasional exit",
+          "body": "Malaysian Prime Minister Anwar Ibrahim has survived the exit of his ruling party, Barisan Nasional, from the national government. This marks a significant shift in the political landscape of Malaysia, with new leadership expected to take over in the coming months. The transition will likely bring about changes in policy and governance, particularly in areas such as economic reform and social welfare.",
+          "whyItMatters": "The political transition in Malaysia could impact regional stability and economic policy, especially given the country's strategic location in Southeast Asia.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss"
             },
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss"
+              "name": "BBC Business",
+              "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "US Home Sales Hit Four-Year Low",
-          "body": "US new home sales reached a four-year low in 2026, driven by rising mortgage rates and economic uncertainty. This trend could signal broader challenges in the housing market and affect consumer confidence and economic growth.",
-          "whyItMatters": "A decline in home sales may impact employment, consumer spending, and the real estate sector, influencing economic policy and market expectations.",
+          "title": "US-China trade truce extended by six months",
+          "body": "The US and China have extended their trade truce for an additional six months, signaling a temporary pause in trade disputes. This development is significant for global trade dynamics, as it provides a much-needed break from the ongoing trade war and could lead to renewed negotiations on key trade issues such as technology and intellectual property.",
+          "whyItMatters": "The extension of the trade truce could influence global trade relations and set the stage for future negotiations on critical economic issues.",
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike?traffic_source=rss"
+              "name": "BBC Business",
+              "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "IBU Ban on Russian Athletes Remains in Place",
-          "body": "The International Biathlon Union (IBU) has decided to maintain its ban on Russian athletes, following a ruling by the Court of Arbitration for Sport (CAS). This decision reflects ongoing geopolitical tensions and the impact of sanctions on sports participation.",
-          "whyItMatters": "The ban highlights the complex interplay between sports, politics, and international relations, affecting athletes' careers and the global sports landscape.",
+          "title": "Myanmar to pause offensives over Christmas as air strikes continue",
+          "body": "Myanmar has paused its military offensives over Christmas as air strikes continue, reflecting the ongoing conflict in the region. This pause is intended to allow for a strategic pause in the military campaign, but the situation remains tense with the potential for further escalation. The decision highlights the complex dynamics of the conflict and the challenges of maintaining stability in a volatile region.",
+          "whyItMatters": "The pause in military operations in Myanmar could have significant implications for regional stability and the humanitarian situation in the area.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-23T19:09:44.931Z"
+      "updatedAt": "2026-12-24T00:31:11.690Z"
     }
   }
 }
