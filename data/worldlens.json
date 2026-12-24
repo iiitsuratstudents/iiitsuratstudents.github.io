@@ -1,57 +1,69 @@
 {
-  "generatedAt": "2026-12-24T00:31:11.690Z",
+  "generatedAt": "2026-12-24T11:43:44.900Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
       "kicker": "Global Brief",
-      "summary": "Today's lens covers key developments in geopolitics, technology, and humanitarian issues, highlighting the complex interplay of international relations, technological advancements, and ongoing conflicts.",
+      "summary": "Today's lens covers a mix of international events, including natural disasters, political developments, and global trade agreements, highlighting the interconnected nature of modern geopolitics.",
       "stories": [
         {
-          "title": "Malaysia's Anwar survives Barisan Nasional exit, but tough tests lie ahead",
-          "body": "Malaysian Prime Minister Anwar Ibrahim has survived the exit of his ruling party, Barisan Nasional, from the national legislature, marking a significant political shift. The move signals the beginning of a new era for Malaysia's political landscape, with potential implications for governance and regional stability.",
-          "whyItMatters": "The political realignment in Malaysia could affect regional dynamics and the balance of power in Southeast Asia.",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
-          "body": "Iranian military forces have launched attacks on Saudi Arabia, with Houthi drones targeting Riyadh and four tankers ablaze in Hormuz Strait. These actions highlight the ongoing tensions in the Middle East and the potential for escalation in regional conflicts.",
-          "whyItMatters": "The conflict in the Middle East could impact global energy markets and regional stability, particularly for countries dependent on oil exports.",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "title": "Musk's SpaceX restricts Starlink in Ukraine over drone use",
-          "body": "SpaceX has restricted the use of its Starlink satellite internet service in Ukraine due to concerns over drone use. This decision raises questions about the balance between technological capabilities and security concerns in conflict zones.",
-          "whyItMatters": "The restriction highlights the growing intersection of technology and military conflict, affecting global connectivity and cybersecurity.",
+          "title": "US Storms and Travel Delays",
+          "body": "A stormy Christmas Eve is expected to disrupt travel for millions of Americans, with the BBC World report noting potential delays and cancellations due to severe weather conditions. The Al Jazeera outlet also reports on holiday travel disruptions across the US, emphasizing the impact of weather on global mobility.",
+          "whyItMatters": "Weather-related disruptions can significantly affect global travel and economic activity, highlighting the vulnerability of international logistics and the importance of preparedness.",
           "sources": [
             {
               "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "Gaza and International Stabilization Force Deployment",
+          "body": "The Al Jazeera report highlights the deployment of the International Stabilization Force in Gaza by February, following an Israeli strike that killed two civilians. The BBC World report also notes the ongoing conflict in Gaza and the potential for extended truces, though the future of the ceasefire remains uncertain.",
+          "whyItMatters": "The deployment of international forces in conflict zones underscores the complex dynamics of peacekeeping and the challenges of achieving sustainable ceasefire agreements.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Russia-Ukraine Ceasefire and Trade Agreements",
+          "body": "The Al Jazeera report details the beginning of a Russia-Ukraine ceasefire, though it acknowledges the historical difficulty of such agreements. The BBC World report notes a trade truce between the US and China that is set to extend for six months, reflecting the geopolitical tensions and trade negotiations in the region.",
+          "whyItMatters": "The balance between ceasefire agreements and trade relations highlights the delicate interplay between military and economic diplomacy in conflict zones.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-24T00:31:11.690Z"
+      "updatedAt": "2026-12-24T11:43:44.900Z"
     },
     "science": {
-      "kicker": "Science & Weather",
-      "summary": "Today's lens covers severe weather in the US, a deadly mudslide in Peru, and scientific advancements in biology and space.",
+      "kicker": "Science & Nature",
+      "summary": "Today's lens covers weather disruptions, astronomical events, and scientific advancements impacting students.",
       "stories": [
         {
-          "title": "Severe weather disrupts US holiday travel",
-          "body": "Severe weather swept across the US on the busiest travel day before Christmas, affecting thousands of travelers. The BBC Science reports that snow and ice storms disrupted flights and roadways, leading to delays and cancellations. This event highlights the vulnerability of transportation networks to extreme weather conditions.",
-          "whyItMatters": "Understanding the impact of extreme weather on travel can inform better disaster preparedness and infrastructure planning.",
+          "title": "Stormy Christmas Eve and travel disruptions",
+          "body": "A stormy Christmas Eve is expected, causing travel disruptions for millions of Americans. The BBC Science reports that weather conditions may affect travel plans, particularly in the US. This event highlights the impact of weather on daily life and the importance of preparedness.",
+          "whyItMatters": "Weather events can significantly affect travel and daily activities, emphasizing the need for awareness and planning.",
           "sources": [
             {
               "name": "BBC Science",
@@ -64,20 +76,24 @@
           ]
         },
         {
-          "title": "Mudslide kills dozens in Peru",
-          "body": "A deadly mudslide occurred in Peru, killing at least dozens of people. The BBC Science notes that the event took place in a region prone to landslides, emphasizing the risks associated with geological instability. The incident underscores the need for improved disaster response and early warning systems in vulnerable areas.",
-          "whyItMatters": "Such disasters highlight the importance of geological research and community preparedness in mitigating risks.",
+          "title": "Final supermoon of 2026 lights up sky",
+          "body": "The final supermoon of 2026 will illuminate the sky across Scotland and the UK, offering a celestial event for observers. The BBC Science notes that supermoons occur when the Moon is at perigee, making it appear larger and brighter. This event provides an opportunity for public observation and appreciation of natural phenomena.",
+          "whyItMatters": "Supermoons are rare astronomical events that can captivate the public and foster an interest in astronomy and natural phenomena.",
           "sources": [
             {
               "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/c3zxxrypp5j7o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Scientific breakthrough in organic photovoltaics",
-          "body": "A study published in Nature reveals that stabilizing low work function materials using basic phenoxides can significantly improve the efficiency of organic photovoltaic cells. This advancement could lead to more sustainable energy solutions and reduce reliance on traditional solar technologies.",
-          "whyItMatters": "Advancements in renewable energy technologies are critical for addressing climate change and energy sustainability.",
+          "title": "Scientific breakthroughs in organic photovoltaics",
+          "body": "A study in Nature highlights a breakthrough in stabilizing low work function materials using basic phenoxides, advancing the development of organic photovoltaics. This research could lead to more efficient solar energy technologies, contributing to sustainable energy solutions for students and researchers.",
+          "whyItMatters": "Scientific advancements in renewable energy technologies are crucial for addressing global energy needs and sustainability challenges.",
           "sources": [
             {
               "name": "Nature",
@@ -87,21 +103,28 @@
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-24T00:31:11.690Z"
+      "updatedAt": "2026-12-24T11:43:44.900Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Today's lens covers economic developments, including trade negotiations, humanitarian efforts, and cultural events, highlighting the complex interplay of global economic forces.",
+      "summary": "Today's lens covers economic developments, including a potential UK exit from the EU, a trade truce between the US and China, and a flood disaster in Nepal. These events highlight the complex interplay between economic stability, geopolitical dynamics, and natural disasters.",
       "stories": [
         {
-          "title": "Malaysia's Anwar survives Barisan Nasional exit",
-          "body": "Malaysian Prime Minister Anwar Ibrahim has survived the exit of his ruling party, Barisan Nasional, from the national government. This marks a significant shift in the political landscape of Malaysia, with new leadership expected to take over in the coming months. The transition will likely bring about changes in policy and governance, particularly in areas such as economic reform and social welfare.",
-          "whyItMatters": "The political transition in Malaysia could impact regional stability and economic policy, especially given the country's strategic location in Southeast Asia.",
+          "title": "Imperial Brands to Exit London in £30bn Takeover",
+          "body": "Tobacco giant Imperial Brands is set to leave London in a £30 billion takeover, marking a significant shift in the UK's economic landscape. The move is expected to impact the UK's tobacco industry and potentially affect employment and trade.",
+          "whyItMatters": "The potential exit of a major UK company could influence domestic economic policies and trade relations.",
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss"
-            },
+              "name": "BBC Business",
+              "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "US and China Agree to Extend Trade Truce by Six Months",
+          "body": "The US and China have agreed to extend their trade truce by six months, aiming to stabilize trade relations amid ongoing geopolitical tensions. This agreement could have implications for global trade and economic cooperation.",
+          "whyItMatters": "A prolonged trade truce between two major economies could affect global trade flows and economic stability.",
+          "sources": [
             {
               "name": "BBC Business",
               "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
@@ -109,30 +132,19 @@
           ]
         },
         {
-          "title": "US-China trade truce extended by six months",
-          "body": "The US and China have extended their trade truce for an additional six months, signaling a temporary pause in trade disputes. This development is significant for global trade dynamics, as it provides a much-needed break from the ongoing trade war and could lead to renewed negotiations on key trade issues such as technology and intellectual property.",
-          "whyItMatters": "The extension of the trade truce could influence global trade relations and set the stage for future negotiations on critical economic issues.",
-          "sources": [
-            {
-              "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "Myanmar to pause offensives over Christmas as air strikes continue",
-          "body": "Myanmar has paused its military offensives over Christmas as air strikes continue, reflecting the ongoing conflict in the region. This pause is intended to allow for a strategic pause in the military campaign, but the situation remains tense with the potential for further escalation. The decision highlights the complex dynamics of the conflict and the challenges of maintaining stability in a volatile region.",
-          "whyItMatters": "The pause in military operations in Myanmar could have significant implications for regional stability and the humanitarian situation in the area.",
+          "title": "Nepal Floods Cause Death Toll of 4,568",
+          "body": "The death toll from the Nepal flood disaster has risen to 4,568, highlighting the devastating impact of natural disasters on vulnerable populations. The situation underscores the importance of disaster preparedness and humanitarian aid.",
+          "whyItMatters": "Natural disasters can have severe economic and social consequences, emphasizing the need for effective disaster response and relief efforts.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-24T00:31:11.690Z"
+      "updatedAt": "2026-12-24T11:43:44.900Z"
     }
   }
 }
