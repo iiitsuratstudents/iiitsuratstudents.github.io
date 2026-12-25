@@ -1,132 +1,128 @@
 {
-  "generatedAt": "2026-12-24T18:58:29.493Z",
+  "generatedAt": "2026-12-25T00:23:18.545Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
       "kicker": "Global Brief",
-      "summary": "Today's lens covers a range of international developments, including political tensions, sports events, and technological concerns.",
+      "summary": "Today's lens covers geopolitical developments, economic trends, and regional conflicts, highlighting the complex interplay of international relations and local events.",
       "stories": [
         {
-          "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
-          "body": "Hezbollah has paused its protests in Lebanon for the holiday season, with the Prime Minister condemning the rioters. The decision comes as tensions in the region remain high, with ongoing conflicts and political instability affecting the country's stability.",
-          "whyItMatters": "The pause in protests highlights the fragile balance between security and civil unrest in Lebanon.",
+          "title": "Iran claims US about tankers hitting mines in Hormuz",
+          "body": "Al Jazeera reports that the United States has accused Iran of lying about tankers hitting mines in Hormuz Strait. The claim comes as Iran continues to assert its military presence in the region, while the US emphasizes the importance of maritime security and the need for transparency in military activities. The dispute highlights tensions between regional powers and the ongoing impact of geopolitical conflicts.",
+          "whyItMatters": "The incident underscores the growing complexity of international relations and the importance of transparency in military operations.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
-          "body": "Ethiopian President Abiy warns Sudan's paramilitary force, the RSF, to avoid the border to prevent potential conflict. This development comes amid growing tensions between the two countries, with historical disputes and regional instability contributing to the situation.",
-          "whyItMatters": "The warning underscores the potential for escalation in regional conflicts, particularly in the Horn of Africa.",
+          "title": "Libya's eastern commander succession",
+          "body": "Al Jazeera reports that Libya's eastern commander has handed over military command to his son, marking a significant shift in leadership. This development reflects the ongoing instability in the region and the challenges of maintaining control in a volatile political landscape. The succession highlights the personal and political dimensions of military leadership in conflict zones.",
+          "whyItMatters": "The succession of military command in Libya reflects the broader challenges of governance and stability in conflict-ridden areas.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "India beats Sri Lanka in T20 series to seal 2-0 victory",
-          "body": "India secured a 30-run victory over Sri Lanka in a T20 match, marking their first series win in the competition. The win is significant for the team's morale and their bid to claim the title in the tournament.",
-          "whyItMatters": "The victory highlights the competitive nature of international cricket and the importance of performance under pressure.",
+          "title": "Ukraine front line and holiday economic trends",
+          "body": "BBC World reports that the Ukrainian front line is experiencing an uneasy Christmas as the ceasefire begins, with the US and Russia continuing to engage in complex negotiations. Meanwhile, the US reports a record holiday shopping spree, driven by economic factors and consumer behavior. These developments highlight the intersection of military conflict and economic activity in a global context.",
+          "whyItMatters": "The interplay between military conflict and economic trends underscores the multifaceted impact of geopolitical events on everyday life.",
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss"
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
             },
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss"
+              "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-24T18:58:29.493Z"
+      "updatedAt": "2026-12-25T00:23:18.545Z"
     },
     "science": {
-      "kicker": "Science & Nature",
-      "summary": "Today's lens covers a range of scientific developments, from climate-related warnings to space discoveries and health research.",
+      "kicker": "Science & Technology",
+      "summary": "Today's lens covers natural disasters, scientific discoveries, and technological advancements impacting global students.",
       "stories": [
         {
-          "title": "Flood Damage in Developing Nations",
-          "body": "In a developing nation, a couple was told to move their caravan due to flood damage. This highlights the increasing impact of climate change on vulnerable communities, with rising sea levels and extreme weather events threatening infrastructure and livelihoods.",
-          "whyItMatters": "Climate change is exacerbating natural disasters, affecting both human and ecological systems.",
+          "title": "US flood warnings and flight chaos",
+          "body": "A Christmas Eve storm caused flight cancellations and flood warnings in the US. The storm brought heavy rainfall and rising water levels, leading to disruptions in transportation and potential hazards to travelers. The situation highlights the increasing frequency of extreme weather events, which are becoming more common due to climate change.",
+          "whyItMatters": "Understanding extreme weather patterns is crucial for developing better disaster preparedness and infrastructure resilience.",
           "sources": [
             {
               "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Mediterranean Tsunami Warning",
-          "body": "UNESCO has issued a warning that a Mediterranean tsunami is inevitable due to tectonic activity. This underscores the need for improved early warning systems and disaster preparedness in coastal regions.",
-          "whyItMatters": "Tsunami warnings highlight the importance of geological monitoring and public education in mitigating risks from natural disasters.",
+          "title": "Dr. Congo floods kill at least 115 people",
+          "body": "Floods in DR Congo killed at least 115 people, with many victims in Kinshasa. The disaster caused widespread destruction and displacement, emphasizing the vulnerability of low-income regions to climate-related events. The situation underscores the need for improved early warning systems and disaster response mechanisms in developing countries.",
+          "whyItMatters": "Global efforts to mitigate climate impacts must focus on vulnerable regions to reduce human and economic losses.",
+          "sources": [
+            {
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "AI impacts human cognition",
+          "body": "A study found that just 5 minutes of exposure to AI significantly altered nearly 1 in 3 people's minds, highlighting the growing influence of technology on human perception and behavior. This raises questions about the ethical implications of AI integration in daily life.",
+          "whyItMatters": "The rapid advancement of AI requires careful consideration of its societal impacts to ensure ethical use and protection of human cognition.",
           "sources": [
             {
               "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm"
-            }
-          ]
-        },
-        {
-          "title": "Space Discovery: Christmas Tree Star Cluster",
-          "body": "NASA released an image of the 'Christmas Tree' star cluster, a massive star formation visible in the night sky. This discovery offers insights into star formation processes and the evolution of galaxies.",
-          "whyItMatters": "Space discoveries contribute to our understanding of cosmic phenomena and can inspire public interest in astronomy and space exploration.",
-          "sources": [
-            {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-24T18:58:29.493Z"
+      "updatedAt": "2026-12-25T00:23:18.545Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Today's lens covers a mix of economic developments, including a ban on Meta smart glasses in the Netherlands, a trade truce extension, and a UK stock market takeover. It also includes sports and political news.",
+      "summary": "Today's lens covers a mix of economic developments, including a US claim about Iran's military actions, a cyber-attack warning in Canada, and a trade truce agreement between the US and China.",
       "stories": [
         {
-          "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
-          "body": "Hezbollah has paused its protests in Lebanon for the holiday season, with the Prime Minister condemning the rioters. The decision comes as tensions in the region remain high, with ongoing conflicts and political instability. The pause is seen as a temporary measure to prevent further violence and ensure public safety.",
-          "whyItMatters": "The decision by Hezbollah to pause protests highlights the fragile balance between political demands and security concerns in Lebanon.",
+          "title": "US accuses Iran of lying about tankers hitting mines in Hormuz",
+          "body": "Al Jazeera reported that the US accused Iran of lying about tankers hitting mines in Hormuz Strait, citing concerns over potential military escalation. The claim comes as Iran continues to assert its military presence in the region, with both sides maintaining conflicting narratives about the situation.",
+          "whyItMatters": "The US and Iran's conflicting statements about military actions in the Strait of Hormuz highlight the growing tensions in the region, which could impact regional stability and maritime security.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
-          "body": "A Dutch court has ordered Meta to halt the sale of smart glasses due to privacy concerns. The ruling comes as users express worries about data collection and surveillance practices. The decision is part of a broader trend of consumer skepticism toward tech companies' data handling policies.",
-          "whyItMatters": "The ruling reflects growing public concern over data privacy and the increasing role of technology in personal lives.",
+          "title": "Canada sees surge in cash demand after cyber-attack warning",
+          "body": "BBC Business reported that after a cyber-attack warning, there was a significant increase in cash demand in Canada. The warning raised concerns about potential financial disruptions, prompting citizens to seek cash for security and convenience.",
+          "whyItMatters": "The rise in cash demand following a cyber-attack warning underscores the importance of financial preparedness and the impact of cyber threats on everyday consumer behavior.",
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss"
+              "name": "BBC Business",
+              "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
           "title": "US and China agree to extend trade truce by six months",
-          "body": "The United States and China have agreed to extend their trade truce by six months, signaling a temporary pause in trade disputes. The agreement aims to reduce tensions and facilitate negotiations on key trade issues. This development is significant for global trade relations and economic cooperation.",
-          "whyItMatters": "The extension of the trade truce represents a potential step toward resolving long-standing trade disputes and fostering economic stability in the region.",
+          "body": "BBC Business reported that the US and China agreed to extend their trade truce by six months, signaling a temporary pause in trade disputes. This agreement aims to provide a framework for resolving trade issues and reducing tensions between the two major economies.",
+          "whyItMatters": "The extension of the trade truce between the US and China could influence global trade dynamics and set a precedent for future negotiations, impacting economic cooperation and trade relations.",
           "sources": [
             {
               "name": "BBC Business",
@@ -136,7 +132,7 @@
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-24T18:58:29.493Z"
+      "updatedAt": "2026-12-25T00:23:18.545Z"
     }
   }
 }
