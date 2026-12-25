@@ -1,57 +1,69 @@
 {
-  "generatedAt": "2026-12-25T15:51:10.996Z",
+  "generatedAt": "2026-12-25T21:23:35.118Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
-      "kicker": "Global Brief",
-      "summary": "This brief highlights key developments in geopolitics, technology, and international relations, focusing on the impact on students and global dynamics.",
+      "kicker": "Global Briefing",
+      "summary": "Today's lens covers a mix of international events, including natural disasters, geopolitical tensions, and humanitarian efforts, providing a snapshot of global dynamics.",
       "stories": [
         {
-          "title": "Europe’s far right claims to be saving Christmas",
-          "body": "Al Jazeera reports that Europe’s far right parties claim to be saving Christmas by opposing the EU’s migration policies. The statement comes amid rising tensions in the EU, with some politicians arguing that the EU is failing to protect its citizens. This reflects broader debates about migration and sovereignty in the region.",
-          "whyItMatters": "The debate over migration policies and sovereignty highlights the growing divide within Europe, which could affect student perspectives on international relations and political discourse.",
+          "title": "US storms disrupt Christmas travel",
+          "body": "US storms left thousands without power and travel disrupted on Christmas Day, highlighting the vulnerability of infrastructure during extreme weather events. The disruption underscores the need for resilient infrastructure and emergency preparedness.",
+          "whyItMatters": "Natural disasters can have widespread impacts, affecting daily life and infrastructure, and highlight the importance of preparedness and resilience.",
           "sources": [
             {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+            },
+            {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Finland claims it shot down an armed Russian cruise missile",
-          "body": "Al Jazeera reports that Finland claims it intercepted an armed Russian cruise missile during a military exercise. This is part of a broader context of increased military activity in the Baltic region, with both sides engaging in strategic exercises. The claim adds to the complex dynamics of regional security and military readiness.",
-          "whyItMatters": "The military activity in the Baltic region reflects the broader geopolitical tensions between Russia and the West, which could influence students' understanding of international security and military strategy.",
+          "title": "Christmas truce ends without major strikes",
+          "body": "A Christmas truce between Russia and Ukraine ended without reports of major strikes, indicating a temporary cessation of hostilities. The truce reflects the complex dynamics of conflict and the potential for ceasefire agreements to reduce casualties.",
+          "whyItMatters": "Ceasefires can provide critical opportunities for de-escalation and peacebuilding, but their success depends on mutual commitment and trust.",
           "sources": [
             {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+            },
+            {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "China warns US against signing export bill",
-          "body": "Al Jazeera reports that China has warned the US against signing an export bill that could disrupt its supply chain. The warning comes as China continues to emphasize the importance of maintaining its economic independence and technological leadership. This is part of a broader context of trade tensions between the two countries.",
-          "whyItMatters": "The trade tensions between the US and China highlight the growing importance of supply chains and economic interdependence, which could affect students' understanding of global trade and economic policies.",
+          "title": "Homelessness persists in UK despite festive pledges",
+          "body": "UK homeless remain on streets despite the Prime Minister's pledge to end homelessness by Christmas, highlighting the ongoing challenge of providing adequate shelter and support for vulnerable populations.",
+          "whyItMatters": "Persistent homelessness reflects systemic issues in social welfare and housing, emphasizing the need for comprehensive policies to address social inequality.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-25T15:51:10.996Z"
+      "updatedAt": "2026-12-25T21:23:35.118Z"
     },
     "science": {
-      "kicker": "Science & Technology",
-      "summary": "Today's lens covers natural disasters, space exploration, and scientific discoveries impacting global communities.",
+      "kicker": "Science & Nature",
+      "summary": "Today's lens covers natural disasters, scientific discoveries, and environmental concerns.",
       "stories": [
         {
           "title": "US storms disrupt Christmas Day",
-          "body": "US storms left over 200,000 people without power and caused travel disruptions on Christmas Day. The weather event was part of a broader pattern of severe weather affecting the region. The disruption highlights the increasing frequency of extreme weather events, which are linked to climate change.",
-          "whyItMatters": "Extreme weather events are becoming more frequent, raising concerns about climate change and its impact on global populations.",
+          "body": "US storms left thousands without power and travel disrupted on Christmas Day, with flood warnings issued in the Midwest. The weather event highlights the increasing frequency of extreme weather conditions, a trend linked to climate change.",
+          "whyItMatters": "Extreme weather events like these underscore the need for climate resilience and disaster preparedness.",
           "sources": [
             {
               "name": "BBC Science",
@@ -64,9 +76,9 @@
           ]
         },
         {
-          "title": "Spacewalk encounters technical issues",
-          "body": "A spacewalk crew on the International Space Station faced repeated problems during an urgent repair. The incident underscores the challenges of space missions, where technical difficulties can pose risks to astronauts and mission success.",
-          "whyItMatters": "Technical issues in space missions highlight the importance of reliable systems and the need for continuous innovation in space exploration.",
+          "title": "Spacewalk issues on International Space Station",
+          "body": "A spacewalk crew encountered repeated problems during an urgent repair, raising concerns about the reliability of space operations. The incident highlights the technical challenges of space missions and the importance of maintenance protocols.",
+          "whyItMatters": "Technical issues in space missions can impact long-term space exploration and international cooperation.",
           "sources": [
             {
               "name": "BBC Science",
@@ -79,9 +91,9 @@
           ]
         },
         {
-          "title": "UNESCO warns of Mediterranean tsunami",
-          "body": "UNESCO has warned that a tsunami in the Mediterranean is inevitable due to geological activity. This warning emphasizes the need for preparedness and risk management in coastal regions vulnerable to such events.",
-          "whyItMatters": "Natural disasters like tsunamis can have devastating impacts, highlighting the importance of early warning systems and disaster preparedness.",
+          "title": "Mediterranean tsunami warning",
+          "body": "UNESCO warns that a Mediterranean tsunami is inevitable due to tectonic activity in the region. This warning emphasizes the need for improved early warning systems and public awareness about seismic risks.",
+          "whyItMatters": "Understanding seismic risks is crucial for coastal communities and disaster preparedness efforts.",
           "sources": [
             {
               "name": "ScienceDaily",
@@ -91,48 +103,56 @@
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-25T15:51:10.996Z"
+      "updatedAt": "2026-12-25T21:23:35.118Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Today's lens covers a mix of economic developments, including supply chain issues, technological trends, and global trade negotiations.",
+      "summary": "Today's lens covers economic developments, including UK homelessness, global trade tensions, and tech industry updates.",
       "stories": [
         {
-          "title": "Europe’s far right claims to be saving Christmas, but from whom?",
-          "body": "Al Jazeera reports that Europe’s far right parties are promoting the idea of saving Christmas, but the source of funding remains unclear. The article highlights the political and economic tensions in the region, with some suggesting that the movement may be linked to broader issues of economic inequality and political polarization.",
-          "whyItMatters": "The debate over who funds the Christmas saving movement raises questions about political motivations and economic inequality.",
+          "title": "UK homeless remain on streets despite PM’s festive pledge",
+          "body": "Despite Prime Minister's pledge to address homelessness during the festive season, over 10,000 UK residents remain on the streets, highlighting ongoing economic and social challenges. The situation reflects deep-rooted issues such as insufficient housing, low wages, and limited access to social services.",
+          "whyItMatters": "The persistent homelessness issue underscores the need for systemic reforms in housing and welfare policies.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "China warns US against signing export bill",
-          "body": "Al Jazeera reports that China is warning the United States against signing an export bill that could disrupt its supply chain. The warning comes as China continues to emphasize the importance of maintaining its economic stability and reducing reliance on foreign trade.",
-          "whyItMatters": "The export bill could impact global trade dynamics and affect supply chains, highlighting the ongoing tensions between major economies.",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "title": "Canada sees jump in cash demand after cyber-attack warning",
-          "body": "BBC Business reports that there has been a significant increase in demand for cash in Canada following a cyber-attack warning. The rise in cash usage is attributed to increased concerns about financial security and the need for immediate access to funds.",
-          "whyItMatters": "The surge in cash demand highlights the growing importance of financial security and the impact of cyber threats on consumer behavior.",
+          "title": "China warns of global economic chaos over US chip law",
+          "body": "China has issued a warning about potential global economic chaos following the US chip law, which could disrupt supply chains and affect technology exports. The law, aimed at restricting US semiconductor exports, has raised concerns about trade tensions and economic stability.",
+          "whyItMatters": "The chip law could exacerbate existing trade tensions and impact global technology industries.",
           "sources": [
             {
               "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Business",
+              "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Israeli strikes leave widespread destruction across Gaza",
+          "body": "Israeli military strikes have caused extensive destruction in Gaza, with reports of civilian casualties and infrastructure damage. The conflict continues to affect the region's stability and humanitarian conditions, raising concerns about ongoing violence and displacement.",
+          "whyItMatters": "The ongoing conflict in Gaza highlights the complex geopolitical and humanitarian challenges in the Middle East.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-25T15:51:10.996Z"
+      "updatedAt": "2026-12-25T21:23:35.118Z"
     }
   }
 }
