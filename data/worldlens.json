@@ -1,61 +1,61 @@
 {
-  "generatedAt": "2026-12-25T00:23:18.545Z",
+  "generatedAt": "2026-12-25T06:39:27.059Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
       "kicker": "Global Brief",
-      "summary": "Today's lens covers geopolitical developments, economic trends, and regional conflicts, highlighting the complex interplay of international relations and local events.",
+      "summary": "Today's lens covers a mix of global events, including religious and political developments, technological advancements, and natural disasters, highlighting the interconnectedness of global affairs.",
       "stories": [
         {
-          "title": "Iran claims US about tankers hitting mines in Hormuz",
-          "body": "Al Jazeera reports that the United States has accused Iran of lying about tankers hitting mines in Hormuz Strait. The claim comes as Iran continues to assert its military presence in the region, while the US emphasizes the importance of maritime security and the need for transparency in military activities. The dispute highlights tensions between regional powers and the ongoing impact of geopolitical conflicts.",
-          "whyItMatters": "The incident underscores the growing complexity of international relations and the importance of transparency in military operations.",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "title": "Libya's eastern commander succession",
-          "body": "Al Jazeera reports that Libya's eastern commander has handed over military command to his son, marking a significant shift in leadership. This development reflects the ongoing instability in the region and the challenges of maintaining control in a volatile political landscape. The succession highlights the personal and political dimensions of military leadership in conflict zones.",
-          "whyItMatters": "The succession of military command in Libya reflects the broader challenges of governance and stability in conflict-ridden areas.",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "title": "Ukraine front line and holiday economic trends",
-          "body": "BBC World reports that the Ukrainian front line is experiencing an uneasy Christmas as the ceasefire begins, with the US and Russia continuing to engage in complex negotiations. Meanwhile, the US reports a record holiday shopping spree, driven by economic factors and consumer behavior. These developments highlight the intersection of military conflict and economic activity in a global context.",
-          "whyItMatters": "The interplay between military conflict and economic trends underscores the multifaceted impact of geopolitical events on everyday life.",
+          "title": "Pope Prays for Peace Amid Truce in Ukraine",
+          "body": "The Pope prayed for the 'peace of Christmas' as the truce between Ukraine and Russia held. This event reflects the ongoing efforts to de-escalate tensions in the conflict zone, with both sides acknowledging the importance of dialogue and mutual respect.",
+          "whyItMatters": "The Pope's prayer underscores the role of religious leaders in fostering peace and reconciliation, even in times of conflict.",
           "sources": [
             {
               "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
             },
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "Ukrainian Soldier Prays for Peace on Christmas",
+          "body": "A Ukrainian soldier prayed for peace on Christmas, highlighting the personal and cultural significance of the holiday in a conflict-ridden region. This moment reflects the human side of the war and the desire for a peaceful resolution.",
+          "whyItMatters": "The soldier's prayer illustrates the impact of individual actions on the broader narrative of peace and conflict.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI Reveals Details About Its AI 'Wedding'",
+          "body": "OpenAI announced details about a 'wedding' organized by its AI agents, showcasing the growing integration of artificial intelligence in various aspects of life. This event highlights the rapid advancement of AI technology and its potential applications.",
+          "whyItMatters": "The 'wedding' of AI agents reflects the evolving relationship between technology and society, raising questions about the ethical and societal implications of AI development.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-25T00:23:18.545Z"
+      "updatedAt": "2026-12-25T06:39:27.059Z"
     },
     "science": {
-      "kicker": "Science & Technology",
-      "summary": "Today's lens covers natural disasters, scientific discoveries, and technological advancements impacting global students.",
+      "kicker": "Science & Nature",
+      "summary": "Today's lens covers a mix of scientific discoveries, environmental warnings, and technological advancements, highlighting both global challenges and cutting-edge research.",
       "stories": [
         {
-          "title": "US flood warnings and flight chaos",
-          "body": "A Christmas Eve storm caused flight cancellations and flood warnings in the US. The storm brought heavy rainfall and rising water levels, leading to disruptions in transportation and potential hazards to travelers. The situation highlights the increasing frequency of extreme weather events, which are becoming more common due to climate change.",
-          "whyItMatters": "Understanding extreme weather patterns is crucial for developing better disaster preparedness and infrastructure resilience.",
+          "title": "Christmas Eve storms disrupt US travel and warn of floods",
+          "body": "Christmas Eve storms caused flight cancellations and flood warnings in the US, with authorities urging travelers to stay cautious. The event underscores the increasing frequency of extreme weather events, which are linked to climate change.",
+          "whyItMatters": "Extreme weather events are becoming more common, highlighting the need for climate resilience and preparedness.",
           "sources": [
             {
               "name": "BBC Science",
@@ -68,20 +68,20 @@
           ]
         },
         {
-          "title": "Dr. Congo floods kill at least 115 people",
-          "body": "Floods in DR Congo killed at least 115 people, with many victims in Kinshasa. The disaster caused widespread destruction and displacement, emphasizing the vulnerability of low-income regions to climate-related events. The situation underscores the need for improved early warning systems and disaster response mechanisms in developing countries.",
-          "whyItMatters": "Global efforts to mitigate climate impacts must focus on vulnerable regions to reduce human and economic losses.",
+          "title": "UNESCO warns of inevitable Mediterranean tsunami",
+          "body": "UNESCO has issued a warning that a tsunami in the Mediterranean is inevitable, emphasizing the need for improved early warning systems and coastal preparedness. This highlights the ongoing risks posed by geological activity in the region.",
+          "whyItMatters": "The warning underscores the importance of disaster preparedness and the need for scientific monitoring of seismic and tsunami risks.",
           "sources": [
             {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm"
             }
           ]
         },
         {
-          "title": "AI impacts human cognition",
-          "body": "A study found that just 5 minutes of exposure to AI significantly altered nearly 1 in 3 people's minds, highlighting the growing influence of technology on human perception and behavior. This raises questions about the ethical implications of AI integration in daily life.",
-          "whyItMatters": "The rapid advancement of AI requires careful consideration of its societal impacts to ensure ethical use and protection of human cognition.",
+          "title": "AI enhances human cognition through just 5 minutes of use",
+          "body": "A study shows that just 5 minutes of exposure to AI can significantly improve human cognition, suggesting AI has the potential to enhance learning and problem-solving abilities in everyday life.",
+          "whyItMatters": "AI's impact on cognitive enhancement raises questions about its role in education and productivity, prompting discussions on ethical and practical applications.",
           "sources": [
             {
               "name": "ScienceDaily",
@@ -91,27 +91,31 @@
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-25T00:23:18.545Z"
+      "updatedAt": "2026-12-25T06:39:27.059Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Today's lens covers a mix of economic developments, including a US claim about Iran's military actions, a cyber-attack warning in Canada, and a trade truce agreement between the US and China.",
+      "summary": "Today's lens covers a mix of economic developments, including a boxing match, a cyber-attack warning, and trade agreements, while also highlighting a flood and a financial market update.",
       "stories": [
         {
-          "title": "US accuses Iran of lying about tankers hitting mines in Hormuz",
-          "body": "Al Jazeera reported that the US accused Iran of lying about tankers hitting mines in Hormuz Strait, citing concerns over potential military escalation. The claim comes as Iran continues to assert its military presence in the region, with both sides maintaining conflicting narratives about the situation.",
-          "whyItMatters": "The US and Iran's conflicting statements about military actions in the Strait of Hormuz highlight the growing tensions in the region, which could impact regional stability and maritime security.",
+          "title": "Boxing Match Ends in Dubai",
+          "body": "Jake Paul suffered a knockout loss to Cedric Doumbe in a boxing match held in Dubai on Christmas Eve. The event, broadcast by Al Jazeera, marked a significant moment in the sport, drawing attention to the global nature of boxing and the influence of international media.",
+          "whyItMatters": "The event highlights the role of international media in shaping sports narratives and the impact of global events on athletic competitions.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss"
+              "url": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Canada sees surge in cash demand after cyber-attack warning",
-          "body": "BBC Business reported that after a cyber-attack warning, there was a significant increase in cash demand in Canada. The warning raised concerns about potential financial disruptions, prompting citizens to seek cash for security and convenience.",
-          "whyItMatters": "The rise in cash demand following a cyber-attack warning underscores the importance of financial preparedness and the impact of cyber threats on everyday consumer behavior.",
+          "title": "Cyber-Attack Warnings Spark Cash Demand in Canada",
+          "body": "After a cyber-attack warning, there was a surge in demand for cash in Canada. The BBC Business report notes that consumers became more cautious about digital transactions, leading to a temporary increase in cash usage, reflecting broader concerns about cybersecurity and financial behavior.",
+          "whyItMatters": "The shift in consumer behavior in response to cyber-attack warnings underscores the growing importance of financial security in the digital age.",
           "sources": [
             {
               "name": "BBC Business",
@@ -120,9 +124,9 @@
           ]
         },
         {
-          "title": "US and China agree to extend trade truce by six months",
-          "body": "BBC Business reported that the US and China agreed to extend their trade truce by six months, signaling a temporary pause in trade disputes. This agreement aims to provide a framework for resolving trade issues and reducing tensions between the two major economies.",
-          "whyItMatters": "The extension of the trade truce between the US and China could influence global trade dynamics and set a precedent for future negotiations, impacting economic cooperation and trade relations.",
+          "title": "Trade Agreement Between US and China Extended",
+          "body": "The US and China agreed to extend their trade truce by six months, as reported by BBC Business. This agreement aims to address ongoing trade disputes and reflects the complex dynamics of global economic relations.",
+          "whyItMatters": "The extension of the trade truce highlights the delicate balance between economic cooperation and geopolitical tensions, a key issue in contemporary international relations.",
           "sources": [
             {
               "name": "BBC Business",
@@ -132,7 +136,7 @@
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-25T00:23:18.545Z"
+      "updatedAt": "2026-12-25T06:39:27.059Z"
     }
   }
 }
