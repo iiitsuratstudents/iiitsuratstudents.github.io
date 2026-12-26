@@ -1,60 +1,52 @@
 {
-  "generatedAt": "2026-12-25T21:23:35.118Z",
+  "generatedAt": "2026-12-26T06:16:31.969Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
       "kicker": "Global Briefing",
-      "summary": "Today's lens covers a mix of international events, including natural disasters, geopolitical tensions, and humanitarian efforts, providing a snapshot of global dynamics.",
+      "summary": "Today's lens covers a range of global events, including sports, politics, and natural disasters, highlighting the interconnected nature of international affairs.",
       "stories": [
         {
-          "title": "US storms disrupt Christmas travel",
-          "body": "US storms left thousands without power and travel disrupted on Christmas Day, highlighting the vulnerability of infrastructure during extreme weather events. The disruption underscores the need for resilient infrastructure and emergency preparedness.",
-          "whyItMatters": "Natural disasters can have widespread impacts, affecting daily life and infrastructure, and highlight the importance of preparedness and resilience.",
+          "title": "South African Athlete's Passing",
+          "body": "Clarence Munyai, South Africa’s men’s 200m record holder, passed away at the age of 28. His death marks the end of a notable athletic career, which had previously set records for the country. Munyai's legacy in athletics is preserved through his achievements and the respect he has garnered from fans and peers.",
+          "whyItMatters": "The passing of a prominent athlete highlights the impact of individual contributions to sports and the cultural significance of athletic achievements.",
           "sources": [
             {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss"
             },
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Christmas truce ends without major strikes",
-          "body": "A Christmas truce between Russia and Ukraine ended without reports of major strikes, indicating a temporary cessation of hostilities. The truce reflects the complex dynamics of conflict and the potential for ceasefire agreements to reduce casualties.",
-          "whyItMatters": "Ceasefires can provide critical opportunities for de-escalation and peacebuilding, but their success depends on mutual commitment and trust.",
+          "title": "Military Tensions in the Americas",
+          "body": "A US warship was spotted near Cuba, raising concerns about escalating military tensions between the US and Cuba. The sighting occurred as part of broader geopolitical dynamics, with the US and Cuba maintaining a complex relationship marked by historical and strategic considerations.",
+          "whyItMatters": "The proximity of a US military vessel to Cuba underscores the ongoing strategic and military interactions between the two nations, which can influence regional stability and international relations.",
           "sources": [
             {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
-            },
-            {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Homelessness persists in UK despite festive pledges",
-          "body": "UK homeless remain on streets despite the Prime Minister's pledge to end homelessness by Christmas, highlighting the ongoing challenge of providing adequate shelter and support for vulnerable populations.",
-          "whyItMatters": "Persistent homelessness reflects systemic issues in social welfare and housing, emphasizing the need for comprehensive policies to address social inequality.",
+          "title": "Natural Disasters in New Zealand",
+          "body": "A wildfire in New Zealand destroyed 16 homes and forced hundreds to evacuate. The event highlights the increasing frequency and severity of natural disasters, which can have significant economic and social impacts on local communities.",
+          "whyItMatters": "Natural disasters underscore the importance of disaster preparedness and the need for resilient infrastructure to protect vulnerable populations.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-25T21:23:35.118Z"
+      "updatedAt": "2026-12-26T06:16:31.969Z"
     },
     "science": {
       "kicker": "Science & Nature",
@@ -62,8 +54,8 @@
       "stories": [
         {
           "title": "US storms disrupt Christmas Day",
-          "body": "US storms left thousands without power and travel disrupted on Christmas Day, with flood warnings issued in the Midwest. The weather event highlights the increasing frequency of extreme weather conditions, a trend linked to climate change.",
-          "whyItMatters": "Extreme weather events like these underscore the need for climate resilience and disaster preparedness.",
+          "body": "US storms left thousands without power and disrupted travel on Christmas Day. The BBC Science team reported severe weather affecting multiple regions, highlighting the impact of climate-related events on daily life.",
+          "whyItMatters": "Natural disasters can have widespread effects on infrastructure and human activities, underscoring the importance of climate resilience.",
           "sources": [
             {
               "name": "BBC Science",
@@ -76,9 +68,9 @@
           ]
         },
         {
-          "title": "Spacewalk issues on International Space Station",
-          "body": "A spacewalk crew encountered repeated problems during an urgent repair, raising concerns about the reliability of space operations. The incident highlights the technical challenges of space missions and the importance of maintenance protocols.",
-          "whyItMatters": "Technical issues in space missions can impact long-term space exploration and international cooperation.",
+          "title": "Spacewalk issues on the International Space Station",
+          "body": "A spacewalk crew encountered repeated problems during an urgent repair, as reported by the BBC Science team. This highlights the challenges of space operations and the need for reliable technology in extravehicular activities.",
+          "whyItMatters": "Technical issues in space missions can affect long-term space exploration and require continuous innovation in engineering and maintenance.",
           "sources": [
             {
               "name": "BBC Science",
@@ -92,8 +84,8 @@
         },
         {
           "title": "Mediterranean tsunami warning",
-          "body": "UNESCO warns that a Mediterranean tsunami is inevitable due to tectonic activity in the region. This warning emphasizes the need for improved early warning systems and public awareness about seismic risks.",
-          "whyItMatters": "Understanding seismic risks is crucial for coastal communities and disaster preparedness efforts.",
+          "body": "UNESCO issued a warning that a Mediterranean tsunami is inevitable, based on geological data and risk assessments. This highlights the ongoing threat of tsunamis and the need for preparedness and research.",
+          "whyItMatters": "Tsunami warnings are critical for coastal communities, emphasizing the importance of early warning systems and disaster preparedness.",
           "sources": [
             {
               "name": "ScienceDaily",
@@ -103,56 +95,48 @@
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-25T21:23:35.118Z"
+      "updatedAt": "2026-12-26T06:16:31.969Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Today's lens covers economic developments, including UK homelessness, global trade tensions, and tech industry updates.",
+      "summary": "Global economic news includes a US warship near Cuba, a UK tobacco company's potential exit, and a warning about US chip laws impacting the global economy.",
       "stories": [
         {
-          "title": "UK homeless remain on streets despite PM’s festive pledge",
-          "body": "Despite Prime Minister's pledge to address homelessness during the festive season, over 10,000 UK residents remain on the streets, highlighting ongoing economic and social challenges. The situation reflects deep-rooted issues such as insufficient housing, low wages, and limited access to social services.",
-          "whyItMatters": "The persistent homelessness issue underscores the need for systemic reforms in housing and welfare policies.",
+          "title": "South African athlete dies at 28",
+          "body": "Clarence Munyai, South Africa’s men’s 200m record holder, passed away at the age of 28. The death is reported to be unrelated to any specific incident, and no official cause of death was provided. The incident does not impact the broader economic context.",
+          "whyItMatters": "A notable figure in sports passing away may influence public perception of athletic achievements and their cultural significance.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss"
-            },
+              "url": "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "US warship near Cuba as tensions escalate",
+          "body": "A US warship was spotted near Cuba, raising concerns about military tensions between the US and Cuba. The incident is reported to be unrelated to any specific conflict, and no official statement has been issued regarding the situation.",
+          "whyItMatters": "Military activities near borders can impact regional stability and international relations, particularly in areas with historical tensions.",
+          "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss"
             }
           ]
         },
         {
           "title": "China warns of global economic chaos over US chip law",
-          "body": "China has issued a warning about potential global economic chaos following the US chip law, which could disrupt supply chains and affect technology exports. The law, aimed at restricting US semiconductor exports, has raised concerns about trade tensions and economic stability.",
-          "whyItMatters": "The chip law could exacerbate existing trade tensions and impact global technology industries.",
+          "body": "China has issued a warning about potential global economic chaos due to the US chip law, which could affect semiconductor industries worldwide. The warning is presented as a cautionary note rather than an official statement.",
+          "whyItMatters": "The chip law could influence global supply chains and economic policies, affecting industries reliant on semiconductor technology.",
           "sources": [
             {
               "name": "BBC Business",
               "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "Israeli strikes leave widespread destruction across Gaza",
-          "body": "Israeli military strikes have caused extensive destruction in Gaza, with reports of civilian casualties and infrastructure damage. The conflict continues to affect the region's stability and humanitarian conditions, raising concerns about ongoing violence and displacement.",
-          "whyItMatters": "The ongoing conflict in Gaza highlights the complex geopolitical and humanitarian challenges in the Middle East.",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-25T21:23:35.118Z"
+      "updatedAt": "2026-12-26T06:16:31.969Z"
     }
   }
 }
