@@ -1,61 +1,61 @@
 {
-  "generatedAt": "2026-12-26T20:13:06.725Z",
+  "generatedAt": "2026-12-26T23:48:00.697Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
-      "kicker": "Global Brief",
-      "summary": "Today's lens covers a range of international developments, including natural disasters, geopolitical tensions, and humanitarian crises, highlighting the interconnectedness of global events.",
+      "kicker": "Geopolitics",
+      "summary": "Today's lens covers political tensions, international security, and regional conflicts, highlighting key events and their potential implications for global stability.",
       "stories": [
         {
-          "title": "Paraguay Evacuates Town Due to Floods",
-          "body": "Paraguay has announced the evacuation of a town before anticipated El Niño flooding, highlighting the potential impact of climate-related disasters on vulnerable communities. The decision reflects the growing risks associated with extreme weather events and the need for proactive disaster preparedness.",
-          "whyItMatters": "Natural disasters can disrupt local economies and force population movements, underscoring the importance of climate resilience and international cooperation.",
+          "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+          "body": "Prime Minister Netanyahu rallied thousands in Tel Aviv to oppose the new government, reflecting deep political divisions and public sentiment. The event highlights the ongoing tensions between the government and its supporters, as well as the role of public opinion in shaping political outcomes.",
+          "whyItMatters": "The political climate in Israel remains volatile, with public opinion playing a critical role in shaping government decisions and public policy.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss"
             },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+          "body": "Israel conducted an air strike targeting Hezbollah's top military commander, marking a significant escalation in the ongoing conflict in Lebanon. The strike underscores the intensifying military confrontations and the strategic importance of controlling key military figures in the region.",
+          "whyItMatters": "The conflict in Lebanon continues to impact regional stability and military dynamics, with each action potentially altering the balance of power in the region.",
+          "sources": [
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Turkey puts Hamas chief under protection over Israel assassination fears",
+          "body": "Turkey has taken protective measures for Hamas leader Yahya Sinwar, citing concerns over potential assassination threats following the killing of a Hamas official in Israel. This decision reflects the complex interplay of regional security and political tensions.",
+          "whyItMatters": "The protection of key figures in conflict zones highlights the evolving security strategies and political considerations in the Middle East, with implications for regional stability and international relations.",
+          "sources": [
             {
               "name": "BBC World",
               "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss"
             }
           ]
-        },
-        {
-          "title": "Ukraine Accuses Russia of Missile Fires at Power Plant",
-          "body": "Ukraine has accused Russia of firing North Korean missiles at its power plant, escalating tensions in the region. This development highlights the ongoing conflict and the potential for further military escalation in the Eastern Europe area.",
-          "whyItMatters": "Military confrontations can lead to significant casualties and geopolitical instability, emphasizing the need for diplomatic solutions and de-escalation efforts.",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "title": "Bangladesh Border Town Unrest Ahead of Sheikh Hasina's Return",
-          "body": "Unrest has grown in a Bangladesh border town ahead of Sheikh Hasina's planned return, reflecting broader tensions in the region. The situation underscores the complexities of political transitions and the challenges of maintaining stability in volatile areas.",
-          "whyItMatters": "Political instability can lead to social unrest and affect regional security, highlighting the importance of effective governance and conflict resolution mechanisms.",
-          "sources": [
-            {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
-            }
-          ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-26T20:13:06.725Z"
+      "updatedAt": "2026-12-26T23:48:00.697Z"
     },
     "science": {
       "kicker": "Science & Nature",
-      "summary": "Today's lens covers natural disasters, scientific discoveries, and environmental concerns.",
+      "summary": "Today's lens covers weather disruptions, a scientific discovery, and a warning about natural disasters.",
       "stories": [
         {
           "title": "US storm disrupts holiday travel",
-          "body": "A persistent storm is causing delays and cancellations across the United States, affecting holiday travel plans. The storm is expected to continue impacting regions in the coming days, with potential disruptions to transportation and infrastructure.",
-          "whyItMatters": "The storm's impact highlights the increasing frequency of extreme weather events, which can affect global travel and logistics.",
+          "body": "A severe storm continues to disrupt travel plans in the US, with flight cancellations and delays reported. The storm is expected to bring heavy rain and strong winds to the Midwest and East Coast, affecting holiday travel schedules. The situation highlights the impact of extreme weather on daily life and transportation.",
+          "whyItMatters": "Extreme weather events can significantly impact travel and infrastructure, emphasizing the need for better weather forecasting and disaster preparedness.",
           "sources": [
             {
               "name": "BBC Science",
@@ -68,79 +68,71 @@
           ]
         },
         {
-          "title": "Dr. Congo floods kill at least 115 people",
-          "body": "Floods in DR Congo have resulted in at least 115 deaths, with the worst impact seen in Kinshasa. The disaster has caused widespread destruction and is raising concerns about climate change and disaster preparedness in the region.",
-          "whyItMatters": "The floods underscore the vulnerability of low-lying areas to climate-related disasters, emphasizing the need for improved disaster response and climate resilience.",
+          "title": "UNESCO warns of Mediterranean tsunami inevitability",
+          "body": "UNESCO has issued a warning that a tsunami is inevitable in the Mediterranean Sea, due to the region's geological activity. The warning comes as a reminder of the potential risks posed by tectonic movements and the importance of preparedness for such natural disasters.",
+          "whyItMatters": "Natural disaster warnings highlight the importance of preparedness and risk management, especially in vulnerable regions.",
           "sources": [
             {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm"
             }
           ]
         },
         {
-          "title": "Spacewalk encounters technical issues",
-          "body": "A spacewalk crew on the International Space Station faced repeated technical problems, leading to an urgent repair mission. The incident highlights the challenges of space operations and the importance of maintenance in space missions.",
-          "whyItMatters": "Technical difficulties in space missions can affect global space research and the safety of astronauts, underscoring the need for robust systems and maintenance protocols.",
+          "title": "Scientists discover human trait in baboons",
+          "body": "A study reveals that baboons exhibit a surprisingly human trait, such as the ability to use tools and solve problems. This discovery adds to our understanding of animal cognition and may have implications for the study of human evolution and intelligence.",
+          "whyItMatters": "Understanding animal cognition can provide insights into the evolution of human intelligence and the development of cognitive abilities in non-human species.",
           "sources": [
             {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-26T20:13:06.725Z"
+      "updatedAt": "2026-12-26T23:48:00.697Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Today's lens covers economic developments, including a decline in Christmas Day footfall, a warning about global economic chaos, and a ban on Meta smart glasses in the Netherlands.",
+      "summary": "Today's lens covers economic developments, including a decline in retail sales, a warning about global economic chaos, and a shift in consumer behavior.",
       "stories": [
         {
-          "title": "Paraguay Evacuates Town Due to Flood Risk",
-          "body": "Paraguay has announced the evacuation of a town before anticipated El Niño flooding, highlighting the potential impact of climate-related disasters on vulnerable communities. The decision reflects the increasing risks posed by extreme weather events, which are becoming more frequent due to climate change.",
-          "whyItMatters": "Climate change is exacerbating natural disaster risks, prompting governments to take proactive measures to protect populations and infrastructure.",
+          "title": "Israel's government faces backlash",
+          "body": "Israeli Prime Minister Netanyahu rallied thousands in Tel Aviv to oppose the new government, highlighting political tensions and public sentiment.",
+          "whyItMatters": "Public opinion and political dynamics in Israel remain a critical issue for students studying international relations and political science.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "China Warns of Global Economic Chaos Over US Chip Law",
-          "body": "The BBC reports that China has issued a warning about potential global economic chaos following the US chip law, which could restrict the export of advanced semiconductor technologies. This development underscores the geopolitical tensions and technological competition between major economies.",
-          "whyItMatters": "The US chip law may disrupt global supply chains and affect industries reliant on semiconductor technology, influencing economic stability and innovation worldwide.",
+          "title": "Boxing Day sales decline",
+          "body": "Retail sales in the UK fell by 11% year-on-year during Boxing Day, reflecting broader economic trends and consumer behavior shifts.",
+          "whyItMatters": "Economic data like retail sales can provide insights into consumer trends and market performance, relevant for students in economics and business.",
+          "sources": [
+            {
+              "name": "BBC Business",
+              "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "China warns of economic chaos",
+          "body": "China cautioned against global economic chaos due to the US chip law, emphasizing the potential impact on global trade and economic stability.",
+          "whyItMatters": "Global economic policies and their impacts on international trade are crucial for students analyzing global economic trends and geopolitical influences.",
           "sources": [
             {
               "name": "BBC Business",
               "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
             }
           ]
-        },
-        {
-          "title": "Netherlands Bans Meta Smart Glasses Due to Cyber-Attack Warning",
-          "body": "The BBC reports that the Netherlands has banned the sale of Meta smart glasses following a cyber-attack warning. This action reflects growing concerns about digital security and the potential risks associated with emerging technologies.",
-          "whyItMatters": "The ban highlights the increasing importance of cybersecurity and the need for regulatory frameworks to protect consumers from digital threats.",
-          "sources": [
-            {
-              "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-26T20:13:06.725Z"
+      "updatedAt": "2026-12-26T23:48:00.697Z"
     }
   }
 }
