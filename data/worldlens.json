@@ -1,61 +1,57 @@
 {
-  "generatedAt": "2026-12-26T06:16:31.969Z",
+  "generatedAt": "2026-12-26T14:59:59.521Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
-      "kicker": "Global Briefing",
-      "summary": "Today's lens covers a range of global events, including sports, politics, and natural disasters, highlighting the interconnected nature of international affairs.",
+      "kicker": "Global Brief",
+      "summary": "Today's lens covers a mix of geopolitical developments, regional conflicts, and international incidents, highlighting the complex interplay of politics, security, and cultural issues.",
       "stories": [
         {
-          "title": "South African Athlete's Passing",
-          "body": "Clarence Munyai, South Africa’s men’s 200m record holder, passed away at the age of 28. His death marks the end of a notable athletic career, which had previously set records for the country. Munyai's legacy in athletics is preserved through his achievements and the respect he has garnered from fans and peers.",
-          "whyItMatters": "The passing of a prominent athlete highlights the impact of individual contributions to sports and the cultural significance of athletic achievements.",
+          "title": "North Korea's Ski Resort Expansion",
+          "body": "North Korean leader Kim Jong Un has opened a new ski resort in an effort to boost tourism and attract foreign investment. The resort is part of a broader strategy to enhance the country's image and economic prospects. The move is seen as a diplomatic gesture to engage with the international community and promote regional stability.",
+          "whyItMatters": "The expansion of North Korea's ski resort could influence regional tourism dynamics and potentially affect diplomatic relations with neighboring countries.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Military Tensions in the Americas",
-          "body": "A US warship was spotted near Cuba, raising concerns about escalating military tensions between the US and Cuba. The sighting occurred as part of broader geopolitical dynamics, with the US and Cuba maintaining a complex relationship marked by historical and strategic considerations.",
-          "whyItMatters": "The proximity of a US military vessel to Cuba underscores the ongoing strategic and military interactions between the two nations, which can influence regional stability and international relations.",
+          "title": "Finland and Russia's Airspace Dispute",
+          "body": "Finland has accused Russia of a new airspace violation, following a recent incident where a suspected missile was shot down. The dispute highlights ongoing tensions in the region, with both countries maintaining a stance of military readiness and strategic competition.",
+          "whyItMatters": "The airspace dispute could escalate into a broader conflict, affecting regional security and international relations.",
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss"
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Natural Disasters in New Zealand",
-          "body": "A wildfire in New Zealand destroyed 16 homes and forced hundreds to evacuate. The event highlights the increasing frequency and severity of natural disasters, which can have significant economic and social impacts on local communities.",
-          "whyItMatters": "Natural disasters underscore the importance of disaster preparedness and the need for resilient infrastructure to protect vulnerable populations.",
+          "title": "South African Murder Case",
+          "body": "A South African fitness influencer, Sbahle Mpisane, was found stabbed to death in a residential area. The incident has sparked discussions about safety and crime in the country, with authorities investigating the circumstances of the crime.",
+          "whyItMatters": "The murder case could impact public perception of safety in South Africa and influence policy responses to crime and community security.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-26T06:16:31.969Z"
+      "updatedAt": "2026-12-26T14:59:59.521Z"
     },
     "science": {
       "kicker": "Science & Nature",
-      "summary": "Today's lens covers natural disasters, scientific discoveries, and environmental concerns.",
+      "summary": "Today's lens covers natural disasters, scientific discoveries, and global events impacting students.",
       "stories": [
         {
           "title": "US storms disrupt Christmas Day",
-          "body": "US storms left thousands without power and disrupted travel on Christmas Day. The BBC Science team reported severe weather affecting multiple regions, highlighting the impact of climate-related events on daily life.",
-          "whyItMatters": "Natural disasters can have widespread effects on infrastructure and human activities, underscoring the importance of climate resilience.",
+          "body": "US storms left thousands without power and travel disrupted on Christmas Day, with flood warnings issued in the Midwest. The event highlights the increasing impact of extreme weather on global populations.",
+          "whyItMatters": "Extreme weather events are becoming more frequent, emphasizing the need for climate resilience and disaster preparedness.",
           "sources": [
             {
               "name": "BBC Science",
@@ -69,8 +65,8 @@
         },
         {
           "title": "Spacewalk issues on the International Space Station",
-          "body": "A spacewalk crew encountered repeated problems during an urgent repair, as reported by the BBC Science team. This highlights the challenges of space operations and the need for reliable technology in extravehicular activities.",
-          "whyItMatters": "Technical issues in space missions can affect long-term space exploration and require continuous innovation in engineering and maintenance.",
+          "body": "A spacewalk crew encountered repeated problems during an urgent repair, raising concerns about the reliability of space operations. The incident underscores the technical challenges of long-duration space missions.",
+          "whyItMatters": "Technical challenges in space missions highlight the importance of reliable equipment and human expertise in space exploration.",
           "sources": [
             {
               "name": "BBC Science",
@@ -84,8 +80,8 @@
         },
         {
           "title": "Mediterranean tsunami warning",
-          "body": "UNESCO issued a warning that a Mediterranean tsunami is inevitable, based on geological data and risk assessments. This highlights the ongoing threat of tsunamis and the need for preparedness and research.",
-          "whyItMatters": "Tsunami warnings are critical for coastal communities, emphasizing the importance of early warning systems and disaster preparedness.",
+          "body": "UNESCO issued a warning that a Mediterranean tsunami is inevitable, emphasizing the need for improved early warning systems and public awareness. This highlights the ongoing risks of natural disasters in coastal regions.",
+          "whyItMatters": "Natural disaster warnings underscore the importance of preparedness and scientific monitoring for global safety and risk reduction.",
           "sources": [
             {
               "name": "ScienceDaily",
@@ -95,48 +91,48 @@
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-26T06:16:31.969Z"
+      "updatedAt": "2026-12-26T14:59:59.521Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Global economic news includes a US warship near Cuba, a UK tobacco company's potential exit, and a warning about US chip laws impacting the global economy.",
+      "summary": "Today's lens covers economic developments, including a new ski resort in North Korea, changes in consumer behavior, a murder in South Africa, conflicts in Gaza, a presidential election in Serbia, security measures in Iraq, warnings about the US chip law, a cyber-attack in Canada, and a ban on Meta smart glasses in the Netherlands.",
       "stories": [
         {
-          "title": "South African athlete dies at 28",
-          "body": "Clarence Munyai, South Africa’s men’s 200m record holder, passed away at the age of 28. The death is reported to be unrelated to any specific incident, and no official cause of death was provided. The incident does not impact the broader economic context.",
-          "whyItMatters": "A notable figure in sports passing away may influence public perception of athletic achievements and their cultural significance.",
+          "title": "North Korea opens new ski resort to boost tourism",
+          "body": "Al Jazeera reports that North Korean leader Kim Jong Un has opened a new ski resort aimed at increasing tourism. The resort is expected to attract visitors from neighboring countries, potentially boosting the local economy. The move is seen as a strategic effort to enhance North Korea's image and attract foreign investment.",
+          "whyItMatters": "The new ski resort could provide a boost to North Korea's tourism industry, potentially increasing economic activity and foreign engagement.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "US warship near Cuba as tensions escalate",
-          "body": "A US warship was spotted near Cuba, raising concerns about military tensions between the US and Cuba. The incident is reported to be unrelated to any specific conflict, and no official statement has been issued regarding the situation.",
-          "whyItMatters": "Military activities near borders can impact regional stability and international relations, particularly in areas with historical tensions.",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "title": "China warns of global economic chaos over US chip law",
-          "body": "China has issued a warning about potential global economic chaos due to the US chip law, which could affect semiconductor industries worldwide. The warning is presented as a cautionary note rather than an official statement.",
-          "whyItMatters": "The chip law could influence global supply chains and economic policies, affecting industries reliant on semiconductor technology.",
+          "title": "Boxing Day sales show steady start",
+          "body": "BBC Business reports that Boxing Day sales have started with a steady but slow start, indicating that consumer spending is gradually recovering from the previous year's downturn. This suggests that the economy is showing signs of resilience despite ongoing challenges.",
+          "whyItMatters": "The steady start of Boxing Day sales may indicate that consumer confidence is gradually returning, which could have implications for future economic performance.",
           "sources": [
             {
               "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "South African fitness influencer found stabbed to death",
+          "body": "Al Jazeera reports that South African fitness influencer Sbahle Mpisane was found stabbed to death in a residential area. The incident has sparked discussions about the safety of public spaces and the role of social media in shaping public perception.",
+          "whyItMatters": "The murder of a prominent influencer could raise awareness about safety concerns in public spaces and the impact of social media on public behavior.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-26T06:16:31.969Z"
+      "updatedAt": "2026-12-26T14:59:59.521Z"
     }
   }
 }
