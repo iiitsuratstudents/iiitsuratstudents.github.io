@@ -1,57 +1,61 @@
 {
-  "generatedAt": "2026-12-26T14:59:59.521Z",
+  "generatedAt": "2026-12-26T20:13:06.725Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
       "kicker": "Global Brief",
-      "summary": "Today's lens covers a mix of geopolitical developments, regional conflicts, and international incidents, highlighting the complex interplay of politics, security, and cultural issues.",
+      "summary": "Today's lens covers a range of international developments, including natural disasters, geopolitical tensions, and humanitarian crises, highlighting the interconnectedness of global events.",
       "stories": [
         {
-          "title": "North Korea's Ski Resort Expansion",
-          "body": "North Korean leader Kim Jong Un has opened a new ski resort in an effort to boost tourism and attract foreign investment. The resort is part of a broader strategy to enhance the country's image and economic prospects. The move is seen as a diplomatic gesture to engage with the international community and promote regional stability.",
-          "whyItMatters": "The expansion of North Korea's ski resort could influence regional tourism dynamics and potentially affect diplomatic relations with neighboring countries.",
+          "title": "Paraguay Evacuates Town Due to Floods",
+          "body": "Paraguay has announced the evacuation of a town before anticipated El Niño flooding, highlighting the potential impact of climate-related disasters on vulnerable communities. The decision reflects the growing risks associated with extreme weather events and the need for proactive disaster preparedness.",
+          "whyItMatters": "Natural disasters can disrupt local economies and force population movements, underscoring the importance of climate resilience and international cooperation.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Finland and Russia's Airspace Dispute",
-          "body": "Finland has accused Russia of a new airspace violation, following a recent incident where a suspected missile was shot down. The dispute highlights ongoing tensions in the region, with both countries maintaining a stance of military readiness and strategic competition.",
-          "whyItMatters": "The airspace dispute could escalate into a broader conflict, affecting regional security and international relations.",
+          "title": "Ukraine Accuses Russia of Missile Fires at Power Plant",
+          "body": "Ukraine has accused Russia of firing North Korean missiles at its power plant, escalating tensions in the region. This development highlights the ongoing conflict and the potential for further military escalation in the Eastern Europe area.",
+          "whyItMatters": "Military confrontations can lead to significant casualties and geopolitical instability, emphasizing the need for diplomatic solutions and de-escalation efforts.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "Bangladesh Border Town Unrest Ahead of Sheikh Hasina's Return",
+          "body": "Unrest has grown in a Bangladesh border town ahead of Sheikh Hasina's planned return, reflecting broader tensions in the region. The situation underscores the complexities of political transitions and the challenges of maintaining stability in volatile areas.",
+          "whyItMatters": "Political instability can lead to social unrest and affect regional security, highlighting the importance of effective governance and conflict resolution mechanisms.",
           "sources": [
             {
               "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "South African Murder Case",
-          "body": "A South African fitness influencer, Sbahle Mpisane, was found stabbed to death in a residential area. The incident has sparked discussions about safety and crime in the country, with authorities investigating the circumstances of the crime.",
-          "whyItMatters": "The murder case could impact public perception of safety in South Africa and influence policy responses to crime and community security.",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-26T14:59:59.521Z"
+      "updatedAt": "2026-12-26T20:13:06.725Z"
     },
     "science": {
       "kicker": "Science & Nature",
-      "summary": "Today's lens covers natural disasters, scientific discoveries, and global events impacting students.",
+      "summary": "Today's lens covers natural disasters, scientific discoveries, and environmental concerns.",
       "stories": [
         {
-          "title": "US storms disrupt Christmas Day",
-          "body": "US storms left thousands without power and travel disrupted on Christmas Day, with flood warnings issued in the Midwest. The event highlights the increasing impact of extreme weather on global populations.",
-          "whyItMatters": "Extreme weather events are becoming more frequent, emphasizing the need for climate resilience and disaster preparedness.",
+          "title": "US storm disrupts holiday travel",
+          "body": "A persistent storm is causing delays and cancellations across the United States, affecting holiday travel plans. The storm is expected to continue impacting regions in the coming days, with potential disruptions to transportation and infrastructure.",
+          "whyItMatters": "The storm's impact highlights the increasing frequency of extreme weather events, which can affect global travel and logistics.",
           "sources": [
             {
               "name": "BBC Science",
@@ -64,9 +68,20 @@
           ]
         },
         {
-          "title": "Spacewalk issues on the International Space Station",
-          "body": "A spacewalk crew encountered repeated problems during an urgent repair, raising concerns about the reliability of space operations. The incident underscores the technical challenges of long-duration space missions.",
-          "whyItMatters": "Technical challenges in space missions highlight the importance of reliable equipment and human expertise in space exploration.",
+          "title": "Dr. Congo floods kill at least 115 people",
+          "body": "Floods in DR Congo have resulted in at least 115 deaths, with the worst impact seen in Kinshasa. The disaster has caused widespread destruction and is raising concerns about climate change and disaster preparedness in the region.",
+          "whyItMatters": "The floods underscore the vulnerability of low-lying areas to climate-related disasters, emphasizing the need for improved disaster response and climate resilience.",
+          "sources": [
+            {
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Spacewalk encounters technical issues",
+          "body": "A spacewalk crew on the International Space Station faced repeated technical problems, leading to an urgent repair mission. The incident highlights the challenges of space operations and the importance of maintenance in space missions.",
+          "whyItMatters": "Technical difficulties in space missions can affect global space research and the safety of astronauts, underscoring the need for robust systems and maintenance protocols.",
           "sources": [
             {
               "name": "BBC Science",
@@ -77,62 +92,55 @@
               "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
             }
           ]
-        },
-        {
-          "title": "Mediterranean tsunami warning",
-          "body": "UNESCO issued a warning that a Mediterranean tsunami is inevitable, emphasizing the need for improved early warning systems and public awareness. This highlights the ongoing risks of natural disasters in coastal regions.",
-          "whyItMatters": "Natural disaster warnings underscore the importance of preparedness and scientific monitoring for global safety and risk reduction.",
-          "sources": [
-            {
-              "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm"
-            }
-          ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-26T14:59:59.521Z"
+      "updatedAt": "2026-12-26T20:13:06.725Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Today's lens covers economic developments, including a new ski resort in North Korea, changes in consumer behavior, a murder in South Africa, conflicts in Gaza, a presidential election in Serbia, security measures in Iraq, warnings about the US chip law, a cyber-attack in Canada, and a ban on Meta smart glasses in the Netherlands.",
+      "summary": "Today's lens covers economic developments, including a decline in Christmas Day footfall, a warning about global economic chaos, and a ban on Meta smart glasses in the Netherlands.",
       "stories": [
         {
-          "title": "North Korea opens new ski resort to boost tourism",
-          "body": "Al Jazeera reports that North Korean leader Kim Jong Un has opened a new ski resort aimed at increasing tourism. The resort is expected to attract visitors from neighboring countries, potentially boosting the local economy. The move is seen as a strategic effort to enhance North Korea's image and attract foreign investment.",
-          "whyItMatters": "The new ski resort could provide a boost to North Korea's tourism industry, potentially increasing economic activity and foreign engagement.",
+          "title": "Paraguay Evacuates Town Due to Flood Risk",
+          "body": "Paraguay has announced the evacuation of a town before anticipated El Niño flooding, highlighting the potential impact of climate-related disasters on vulnerable communities. The decision reflects the increasing risks posed by extreme weather events, which are becoming more frequent due to climate change.",
+          "whyItMatters": "Climate change is exacerbating natural disaster risks, prompting governments to take proactive measures to protect populations and infrastructure.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Boxing Day sales show steady start",
-          "body": "BBC Business reports that Boxing Day sales have started with a steady but slow start, indicating that consumer spending is gradually recovering from the previous year's downturn. This suggests that the economy is showing signs of resilience despite ongoing challenges.",
-          "whyItMatters": "The steady start of Boxing Day sales may indicate that consumer confidence is gradually returning, which could have implications for future economic performance.",
+          "title": "China Warns of Global Economic Chaos Over US Chip Law",
+          "body": "The BBC reports that China has issued a warning about potential global economic chaos following the US chip law, which could restrict the export of advanced semiconductor technologies. This development underscores the geopolitical tensions and technological competition between major economies.",
+          "whyItMatters": "The US chip law may disrupt global supply chains and affect industries reliant on semiconductor technology, influencing economic stability and innovation worldwide.",
           "sources": [
             {
               "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "South African fitness influencer found stabbed to death",
-          "body": "Al Jazeera reports that South African fitness influencer Sbahle Mpisane was found stabbed to death in a residential area. The incident has sparked discussions about the safety of public spaces and the role of social media in shaping public perception.",
-          "whyItMatters": "The murder of a prominent influencer could raise awareness about safety concerns in public spaces and the impact of social media on public behavior.",
+          "title": "Netherlands Bans Meta Smart Glasses Due to Cyber-Attack Warning",
+          "body": "The BBC reports that the Netherlands has banned the sale of Meta smart glasses following a cyber-attack warning. This action reflects growing concerns about digital security and the potential risks associated with emerging technologies.",
+          "whyItMatters": "The ban highlights the increasing importance of cybersecurity and the need for regulatory frameworks to protect consumers from digital threats.",
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss"
+              "name": "BBC Business",
+              "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-26T14:59:59.521Z"
+      "updatedAt": "2026-12-26T20:13:06.725Z"
     }
   }
 }
