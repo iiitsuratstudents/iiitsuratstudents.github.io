@@ -1,16 +1,42 @@
 {
-  "generatedAt": "2026-12-27T06:02:08.381Z",
+  "generatedAt": "2026-12-27T15:28:43.856Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
       "kicker": "Global Brief",
-      "summary": "Today's lens covers regional conflicts, international relations, and local protests, highlighting tensions and developments in multiple regions.",
+      "summary": "Today's lens covers geopolitical tensions, climate impacts, and regional conflicts, highlighting the interconnectedness of global events.",
       "stories": [
         {
-          "title": "Hezbollah Commander Killed in Israeli Air Strike",
-          "body": "Hezbollah's top military commander was killed in an Israeli air strike near Beirut. The attack occurred as Israel continues its military operations in the region, raising concerns about the stability of the area and the potential for further conflict.",
-          "whyItMatters": "The incident underscores the ongoing tensions between Israel and Hezbollah, which could impact regional security and diplomatic relations.",
+          "title": "Iran War Engulfs Hormuz, Spilling Oil",
+          "body": "A conflict between Iran and the United States has led to the deaths of sailors and oil spills in Hormuz Strait, a critical maritime route. The situation underscores the growing military and economic tensions in the region, with potential implications for global energy trade and regional stability.",
+          "whyItMatters": "The conflict in Hormuz Strait could affect global oil supplies and regional security dynamics.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "El Niño-Linked Heatwave in Bolivia Claims Lives",
+          "body": "A severe El Niño-linked heatwave in Bolivia has resulted in 13 deaths, with the president emphasizing the need for immediate action to address the crisis. This event highlights the increasing impact of climate change on vulnerable regions, raising concerns about environmental and health impacts.",
+          "whyItMatters": "The heatwave underscores the urgent need for climate resilience and disaster preparedness in vulnerable areas.",
+          "sources": [
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Hezbollah Commander Killed in Israeli Strike",
+          "body": "A Hezbollah commander was killed in an Israeli strike, with the funeral taking place in Jerusalem. This incident reflects ongoing tensions between Israel and the Lebanese militant group, contributing to the broader regional conflict and its geopolitical implications.",
+          "whyItMatters": "The conflict between Israel and Hezbollah highlights the complex dynamics of regional warfare and its impact on international relations.",
           "sources": [
             {
               "name": "BBC World",
@@ -18,101 +44,95 @@
             },
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "title": "Cuba's Isolation Record Set by US Ambassador",
-          "body": "The US ambassador to Cuba stated that the country is the 'most isolated' it has ever been, highlighting the strained relations between the two nations. This development reflects broader geopolitical tensions and the impact of US policy on Cuba's international standing.",
-          "whyItMatters": "The statement underscores the complex dynamics of US-Cuba relations and the challenges faced by Cuba in its geopolitical position.",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "title": "Pro-Netanyahu Protests in Israel",
-          "body": "Pro-Netanyahu protesters clashed with Israeli police in Jerusalem, resulting in scores of injuries. The incident highlights the ongoing political tensions in Israel and the impact of public demonstrations on security and governance.",
-          "whyItMatters": "The clash reflects the volatile political climate in Israel and the challenges of maintaining public order during protests.",
-          "sources": [
-            {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-27T06:02:08.381Z"
+      "updatedAt": "2026-12-27T15:28:43.856Z"
     },
     "science": {
-      "kicker": "Science & Nature",
-      "summary": "Today's lens covers natural disasters, scientific discoveries, and global events impacting students.",
+      "kicker": "Science & Environment",
+      "summary": "Today's lens covers climate events, health research, and scientific discoveries impacting global contexts.",
       "stories": [
         {
-          "title": "US storm disrupts holiday travel",
-          "body": "A severe storm continues to disrupt holiday travel in the US, with flight cancellations and delays reported in several regions. The storm is expected to affect travel plans for the upcoming holiday season, highlighting the impact of extreme weather on daily life and logistics.",
-          "whyItMatters": "Extreme weather events can significantly impact travel and daily activities, emphasizing the need for preparedness and resilience in the face of climate-related challenges.",
+          "title": "Bolivia's El Niño-Linked Heatwave Claims Lives",
+          "body": "A heatwave linked to El Niño conditions in Bolivia resulted in 13 deaths, with the president emphasizing the severity of the climate crisis. The event highlights the growing impact of extreme weather on vulnerable populations.",
+          "whyItMatters": "Climate change is increasingly affecting regions not traditionally considered at risk, underscoring the need for global climate action.",
           "sources": [
             {
               "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
             },
             {
               "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Dr. Congo floods kill at least 115 people",
-          "body": "Floods in DR Congo have resulted in at least 115 deaths, with the government warning of continued risks due to heavy rainfall and poor infrastructure. The disaster underscores the vulnerability of communities in low-lying areas to climate-related events.",
-          "whyItMatters": "Natural disasters can have devastating impacts on vulnerable populations, highlighting the importance of disaster preparedness and climate resilience in developing regions.",
+          "title": "Digital Screen Time and Mental Well-being",
+          "body": "A study explores whether reducing screen time can improve mental health, suggesting potential benefits for individuals in a digitally saturated world. The research adds to the growing body of evidence on technology's impact on human behavior.",
+          "whyItMatters": "Understanding the effects of technology on mental health is crucial for developing policies that promote well-being in an increasingly digital society.",
           "sources": [
             {
               "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
             }
           ]
         },
         {
-          "title": "AI boosts brain's ability to clear Alzheimer's plaques",
-          "body": "A study shows that boosting the levels of a specific protein can help the brain clear its own Alzheimer's plaques, offering new hope for treating the disease. This discovery could lead to innovative treatments and better understanding of neurodegenerative conditions.",
-          "whyItMatters": "Scientific breakthroughs in neurodegenerative diseases can lead to improved treatments and better quality of life for affected individuals, underscoring the importance of ongoing research in biomedical sciences.",
+          "title": "Mediterranean Tsunami Warning Issued by UNESCO",
+          "body": "UNESCO has issued a warning that a tsunami is inevitable in the Mediterranean Sea, emphasizing the need for preparedness and early warning systems. This highlights the ongoing risks posed by geological activity in the region.",
+          "whyItMatters": "Natural disaster warnings are vital for protecting communities and informing emergency response strategies, especially in regions prone to seismic activity.",
           "sources": [
             {
               "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm"
+              "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm"
+            },
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-27T06:02:08.381Z"
+      "updatedAt": "2026-12-27T15:28:43.856Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "The lens covers economic developments, including a decline in retail sales, warnings about global economic chaos, and a shift in consumer behavior.",
+      "summary": "The lens covers economic developments, including geopolitical tensions, consumer behavior, and business-related news.",
       "stories": [
         {
-          "title": "US Ambassador Says Cuba is the ‘Most Isolated’ It Has Ever Been",
-          "body": "Al Jazeera reports that the US ambassador has stated that Cuba is the most isolated nation in the world, highlighting the geopolitical tensions and limited access to Cuba. The statement reflects the ongoing US-Cuba relations and the impact of sanctions on the Cuban economy and society.",
-          "whyItMatters": "The statement underscores the complex geopolitical dynamics and potential economic consequences for Cuba.",
+          "title": "Iran War Impacts Gulf Region",
+          "body": "Al Jazeera reports that Iranian war efforts have led to increased casualties and oil spills in the Hormuz Strait, raising concerns about regional stability and economic repercussions. The conflict has disrupted maritime trade and raised environmental risks.",
+          "whyItMatters": "The ongoing conflict in the Gulf region could affect global energy prices and regional security.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Boxing Day Sales Footfall Down 11% Year on Year",
-          "body": "BBC Business reports that retail sales footfall declined by 11% in Boxing Day 2026, indicating a shift in consumer behavior and reduced spending. This could be attributed to factors such as economic uncertainty and the impact of the ongoing global economic situation.",
-          "whyItMatters": "The decline in retail sales highlights potential economic challenges and consumer behavior changes in the post-pandemic market.",
+          "title": "UK Rail Disruption Affects Travelers",
+          "body": "BBC Business reports that rail passengers in parts of the UK are being urged not to travel due to disruptions and 'extremely busy' services. This highlights the impact of infrastructure issues on daily life and economic activity.",
+          "whyItMatters": "Rail disruptions can affect both personal travel and broader economic productivity, emphasizing the need for infrastructure investment and reliability.",
           "sources": [
+            {
+              "name": "BBC Business",
+              "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
+            },
             {
               "name": "BBC Business",
               "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
@@ -120,9 +140,9 @@
           ]
         },
         {
-          "title": "China Warns of Global Economic Chaos Over US Chip Law",
-          "body": "BBC Business reports that China has issued warnings about potential global economic chaos due to the US chip law, which could disrupt supply chains and affect international trade. This highlights the growing concerns about trade policies and their economic implications.",
-          "whyItMatters": "The warnings reflect the potential impact of trade policies on global economic stability and trade relations.",
+          "title": "China Warns of Economic Chaos",
+          "body": "BBC Business reports that China has warned of potential global economic chaos due to the US chip law, which could disrupt supply chains and affect international trade. This highlights the complex interplay between domestic policies and global economic trends.",
+          "whyItMatters": "The US chip law could have far-reaching effects on global manufacturing and trade, underscoring the importance of policy coordination and economic resilience.",
           "sources": [
             {
               "name": "BBC Business",
@@ -132,7 +152,7 @@
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-27T06:02:08.381Z"
+      "updatedAt": "2026-12-27T15:28:43.856Z"
     }
   }
 }
