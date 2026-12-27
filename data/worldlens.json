@@ -1,69 +1,65 @@
 {
-  "generatedAt": "2026-12-27T15:28:43.856Z",
+  "generatedAt": "2026-12-27T20:48:06.065Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
       "kicker": "Global Brief",
-      "summary": "Today's lens covers geopolitical tensions, climate impacts, and regional conflicts, highlighting the interconnectedness of global events.",
+      "summary": "Today's lens covers political developments, environmental concerns, and sports updates, highlighting key events and their potential impacts on global dynamics.",
       "stories": [
         {
-          "title": "Iran War Engulfs Hormuz, Spilling Oil",
-          "body": "A conflict between Iran and the United States has led to the deaths of sailors and oil spills in Hormuz Strait, a critical maritime route. The situation underscores the growing military and economic tensions in the region, with potential implications for global energy trade and regional stability.",
-          "whyItMatters": "The conflict in Hormuz Strait could affect global oil supplies and regional security dynamics.",
+          "title": "Serbia's Election Tensions",
+          "body": "Serbia's election polls closed weeks after incumbent President Aleksandar Vučić was ousted, raising concerns about the stability of the new leadership. The outcome remains uncertain, with political factions vying for power amid potential shifts in regional influence.",
+          "whyItMatters": "The outcome could affect regional stability and the balance of power in the Balkans.",
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss"
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
             },
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "El Niño-Linked Heatwave in Bolivia Claims Lives",
-          "body": "A severe El Niño-linked heatwave in Bolivia has resulted in 13 deaths, with the president emphasizing the need for immediate action to address the crisis. This event highlights the increasing impact of climate change on vulnerable regions, raising concerns about environmental and health impacts.",
-          "whyItMatters": "The heatwave underscores the urgent need for climate resilience and disaster preparedness in vulnerable areas.",
+          "title": "Cuba and the US Tensions",
+          "body": "The US ambassador expressed concerns about Cuba's regime, citing increased military activity. This development highlights the ongoing geopolitical tensions between the two nations, with implications for regional security and diplomatic relations.",
+          "whyItMatters": "The shifting dynamics between the US and Cuba could impact regional security and international diplomacy.",
           "sources": [
             {
               "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Hezbollah Commander Killed in Israeli Strike",
-          "body": "A Hezbollah commander was killed in an Israeli strike, with the funeral taking place in Jerusalem. This incident reflects ongoing tensions between Israel and the Lebanese militant group, contributing to the broader regional conflict and its geopolitical implications.",
-          "whyItMatters": "The conflict between Israel and Hezbollah highlights the complex dynamics of regional warfare and its impact on international relations.",
+          "title": "Himalayan Weather and Disaster Risks",
+          "body": "Record snow and rain in the Himalayas have raised concerns about the risk of avalanches and landslides. These weather patterns could have significant impacts on local communities and infrastructure, particularly in regions prone to such disasters.",
+          "whyItMatters": "The environmental risks in the Himalayas could affect regional safety and disaster preparedness efforts.",
           "sources": [
             {
               "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-27T15:28:43.856Z"
+      "updatedAt": "2026-12-27T20:48:06.065Z"
     },
     "science": {
-      "kicker": "Science & Environment",
-      "summary": "Today's lens covers climate events, health research, and scientific discoveries impacting global contexts.",
+      "kicker": "Science & Nature",
+      "summary": "Today's lens covers climate, technology, and natural phenomena, including storms, AI, and geological discoveries.",
       "stories": [
         {
-          "title": "Bolivia's El Niño-Linked Heatwave Claims Lives",
-          "body": "A heatwave linked to El Niño conditions in Bolivia resulted in 13 deaths, with the president emphasizing the severity of the climate crisis. The event highlights the growing impact of extreme weather on vulnerable populations.",
-          "whyItMatters": "Climate change is increasingly affecting regions not traditionally considered at risk, underscoring the need for global climate action.",
+          "title": "US northeast braces for another powerful winter storm",
+          "body": "A winter storm is expected to hit the US northeast, with heavy snowfall and potential disruptions to travel and infrastructure. The storm is linked to a persistent cold front, and officials are urging residents to prepare for severe weather conditions.",
+          "whyItMatters": "Understanding weather patterns and their impacts is crucial for planning and safety in rapidly changing climate conditions.",
           "sources": [
             {
               "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss"
             },
             {
               "name": "BBC Science",
@@ -72,87 +68,79 @@
           ]
         },
         {
-          "title": "Digital Screen Time and Mental Well-being",
-          "body": "A study explores whether reducing screen time can improve mental health, suggesting potential benefits for individuals in a digitally saturated world. The research adds to the growing body of evidence on technology's impact on human behavior.",
-          "whyItMatters": "Understanding the effects of technology on mental health is crucial for developing policies that promote well-being in an increasingly digital society.",
+          "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+          "body": "UNESCO has issued a warning that a tsunami is inevitable in the Mediterranean Sea due to tectonic activity. The warning highlights the ongoing risk of seismic events and the need for preparedness and early warning systems.",
+          "whyItMatters": "This highlights the importance of geological risk assessment and disaster preparedness in vulnerable regions.",
           "sources": [
             {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo?at_medium=RSS&at_campaign=rss"
-            },
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm"
+            }
+          ]
+        },
+        {
+          "title": "AI exposure changes nearly 1 in 3 people’s minds",
+          "body": "A study shows that just 5 minutes of AI interaction can significantly alter a person's mental state, raising concerns about the impact of digital technology on human cognition and behavior.",
+          "whyItMatters": "This underscores the need for ethical considerations in the development and use of AI technologies, particularly in how they affect human perception and mental health.",
+          "sources": [
             {
               "name": "ScienceDaily",
               "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
             }
           ]
-        },
-        {
-          "title": "Mediterranean Tsunami Warning Issued by UNESCO",
-          "body": "UNESCO has issued a warning that a tsunami is inevitable in the Mediterranean Sea, emphasizing the need for preparedness and early warning systems. This highlights the ongoing risks posed by geological activity in the region.",
-          "whyItMatters": "Natural disaster warnings are vital for protecting communities and informing emergency response strategies, especially in regions prone to seismic activity.",
-          "sources": [
-            {
-              "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm"
-            },
-            {
-              "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
-            }
-          ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-27T15:28:43.856Z"
+      "updatedAt": "2026-12-27T20:48:06.065Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "The lens covers economic developments, including geopolitical tensions, consumer behavior, and business-related news.",
+      "summary": "Global economic news highlights tensions in regional politics, disruptions in transportation, and developments in sports and business.",
       "stories": [
         {
-          "title": "Iran War Impacts Gulf Region",
-          "body": "Al Jazeera reports that Iranian war efforts have led to increased casualties and oil spills in the Hormuz Strait, raising concerns about regional stability and economic repercussions. The conflict has disrupted maritime trade and raised environmental risks.",
-          "whyItMatters": "The ongoing conflict in the Gulf region could affect global energy prices and regional security.",
+          "title": "Iraq's PM seeks to control armed factions",
+          "body": "Iraq's Prime Minister has called for military coordination to bring armed factions under government control, amid ongoing conflict in the region. The move comes as tensions persist between different political groups and armed groups in Iraq.",
+          "whyItMatters": "The potential for political stability in Iraq is critical for regional security and international relations.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss"
             },
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "UK Rail Disruption Affects Travelers",
-          "body": "BBC Business reports that rail passengers in parts of the UK are being urged not to travel due to disruptions and 'extremely busy' services. This highlights the impact of infrastructure issues on daily life and economic activity.",
-          "whyItMatters": "Rail disruptions can affect both personal travel and broader economic productivity, emphasizing the need for infrastructure investment and reliability.",
+          "title": "Sudan declares Ethiopia an aggressor state",
+          "body": "Sudan has formally declared Ethiopia an aggressor state over alleged attacks, escalating tensions in the region. This development highlights the complex dynamics of regional conflicts and diplomatic disputes.",
+          "whyItMatters": "The declaration could impact regional peace and cooperation efforts in the Horn of Africa.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "UK rail services disrupted",
+          "body": "Rail passengers in parts of the UK are being urged not to travel due to disruption and 'extremely busy' services. The situation reflects the impact of logistical challenges on public transport.",
+          "whyItMatters": "Disruptions to rail services can affect daily commutes and economic activity in the UK.",
           "sources": [
             {
               "name": "BBC Business",
               "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "China Warns of Economic Chaos",
-          "body": "BBC Business reports that China has warned of potential global economic chaos due to the US chip law, which could disrupt supply chains and affect international trade. This highlights the complex interplay between domestic policies and global economic trends.",
-          "whyItMatters": "The US chip law could have far-reaching effects on global manufacturing and trade, underscoring the importance of policy coordination and economic resilience.",
-          "sources": [
-            {
-              "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-27T15:28:43.856Z"
+      "updatedAt": "2026-12-27T20:48:06.065Z"
     }
   }
 }
