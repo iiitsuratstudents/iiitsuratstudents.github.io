@@ -1,61 +1,61 @@
 {
-  "generatedAt": "2026-12-26T23:48:00.697Z",
+  "generatedAt": "2026-12-27T06:02:08.381Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
-      "kicker": "Geopolitics",
-      "summary": "Today's lens covers political tensions, international security, and regional conflicts, highlighting key events and their potential implications for global stability.",
+      "kicker": "Global Brief",
+      "summary": "Today's lens covers regional conflicts, international relations, and local protests, highlighting tensions and developments in multiple regions.",
       "stories": [
         {
-          "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
-          "body": "Prime Minister Netanyahu rallied thousands in Tel Aviv to oppose the new government, reflecting deep political divisions and public sentiment. The event highlights the ongoing tensions between the government and its supporters, as well as the role of public opinion in shaping political outcomes.",
-          "whyItMatters": "The political climate in Israel remains volatile, with public opinion playing a critical role in shaping government decisions and public policy.",
+          "title": "Hezbollah Commander Killed in Israeli Air Strike",
+          "body": "Hezbollah's top military commander was killed in an Israeli air strike near Beirut. The attack occurred as Israel continues its military operations in the region, raising concerns about the stability of the area and the potential for further conflict.",
+          "whyItMatters": "The incident underscores the ongoing tensions between Israel and Hezbollah, which could impact regional security and diplomatic relations.",
+          "sources": [
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "Cuba's Isolation Record Set by US Ambassador",
+          "body": "The US ambassador to Cuba stated that the country is the 'most isolated' it has ever been, highlighting the strained relations between the two nations. This development reflects broader geopolitical tensions and the impact of US policy on Cuba's international standing.",
+          "whyItMatters": "The statement underscores the complex dynamics of US-Cuba relations and the challenges faced by Cuba in its geopolitical position.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss"
-            },
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "Pro-Netanyahu Protests in Israel",
+          "body": "Pro-Netanyahu protesters clashed with Israeli police in Jerusalem, resulting in scores of injuries. The incident highlights the ongoing political tensions in Israel and the impact of public demonstrations on security and governance.",
+          "whyItMatters": "The clash reflects the volatile political climate in Israel and the challenges of maintaining public order during protests.",
+          "sources": [
             {
               "name": "BBC World",
               "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
             }
           ]
-        },
-        {
-          "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-          "body": "Israel conducted an air strike targeting Hezbollah's top military commander, marking a significant escalation in the ongoing conflict in Lebanon. The strike underscores the intensifying military confrontations and the strategic importance of controlling key military figures in the region.",
-          "whyItMatters": "The conflict in Lebanon continues to impact regional stability and military dynamics, with each action potentially altering the balance of power in the region.",
-          "sources": [
-            {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "Turkey puts Hamas chief under protection over Israel assassination fears",
-          "body": "Turkey has taken protective measures for Hamas leader Yahya Sinwar, citing concerns over potential assassination threats following the killing of a Hamas official in Israel. This decision reflects the complex interplay of regional security and political tensions.",
-          "whyItMatters": "The protection of key figures in conflict zones highlights the evolving security strategies and political considerations in the Middle East, with implications for regional stability and international relations.",
-          "sources": [
-            {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-26T23:48:00.697Z"
+      "updatedAt": "2026-12-27T06:02:08.381Z"
     },
     "science": {
       "kicker": "Science & Nature",
-      "summary": "Today's lens covers weather disruptions, a scientific discovery, and a warning about natural disasters.",
+      "summary": "Today's lens covers natural disasters, scientific discoveries, and global events impacting students.",
       "stories": [
         {
           "title": "US storm disrupts holiday travel",
-          "body": "A severe storm continues to disrupt travel plans in the US, with flight cancellations and delays reported. The storm is expected to bring heavy rain and strong winds to the Midwest and East Coast, affecting holiday travel schedules. The situation highlights the impact of extreme weather on daily life and transportation.",
-          "whyItMatters": "Extreme weather events can significantly impact travel and infrastructure, emphasizing the need for better weather forecasting and disaster preparedness.",
+          "body": "A severe storm continues to disrupt holiday travel in the US, with flight cancellations and delays reported in several regions. The storm is expected to affect travel plans for the upcoming holiday season, highlighting the impact of extreme weather on daily life and logistics.",
+          "whyItMatters": "Extreme weather events can significantly impact travel and daily activities, emphasizing the need for preparedness and resilience in the face of climate-related challenges.",
           "sources": [
             {
               "name": "BBC Science",
@@ -68,50 +68,50 @@
           ]
         },
         {
-          "title": "UNESCO warns of Mediterranean tsunami inevitability",
-          "body": "UNESCO has issued a warning that a tsunami is inevitable in the Mediterranean Sea, due to the region's geological activity. The warning comes as a reminder of the potential risks posed by tectonic movements and the importance of preparedness for such natural disasters.",
-          "whyItMatters": "Natural disaster warnings highlight the importance of preparedness and risk management, especially in vulnerable regions.",
+          "title": "Dr. Congo floods kill at least 115 people",
+          "body": "Floods in DR Congo have resulted in at least 115 deaths, with the government warning of continued risks due to heavy rainfall and poor infrastructure. The disaster underscores the vulnerability of communities in low-lying areas to climate-related events.",
+          "whyItMatters": "Natural disasters can have devastating impacts on vulnerable populations, highlighting the importance of disaster preparedness and climate resilience in developing regions.",
           "sources": [
             {
-              "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm"
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Scientists discover human trait in baboons",
-          "body": "A study reveals that baboons exhibit a surprisingly human trait, such as the ability to use tools and solve problems. This discovery adds to our understanding of animal cognition and may have implications for the study of human evolution and intelligence.",
-          "whyItMatters": "Understanding animal cognition can provide insights into the evolution of human intelligence and the development of cognitive abilities in non-human species.",
+          "title": "AI boosts brain's ability to clear Alzheimer's plaques",
+          "body": "A study shows that boosting the levels of a specific protein can help the brain clear its own Alzheimer's plaques, offering new hope for treating the disease. This discovery could lead to innovative treatments and better understanding of neurodegenerative conditions.",
+          "whyItMatters": "Scientific breakthroughs in neurodegenerative diseases can lead to improved treatments and better quality of life for affected individuals, underscoring the importance of ongoing research in biomedical sciences.",
           "sources": [
             {
               "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm"
+              "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-26T23:48:00.697Z"
+      "updatedAt": "2026-12-27T06:02:08.381Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Today's lens covers economic developments, including a decline in retail sales, a warning about global economic chaos, and a shift in consumer behavior.",
+      "summary": "The lens covers economic developments, including a decline in retail sales, warnings about global economic chaos, and a shift in consumer behavior.",
       "stories": [
         {
-          "title": "Israel's government faces backlash",
-          "body": "Israeli Prime Minister Netanyahu rallied thousands in Tel Aviv to oppose the new government, highlighting political tensions and public sentiment.",
-          "whyItMatters": "Public opinion and political dynamics in Israel remain a critical issue for students studying international relations and political science.",
+          "title": "US Ambassador Says Cuba is the ‘Most Isolated’ It Has Ever Been",
+          "body": "Al Jazeera reports that the US ambassador has stated that Cuba is the most isolated nation in the world, highlighting the geopolitical tensions and limited access to Cuba. The statement reflects the ongoing US-Cuba relations and the impact of sanctions on the Cuban economy and society.",
+          "whyItMatters": "The statement underscores the complex geopolitical dynamics and potential economic consequences for Cuba.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Boxing Day sales decline",
-          "body": "Retail sales in the UK fell by 11% year-on-year during Boxing Day, reflecting broader economic trends and consumer behavior shifts.",
-          "whyItMatters": "Economic data like retail sales can provide insights into consumer trends and market performance, relevant for students in economics and business.",
+          "title": "Boxing Day Sales Footfall Down 11% Year on Year",
+          "body": "BBC Business reports that retail sales footfall declined by 11% in Boxing Day 2026, indicating a shift in consumer behavior and reduced spending. This could be attributed to factors such as economic uncertainty and the impact of the ongoing global economic situation.",
+          "whyItMatters": "The decline in retail sales highlights potential economic challenges and consumer behavior changes in the post-pandemic market.",
           "sources": [
             {
               "name": "BBC Business",
@@ -120,9 +120,9 @@
           ]
         },
         {
-          "title": "China warns of economic chaos",
-          "body": "China cautioned against global economic chaos due to the US chip law, emphasizing the potential impact on global trade and economic stability.",
-          "whyItMatters": "Global economic policies and their impacts on international trade are crucial for students analyzing global economic trends and geopolitical influences.",
+          "title": "China Warns of Global Economic Chaos Over US Chip Law",
+          "body": "BBC Business reports that China has issued warnings about potential global economic chaos due to the US chip law, which could disrupt supply chains and affect international trade. This highlights the growing concerns about trade policies and their economic implications.",
+          "whyItMatters": "The warnings reflect the potential impact of trade policies on global economic stability and trade relations.",
           "sources": [
             {
               "name": "BBC Business",
@@ -132,7 +132,7 @@
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-26T23:48:00.697Z"
+      "updatedAt": "2026-12-27T06:02:08.381Z"
     }
   }
 }
