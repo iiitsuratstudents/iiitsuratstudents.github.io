@@ -1,61 +1,65 @@
 {
-  "generatedAt": "2026-12-27T20:48:06.065Z",
+  "generatedAt": "2026-12-28T06:59:05.872Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
-      "kicker": "Global Brief",
-      "summary": "Today's lens covers political developments, environmental concerns, and sports updates, highlighting key events and their potential impacts on global dynamics.",
+      "kicker": "Global News",
+      "summary": "Today's lens covers a mix of regional and international news, including environmental crises, political developments, and technological issues.",
       "stories": [
         {
-          "title": "Serbia's Election Tensions",
-          "body": "Serbia's election polls closed weeks after incumbent President Aleksandar Vučić was ousted, raising concerns about the stability of the new leadership. The outcome remains uncertain, with political factions vying for power amid potential shifts in regional influence.",
-          "whyItMatters": "The outcome could affect regional stability and the balance of power in the Balkans.",
+          "title": "Paraguay faces severe flooding",
+          "body": "Residents in Paraguay are fleeing flooded homes as the Amazon River rises to a record level, exacerbating already dire conditions. The rising water threatens agricultural and economic stability in the region, prompting urgent calls for disaster relief and infrastructure investment.",
+          "whyItMatters": "The environmental crisis highlights the vulnerability of low-lying regions to climate change and the need for global cooperation in disaster preparedness.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/residents-flee-flooded-homes-in-paraguay-as-river-rises-to-a-record-level?traffic_source=rss"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Singapore faces legal action over Nvidia chip scandal",
+          "body": "Singapore has charged Megaspeed with illegally transferring Nvidia chips, marking the first country to take legal action in response to the chip scandal. The case underscores the growing regulatory scrutiny of technology companies and the potential impact on global supply chains.",
+          "whyItMatters": "The legal action reflects the increasing role of international law in addressing technological issues and the need for transparency in corporate practices.",
+          "sources": [
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "Serbia's student movement wins election",
+          "body": "A student-led movement in Serbia declared victory in the presidential election, signaling a shift in political dynamics and public sentiment. The outcome highlights the growing influence of youth in shaping national policy and the importance of democratic engagement.",
+          "whyItMatters": "The election outcome underscores the evolving nature of political participation and the role of grassroots movements in influencing governance.",
           "sources": [
             {
               "name": "BBC World",
               "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "title": "Cuba and the US Tensions",
-          "body": "The US ambassador expressed concerns about Cuba's regime, citing increased military activity. This development highlights the ongoing geopolitical tensions between the two nations, with implications for regional security and diplomatic relations.",
-          "whyItMatters": "The shifting dynamics between the US and Cuba could impact regional security and international diplomacy.",
-          "sources": [
-            {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "Himalayan Weather and Disaster Risks",
-          "body": "Record snow and rain in the Himalayas have raised concerns about the risk of avalanches and landslides. These weather patterns could have significant impacts on local communities and infrastructure, particularly in regions prone to such disasters.",
-          "whyItMatters": "The environmental risks in the Himalayas could affect regional safety and disaster preparedness efforts.",
-          "sources": [
-            {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-27T20:48:06.065Z"
+      "updatedAt": "2026-12-28T06:59:05.872Z"
     },
     "science": {
-      "kicker": "Science & Nature",
-      "summary": "Today's lens covers climate, technology, and natural phenomena, including storms, AI, and geological discoveries.",
+      "kicker": "Global Science Updates",
+      "summary": "Today's lens covers weather events, health research, and scientific discoveries impacting students globally.",
       "stories": [
         {
-          "title": "US northeast braces for another powerful winter storm",
-          "body": "A winter storm is expected to hit the US northeast, with heavy snowfall and potential disruptions to travel and infrastructure. The storm is linked to a persistent cold front, and officials are urging residents to prepare for severe weather conditions.",
-          "whyItMatters": "Understanding weather patterns and their impacts is crucial for planning and safety in rapidly changing climate conditions.",
+          "title": "US Northeast Braces for Winter Storm",
+          "body": "A powerful winter storm is expected to hit the US northeast, with authorities issuing warnings and advising travelers to stay cautious. The storm is part of a broader pattern of extreme weather events linked to climate change.",
+          "whyItMatters": "Extreme weather events are becoming more frequent, highlighting the need for climate resilience and preparedness.",
           "sources": [
             {
               "name": "BBC Science",
@@ -68,79 +72,83 @@
           ]
         },
         {
-          "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
-          "body": "UNESCO has issued a warning that a tsunami is inevitable in the Mediterranean Sea due to tectonic activity. The warning highlights the ongoing risk of seismic events and the need for preparedness and early warning systems.",
-          "whyItMatters": "This highlights the importance of geological risk assessment and disaster preparedness in vulnerable regions.",
-          "sources": [
-            {
-              "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm"
-            }
-          ]
-        },
-        {
-          "title": "AI exposure changes nearly 1 in 3 people’s minds",
-          "body": "A study shows that just 5 minutes of AI interaction can significantly alter a person's mental state, raising concerns about the impact of digital technology on human cognition and behavior.",
-          "whyItMatters": "This underscores the need for ethical considerations in the development and use of AI technologies, particularly in how they affect human perception and mental health.",
+          "title": "AI Influences Human Minds in Just 5 Minutes",
+          "body": "A study shows that engaging with AI for just 5 minutes can significantly alter people's mental states, raising questions about the impact of technology on human cognition and behavior.",
+          "whyItMatters": "Understanding how technology affects human behavior is crucial for developing ethical guidelines for AI use in education and daily life.",
           "sources": [
             {
               "name": "ScienceDaily",
               "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
             }
           ]
+        },
+        {
+          "title": "Bolivia's Heatwave Claims 13 Lives",
+          "body": "A heatwave linked to El Niño has caused a deadly spike in temperatures in Bolivia, with officials reporting 13 deaths and calling for urgent climate action to prevent future disasters.",
+          "whyItMatters": "Climate-related disasters underscore the importance of global cooperation and climate policy to protect vulnerable populations.",
+          "sources": [
+            {
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+            }
+          ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-27T20:48:06.065Z"
+      "updatedAt": "2026-12-28T06:59:05.872Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Global economic news highlights tensions in regional politics, disruptions in transportation, and developments in sports and business.",
+      "summary": "The economic landscape in 2026 featured a mix of global protests, technological developments, and regional challenges, highlighting the interplay between political movements, technological innovation, and economic policy.",
       "stories": [
         {
-          "title": "Iraq's PM seeks to control armed factions",
-          "body": "Iraq's Prime Minister has called for military coordination to bring armed factions under government control, amid ongoing conflict in the region. The move comes as tensions persist between different political groups and armed groups in Iraq.",
-          "whyItMatters": "The potential for political stability in Iraq is critical for regional security and international relations.",
+          "title": "Global Protests and Economic Policy",
+          "body": "Al Jazeera reported that 2026 was the year of protest, with political movements advocating for change and reform. Meanwhile, the US Federal Reserve was under scrutiny for its role in global economic policy, with Trump asserting it was more dangerous than China or Russia. These events underscore the tension between political activism and economic governance.",
+          "whyItMatters": "The interplay between political protests and economic policy highlights the evolving dynamics of global governance and the impact of political movements on economic decisions.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss"
+              "url": "https://www.aljazeera.com/opinions/2026/12/28/2026-was-the-year-of-protest-2027-can-be-the-year-of-solutions?traffic_source=rss"
             },
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss"
+              "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Sudan declares Ethiopia an aggressor state",
-          "body": "Sudan has formally declared Ethiopia an aggressor state over alleged attacks, escalating tensions in the region. This development highlights the complex dynamics of regional conflicts and diplomatic disputes.",
-          "whyItMatters": "The declaration could impact regional peace and cooperation efforts in the Horn of Africa.",
+          "title": "Floods in Paraguay and Economic Impact",
+          "body": "Al Jazeera reported that residents in Paraguay were forced to flee flooded homes as a river rose to a record level. This natural disaster could impact local economies, affecting agriculture and infrastructure, and highlighting the vulnerability of developing nations to climate change impacts.",
+          "whyItMatters": "Natural disasters can have significant economic consequences, emphasizing the need for climate resilience and disaster preparedness in vulnerable regions.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/residents-flee-flooded-homes-in-paraguay-as-river-rises-to-a-record-level?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "UK rail services disrupted",
-          "body": "Rail passengers in parts of the UK are being urged not to travel due to disruption and 'extremely busy' services. The situation reflects the impact of logistical challenges on public transport.",
-          "whyItMatters": "Disruptions to rail services can affect daily commutes and economic activity in the UK.",
+          "title": "Tech and Economic Policy in the US",
+          "body": "BBC Business reported that Trump stated he would not sign a bill that puts tight limits on AI chip exports, signaling potential shifts in US economic policy regarding technology. Additionally, Singapore became the first country to charge Megaspeed in Nvidia chip scandals, reflecting growing concerns over technology and trade regulations.",
+          "whyItMatters": "Technological policy and trade regulations are critical for global economic stability, and shifts in these areas can have far-reaching implications for international trade and innovation.",
           "sources": [
             {
               "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Business",
+              "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-27T20:48:06.065Z"
+      "updatedAt": "2026-12-28T06:59:05.872Z"
     }
   }
 }
