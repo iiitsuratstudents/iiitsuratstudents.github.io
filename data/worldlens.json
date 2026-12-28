@@ -1,154 +1,154 @@
 {
-  "generatedAt": "2026-12-28T06:59:05.872Z",
+  "generatedAt": "2026-12-28T19:15:10.366Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
-      "kicker": "Global News",
-      "summary": "Today's lens covers a mix of regional and international news, including environmental crises, political developments, and technological issues.",
+      "kicker": "Global Brief",
+      "summary": "Today's lens covers political developments, international relations, and regional conflicts, highlighting key events and their potential implications for students.",
       "stories": [
         {
-          "title": "Paraguay faces severe flooding",
-          "body": "Residents in Paraguay are fleeing flooded homes as the Amazon River rises to a record level, exacerbating already dire conditions. The rising water threatens agricultural and economic stability in the region, prompting urgent calls for disaster relief and infrastructure investment.",
-          "whyItMatters": "The environmental crisis highlights the vulnerability of low-lying regions to climate change and the need for global cooperation in disaster preparedness.",
+          "title": "Thailand's Supreme Court Suspends 25 Senators",
+          "body": "Thailand's Supreme Court has suspended 25 senators in a case alleging vote-rigging. The decision comes amid growing concerns over electoral integrity and political stability in the country. The ruling is seen as a significant test of the judiciary's role in maintaining democratic processes.",
+          "whyItMatters": "The suspension of senators could impact the legitimacy of the government and the trust in the electoral system, influencing public perception and political dynamics.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/residents-flee-flooded-homes-in-paraguay-as-river-rises-to-a-record-level?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss"
             },
             {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Singapore faces legal action over Nvidia chip scandal",
-          "body": "Singapore has charged Megaspeed with illegally transferring Nvidia chips, marking the first country to take legal action in response to the chip scandal. The case underscores the growing regulatory scrutiny of technology companies and the potential impact on global supply chains.",
-          "whyItMatters": "The legal action reflects the increasing role of international law in addressing technological issues and the need for transparency in corporate practices.",
+          "title": "Cuba Severs Diplomatic Ties with the US",
+          "body": "Cuba has severed diplomatic ties with the United States following a 'treacherous attack' attributed to U.S. military actions. The move reflects deepening tensions between the two nations and the broader geopolitical rivalry in the region.",
+          "whyItMatters": "This development underscores the complex interplay of military actions, political relations, and regional stability, with implications for international diplomacy and conflict resolution.",
           "sources": [
             {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss"
             },
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Serbia's student movement wins election",
-          "body": "A student-led movement in Serbia declared victory in the presidential election, signaling a shift in political dynamics and public sentiment. The outcome highlights the growing influence of youth in shaping national policy and the importance of democratic engagement.",
-          "whyItMatters": "The election outcome underscores the evolving nature of political participation and the role of grassroots movements in influencing governance.",
+          "title": "Russian Strikes Kill 8 in Ukraine as Missile Enters Finland",
+          "body": "Russian military strikes in Ukraine killed at least eight people, with a missile reportedly entering Finland. The incident highlights the ongoing conflict and the strategic importance of the region, as well as the humanitarian impact of military actions.",
+          "whyItMatters": "The violence in Ukraine and the missile incident in Finland underscore the risks of conflict and the need for diplomatic efforts to de-escalate tensions and protect civilian populations.",
           "sources": [
             {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
+            },
+            {
               "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-28T06:59:05.872Z"
+      "updatedAt": "2026-12-28T19:15:10.366Z"
     },
     "science": {
-      "kicker": "Global Science Updates",
-      "summary": "Today's lens covers weather events, health research, and scientific discoveries impacting students globally.",
+      "kicker": "Science & Nature",
+      "summary": "Today's lens covers scientific discoveries, meteorological events, and health research, highlighting advancements and natural phenomena.",
       "stories": [
         {
-          "title": "US Northeast Braces for Winter Storm",
-          "body": "A powerful winter storm is expected to hit the US northeast, with authorities issuing warnings and advising travelers to stay cautious. The storm is part of a broader pattern of extreme weather events linked to climate change.",
-          "whyItMatters": "Extreme weather events are becoming more frequent, highlighting the need for climate resilience and preparedness.",
-          "sources": [
-            {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "AI Influences Human Minds in Just 5 Minutes",
-          "body": "A study shows that engaging with AI for just 5 minutes can significantly alter people's mental states, raising questions about the impact of technology on human cognition and behavior.",
-          "whyItMatters": "Understanding how technology affects human behavior is crucial for developing ethical guidelines for AI use in education and daily life.",
+          "title": "Cosmic light distortions hint at dark matter",
+          "body": "A study by ScienceDaily suggests that strange distortions in cosmic light could provide clues about the mysterious dark matter that makes up most of the universe. Researchers observed these anomalies in distant galaxies, potentially offering new insights into the composition of the universe. This could revolutionize our understanding of cosmology and the structure of the cosmos.",
+          "whyItMatters": "These findings may lead to breakthroughs in astrophysics and our understanding of the universe's fundamental makeup.",
           "sources": [
             {
               "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
+              "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm"
+            },
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm"
             }
           ]
         },
         {
-          "title": "Bolivia's Heatwave Claims 13 Lives",
-          "body": "A heatwave linked to El Niño has caused a deadly spike in temperatures in Bolivia, with officials reporting 13 deaths and calling for urgent climate action to prevent future disasters.",
-          "whyItMatters": "Climate-related disasters underscore the importance of global cooperation and climate policy to protect vulnerable populations.",
+          "title": "Meteor shower sets the stage for 2027",
+          "body": "A 'fireball' meteor shower is expected to occur in the coming weeks, marking the end of the year 2026 and the beginning of 2027. The event is anticipated to be visible from various parts of the world, providing a spectacular display of meteor activity. Such events are often linked to the movement of celestial bodies and can offer opportunities for public observation and scientific study.",
+          "whyItMatters": "Meteor showers can provide valuable data on the composition and behavior of meteoroids, contributing to our understanding of space weather and planetary science.",
           "sources": [
             {
               "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Eye supplement shows promise in cancer treatment",
+          "body": "A common eye health supplement, such as lutein or zeaxanthin, has been found to potentially enhance the effectiveness of cancer treatments. Studies suggest that these nutrients may support the immune system and reduce inflammation, which could aid in the treatment of various cancers. This discovery could lead to new strategies in cancer therapy and prevention.",
+          "whyItMatters": "Understanding the role of dietary supplements in cancer treatment may lead to more effective and accessible therapeutic options for patients.",
+          "sources": [
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-28T06:59:05.872Z"
+      "updatedAt": "2026-12-28T19:15:10.366Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "The economic landscape in 2026 featured a mix of global protests, technological developments, and regional challenges, highlighting the interplay between political movements, technological innovation, and economic policy.",
+      "summary": "Today's lens covers developments in economic affairs, including political tensions, infrastructure damage, and business-related news.",
       "stories": [
         {
-          "title": "Global Protests and Economic Policy",
-          "body": "Al Jazeera reported that 2026 was the year of protest, with political movements advocating for change and reform. Meanwhile, the US Federal Reserve was under scrutiny for its role in global economic policy, with Trump asserting it was more dangerous than China or Russia. These events underscore the tension between political activism and economic governance.",
-          "whyItMatters": "The interplay between political protests and economic policy highlights the evolving dynamics of global governance and the impact of political movements on economic decisions.",
+          "title": "Thailand's Supreme Court Suspends 25 Senators",
+          "body": "Thailand's Supreme Court has suspended 25 senators in a case alleging vote-rigging. The decision comes amid growing concerns over electoral integrity and political stability in the country. The suspension is seen as a significant development in the ongoing political landscape of Thailand.",
+          "whyItMatters": "The suspension of senators could impact the country's political process and electoral fairness, highlighting the importance of transparent governance.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/opinions/2026/12/28/2026-was-the-year-of-protest-2027-can-be-the-year-of-solutions?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss"
             },
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Floods in Paraguay and Economic Impact",
-          "body": "Al Jazeera reported that residents in Paraguay were forced to flee flooded homes as a river rose to a record level. This natural disaster could impact local economies, affecting agriculture and infrastructure, and highlighting the vulnerability of developing nations to climate change impacts.",
-          "whyItMatters": "Natural disasters can have significant economic consequences, emphasizing the need for climate resilience and disaster preparedness in vulnerable regions.",
+          "title": "Cuba Severs Diplomatic Ties with the US",
+          "body": "Cuba has severed diplomatic ties with the United States following a 'treacherous attack' attributed to U.S. military actions. The move reflects deepening political tensions between the two nations and the impact of U.S. military presence in Cuba.",
+          "whyItMatters": "The severing of diplomatic ties underscores the complex relationship between the U.S. and Cuba, and the potential for broader geopolitical consequences.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/residents-flee-flooded-homes-in-paraguay-as-river-rises-to-a-record-level?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Tech and Economic Policy in the US",
-          "body": "BBC Business reported that Trump stated he would not sign a bill that puts tight limits on AI chip exports, signaling potential shifts in US economic policy regarding technology. Additionally, Singapore became the first country to charge Megaspeed in Nvidia chip scandals, reflecting growing concerns over technology and trade regulations.",
-          "whyItMatters": "Technological policy and trade regulations are critical for global economic stability, and shifts in these areas can have far-reaching implications for international trade and innovation.",
+          "title": "Russian Strikes Kill 8 in Ukraine",
+          "body": "Russian military strikes in Ukraine resulted in the death of eight people, with Putin confirming a missile entered Finland. The incident highlights the ongoing conflict in Ukraine and the strategic implications of Russian military actions.",
+          "whyItMatters": "The casualties and military actions in Ukraine reflect the broader geopolitical tensions and the impact of military conflicts on regional stability.",
           "sources": [
             {
-              "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
-            },
-            {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-28T06:59:05.872Z"
+      "updatedAt": "2026-12-28T19:15:10.366Z"
     }
   }
 }
