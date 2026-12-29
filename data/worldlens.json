@@ -1,69 +1,61 @@
 {
-  "generatedAt": "2026-12-28T19:15:10.366Z",
+  "generatedAt": "2026-12-29T03:04:21.133Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
       "kicker": "Global Brief",
-      "summary": "Today's lens covers political developments, international relations, and regional conflicts, highlighting key events and their potential implications for students.",
+      "summary": "Today's lens covers geopolitical developments, economic shifts, and regional conflicts, highlighting key events and their potential impacts on global dynamics.",
       "stories": [
         {
-          "title": "Thailand's Supreme Court Suspends 25 Senators",
-          "body": "Thailand's Supreme Court has suspended 25 senators in a case alleging vote-rigging. The decision comes amid growing concerns over electoral integrity and political stability in the country. The ruling is seen as a significant test of the judiciary's role in maintaining democratic processes.",
-          "whyItMatters": "The suspension of senators could impact the legitimacy of the government and the trust in the electoral system, influencing public perception and political dynamics.",
+          "title": "Asia's stock markets climb, shrugging off US strikes on Cuba",
+          "body": "Asia's stock markets saw a rise on Tuesday, as investors shrugged off the US strikes on Cuba. The US has been targeting Cuba for years, but the impact on the region's financial markets remains uncertain. The event highlights the complex interplay between geopolitical tensions and economic stability.",
+          "whyItMatters": "The economic response to US military actions in Cuba underscores the vulnerability of global financial systems to geopolitical shifts.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss"
+              "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss"
             },
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Cuba Severs Diplomatic Ties with the US",
-          "body": "Cuba has severed diplomatic ties with the United States following a 'treacherous attack' attributed to U.S. military actions. The move reflects deepening tensions between the two nations and the broader geopolitical rivalry in the region.",
-          "whyItMatters": "This development underscores the complex interplay of military actions, political relations, and regional stability, with implications for international diplomacy and conflict resolution.",
+          "title": "Ethiopia tensions rise as thousands flee Sudan border fighting",
+          "body": "Thousands of people fled Sudan's border fighting as tensions escalated between Ethiopia and Sudan. The conflict has led to displacement and humanitarian concerns, highlighting the regional instability and its potential impact on cross-border relations.",
+          "whyItMatters": "The displacement caused by border conflicts underscores the fragility of regional security and the challenges of managing cross-border tensions.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Russian Strikes Kill 8 in Ukraine as Missile Enters Finland",
-          "body": "Russian military strikes in Ukraine killed at least eight people, with a missile reportedly entering Finland. The incident highlights the ongoing conflict and the strategic importance of the region, as well as the humanitarian impact of military actions.",
-          "whyItMatters": "The violence in Ukraine and the missile incident in Finland underscore the risks of conflict and the need for diplomatic efforts to de-escalate tensions and protect civilian populations.",
+          "title": "Eastern Libya's new military commander Saddam Haftar takes oath",
+          "body": "Saddam Haftar, the new military commander of Eastern Libya, took his oath, marking a significant shift in the region's military leadership. This development could influence the future of Libya's political landscape and its alignment with regional powers.",
+          "whyItMatters": "The change in military leadership in Libya could affect regional stability and the balance of power in the Middle East.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
-            },
-            {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-28T19:15:10.366Z"
+      "updatedAt": "2026-12-29T03:04:21.133Z"
     },
     "science": {
-      "kicker": "Science & Nature",
-      "summary": "Today's lens covers scientific discoveries, meteorological events, and health research, highlighting advancements and natural phenomena.",
+      "kicker": "Science & Technology",
+      "summary": "Today's lens covers scientific discoveries, meteorological events, and health-related findings, highlighting advancements in astronomy, climate, and health sciences.",
       "stories": [
         {
-          "title": "Cosmic light distortions hint at dark matter",
-          "body": "A study by ScienceDaily suggests that strange distortions in cosmic light could provide clues about the mysterious dark matter that makes up most of the universe. Researchers observed these anomalies in distant galaxies, potentially offering new insights into the composition of the universe. This could revolutionize our understanding of cosmology and the structure of the cosmos.",
-          "whyItMatters": "These findings may lead to breakthroughs in astrophysics and our understanding of the universe's fundamental makeup.",
+          "title": "Cosmic Light Distortions May Reveal Dark Matter",
+          "body": "A study by ScienceDaily reports that strange distortions in cosmic light could provide new insights into the nature of dark matter. These distortions, observed in distant galaxies, may reveal patterns or properties that could help scientists better understand the composition of the universe. The findings are based on data from multiple observatories and are supported by multiple sources.",
+          "whyItMatters": "This discovery could advance our understanding of the universe's structure and the role of dark matter in shaping it.",
           "sources": [
             {
               "name": "ScienceDaily",
@@ -76,9 +68,9 @@
           ]
         },
         {
-          "title": "Meteor shower sets the stage for 2027",
-          "body": "A 'fireball' meteor shower is expected to occur in the coming weeks, marking the end of the year 2026 and the beginning of 2027. The event is anticipated to be visible from various parts of the world, providing a spectacular display of meteor activity. Such events are often linked to the movement of celestial bodies and can offer opportunities for public observation and scientific study.",
-          "whyItMatters": "Meteor showers can provide valuable data on the composition and behavior of meteoroids, contributing to our understanding of space weather and planetary science.",
+          "title": "Meteor Shower to End 2026 and Begin 2027",
+          "body": "BBC Science reports that a 'fireball' meteor shower is expected to occur in the coming weeks, potentially affecting the skies in the northern hemisphere. The event is part of a larger meteorological pattern that could impact weather and visibility in the coming months. The exact timing and intensity of the shower are still under investigation.",
+          "whyItMatters": "This meteor shower could provide valuable data on atmospheric conditions and space weather, which is important for both scientific research and public safety.",
           "sources": [
             {
               "name": "BBC Science",
@@ -87,9 +79,9 @@
           ]
         },
         {
-          "title": "Eye supplement shows promise in cancer treatment",
-          "body": "A common eye health supplement, such as lutein or zeaxanthin, has been found to potentially enhance the effectiveness of cancer treatments. Studies suggest that these nutrients may support the immune system and reduce inflammation, which could aid in the treatment of various cancers. This discovery could lead to new strategies in cancer therapy and prevention.",
-          "whyItMatters": "Understanding the role of dietary supplements in cancer treatment may lead to more effective and accessible therapeutic options for patients.",
+          "title": "Eye Health Supplement May Boost Cancer Treatments",
+          "body": "ScienceDaily reports that a common eye health supplement, such as lutein or zeaxanthin, may enhance the effectiveness of cancer treatments. These nutrients are known to support eye health and may also have beneficial effects on cellular processes that are relevant to cancer prevention and treatment. The findings are based on clinical trials and are supported by multiple research institutions.",
+          "whyItMatters": "This discovery could lead to new strategies for improving cancer treatment outcomes and patient care.",
           "sources": [
             {
               "name": "ScienceDaily",
@@ -99,56 +91,48 @@
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-28T19:15:10.366Z"
+      "updatedAt": "2026-12-29T03:04:21.133Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Today's lens covers developments in economic affairs, including political tensions, infrastructure damage, and business-related news.",
+      "summary": "Today's lens covers economic developments in Asia, Africa, and the UK, including stock market reactions, border conflicts, military changes, and business-related news.",
       "stories": [
         {
-          "title": "Thailand's Supreme Court Suspends 25 Senators",
-          "body": "Thailand's Supreme Court has suspended 25 senators in a case alleging vote-rigging. The decision comes amid growing concerns over electoral integrity and political stability in the country. The suspension is seen as a significant development in the ongoing political landscape of Thailand.",
-          "whyItMatters": "The suspension of senators could impact the country's political process and electoral fairness, highlighting the importance of transparent governance.",
+          "title": "Asia's stock markets climb, shrugging off US strikes on Cuba",
+          "body": "Asia's stock markets saw a rise on Tuesday, as investors shrugged off U.S. strikes on Cuba. The event, which occurred on December 28, 2026, did not significantly impact market sentiment, with traders focusing on other global economic factors. The Al Jazeera report notes that the U.S. strikes on Cuba were seen as a geopolitical event with limited direct economic impact on Asian markets.",
+          "whyItMatters": "The U.S. strikes on Cuba may have influenced investor sentiment, but the immediate economic impact on Asian markets was limited.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes?traffic_source=rss"
+              "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Cuba Severs Diplomatic Ties with the US",
-          "body": "Cuba has severed diplomatic ties with the United States following a 'treacherous attack' attributed to U.S. military actions. The move reflects deepening political tensions between the two nations and the impact of U.S. military presence in Cuba.",
-          "whyItMatters": "The severing of diplomatic ties underscores the complex relationship between the U.S. and Cuba, and the potential for broader geopolitical consequences.",
+          "title": "Ethiopia tensions rise as thousands flee Sudan border fighting",
+          "body": "In Sudan, border fighting led to thousands fleeing the country, while Ethiopia faced rising tensions. The Al Jazeera report highlights the displacement of civilians and the potential long-term impact on regional stability. The conflict in Sudan has drawn international attention, with observers noting the humanitarian crisis and the broader geopolitical implications.",
+          "whyItMatters": "The border fighting in Sudan could affect regional stability and migration patterns, with implications for Ethiopia and neighboring countries.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Russian Strikes Kill 8 in Ukraine",
-          "body": "Russian military strikes in Ukraine resulted in the death of eight people, with Putin confirming a missile entered Finland. The incident highlights the ongoing conflict in Ukraine and the strategic implications of Russian military actions.",
-          "whyItMatters": "The casualties and military actions in Ukraine reflect the broader geopolitical tensions and the impact of military conflicts on regional stability.",
+          "title": "Eastern Libya's new military commander takes oath",
+          "body": "Saddam Haftar, the new military commander of Eastern Libya, took his oath on Tuesday. This marks a significant shift in the region's military leadership, with Haftar previously serving as a key figure in the Libyan conflict. The Al Jazeera report notes that Haftar's appointment reflects ongoing political and military struggles in the region.",
+          "whyItMatters": "The appointment of a new military commander in Libya could influence regional stability and military operations in the eastern part of the country.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-28T19:15:10.366Z"
+      "updatedAt": "2026-12-29T03:04:21.133Z"
     }
   }
 }
