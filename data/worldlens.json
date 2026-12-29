@@ -1,84 +1,76 @@
 {
-  "generatedAt": "2026-12-29T12:50:06.874Z",
+  "generatedAt": "2026-12-29T22:16:36.887Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
-      "kicker": "Geopolitics",
-      "summary": "Today's lens covers developments in regional conflicts, international relations, and global events impacting students.",
+      "kicker": "Global Brief",
+      "summary": "Today's lens covers geopolitical developments, humanitarian crises, and cultural events, highlighting the interplay between international relations, human suffering, and cultural shifts.",
       "stories": [
         {
-          "title": "Sheikh Hasina's Failed Return to Bangladesh",
-          "body": "Sheikh Hasina, the former Prime Minister of Bangladesh, attempted to return to the country but faced a failed attempt. The situation highlights tensions between Bangladesh and India, with India expressing concerns over the potential impact on regional stability. The incident underscores the complex dynamics of diplomatic relations and the challenges of cross-border political movements.",
-          "whyItMatters": "The incident reflects the delicate balance of regional politics and the potential for diplomatic tensions between neighboring countries.",
+          "title": "Cuba's War of the Whole People Doctrine",
+          "body": "Al Jazeera reports that Havana is considering invoking Cuba's 'War of the Whole People' doctrine, which was established during the Cuban Revolution. The doctrine emphasizes the defense of national sovereignty and the rights of the people. This move could have significant implications for Cuba's relationship with the United States and other global powers.",
+          "whyItMatters": "The doctrine's potential invocation could reshape Cuba's geopolitical standing and influence regional dynamics.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss"
             },
             {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Sudan's Army Accuses Ethiopia of Supporting Rebel Group RSF",
-          "body": "Sudan's military has accused Ethiopia of supporting the rebel group RSF, which has been fighting for control of the Sudanese border regions. The accusation raises concerns about regional conflicts and the potential for escalation in the Horn of Africa. The situation highlights the ongoing tensions between African nations and the impact of external influences on local conflicts.",
-          "whyItMatters": "The accusation reflects the complex interplay of regional conflicts and the role of external actors in shaping local political dynamics.",
+          "title": "Hezbollah Supporters Block Beirut Roads",
+          "body": "Al Jazeera reports that Hezbollah supporters have blocked roads in Beirut, citing a push to disarm the group. This action highlights ongoing tensions in the Middle East and the complex dynamics of militant groups seeking to reduce their influence.",
+          "whyItMatters": "The blocking of roads could impact regional stability and the effectiveness of disarmament efforts in the region.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss"
-            },
-            {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "US Strikes on Cuba Draw Mixed Reactions in Miami",
-          "body": "US strikes on Cuba have drawn mixed reactions in Miami, with some residents expressing support for the military action while others are concerned about the impact on Cuban citizens and the broader implications for international relations. The incident highlights the ongoing tensions between the United States and Cuba, as well as the potential for diplomatic and humanitarian consequences.",
-          "whyItMatters": "The US strikes on Cuba reflect the complex interplay of national security, international relations, and the impact on civilian populations.",
+          "title": "Cubans Warn of Potential Aftermath of US Strikes",
+          "body": "BBC reports that Cuban citizens are expressing anxiety about the potential consequences of US military actions. The concerns include economic impacts, political instability, and the long-term effects on Cuba's sovereignty and development.",
+          "whyItMatters": "Cuban perspectives could influence international reactions to US military actions and shape the country's strategic priorities.",
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says?traffic_source=rss"
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-29T12:50:06.874Z"
+      "updatedAt": "2026-12-29T22:16:36.887Z"
     },
     "science": {
-      "kicker": "Science & Technology",
-      "summary": "Today's lens covers advancements in science, environmental concerns, and health research, highlighting both local and global developments.",
+      "kicker": "Science & Nature",
+      "summary": "Today's lens covers natural disasters, scientific discoveries, and technological advancements impacting students and researchers globally.",
       "stories": [
         {
-          "title": "Teenager Saves Coastal Town with Scientific Initiative",
-          "body": "A 17-year-old from Cushendun, Wales, has joined a project aimed at preserving the local coastline by studying and mitigating the effects of rising sea levels and erosion. The initiative combines scientific research with community engagement, focusing on sustainable coastal management strategies.",
-          "whyItMatters": "This local effort highlights the importance of grassroots science and community involvement in addressing environmental challenges.",
+          "title": "Storms kill four in US northeast",
+          "body": "Storms in the US northeast caused fatalities and power outages, with the West Coast preparing for more severe weather. The BBC reported the deaths, highlighting the potential for further disruption.",
+          "whyItMatters": "Understanding extreme weather patterns is crucial for preparing for future climate-related events.",
           "sources": [
             {
               "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
             },
             {
               "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "New Insights into Cosmic Light and Dark Matter",
-          "body": "Scientists have discovered strange distortions in cosmic light that may provide clues about the nature of dark matter, a mysterious substance that makes up about 85% of the universe. These findings could revolutionize our understanding of the universe's structure and composition.",
-          "whyItMatters": "Understanding dark matter is crucial for advancing astrophysics and cosmology, potentially leading to breakthroughs in our comprehension of the universe.",
+          "title": "Cosmic light reveals dark matter hints",
+          "body": "Scientists detected strange distortions in cosmic light, suggesting possible evidence of dark matter. This discovery could reshape our understanding of the universe's composition.",
+          "whyItMatters": "Such findings advance astrophysics and may lead to new theories about the universe's structure and evolution.",
           "sources": [
             {
               "name": "ScienceDaily",
@@ -87,68 +79,64 @@
           ]
         },
         {
-          "title": "Meteor Shower and Digital Screen Effects",
-          "body": "A 'fireball' meteor shower is expected to occur in the coming months, offering a rare opportunity for stargazers to witness celestial events. Additionally, research suggests that putting away digital screens may improve mental well-being by reducing screen fatigue and promoting relaxation.",
-          "whyItMatters": "These developments highlight the intersection of astronomy and psychology, offering insights into both natural phenomena and human behavior.",
+          "title": "AI changes human perception",
+          "body": "A study found that just 5 minutes of AI interaction can significantly alter people's mental states. This highlights the growing influence of technology on human cognition.",
+          "whyItMatters": "Understanding the impact of technology on human behavior is essential for developing ethical guidelines in AI use.",
           "sources": [
             {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo?at_medium=RSS&at_campaign=rss"
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-29T12:50:06.874Z"
+      "updatedAt": "2026-12-29T22:16:36.887Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Today's lens covers economic developments, including a failed attempt by Sheikh Hasina to return to Bangladesh, a discounter retailer on the brink of administration, and a US strike on Cuba drawing mixed reactions.",
+      "summary": "Three distinct stories from the economic lens, covering international conflicts, humanitarian crises, and business developments.",
       "stories": [
         {
-          "title": "Sheikh Hasina's Failed Return to Bangladesh",
-          "body": "Sheikh Hasina, the Prime Minister of Bangladesh, attempted to return to the country but faced a failed attempt due to political and logistical challenges. The incident highlights the complexities of political transitions and the impact of international relations on domestic affairs.",
-          "whyItMatters": "The event underscores the challenges of political leadership and the influence of international dynamics on national governance.",
+          "title": "Cuba's War of the Whole People Doctrine",
+          "body": "Al Jazeera reports that Havana may invoke Cuba's 'War of the Whole People' doctrine, a historical claim by the Cuban government to justify military actions. The doctrine is seen as a legal and strategic tool to assert sovereignty and protect national interests. This could impact regional stability and international relations.",
+          "whyItMatters": "The doctrine's invocation may influence Cuba's foreign policy and regional dynamics.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "title": "Poundstretcher on the Brink of Administration",
-          "body": "Discounter retailer Poundstretcher is facing financial instability, with reports suggesting it is on the verge of administration. This development reflects broader economic pressures and the vulnerability of retail businesses in a competitive market.",
-          "whyItMatters": "The situation highlights the economic challenges faced by small businesses and the impact of market fluctuations on retail sectors.",
-          "sources": [
-            {
-              "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "US Strikes on Cuba Draw Mixed Emotions",
-          "body": "US strikes on Cuba have drawn mixed reactions, with some supporting the military action and others expressing concern over the impact on the Cuban people. The incident reflects the complex geopolitical landscape and the sensitivity of military actions in the region.",
-          "whyItMatters": "The event illustrates the geopolitical tensions and the potential consequences of military actions on regional stability and international relations.",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss"
             },
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "Hezbollah Supporters Block Beirut Roads",
+          "body": "Al Jazeera reports that Hezbollah supporters blocked roads in Beirut, citing a push to disarm the group. The action highlights ongoing tensions in the Middle East and the role of militant groups in regional conflicts. This could affect local governance and security dynamics.",
+          "whyItMatters": "The blocking of roads may reflect broader political and military tensions in the region.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "Kashmir Driver Rescued After Four Days in Snow",
+          "body": "Al Jazeera reports that a driver was rescued after four days buried under snow in Kashmir. The incident highlights the challenges faced by civilians in conflict zones and the importance of humanitarian aid. It underscores the human cost of geopolitical tensions.",
+          "whyItMatters": "The rescue operation demonstrates the risks and resilience of individuals in conflict-prone areas.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-29T12:50:06.874Z"
+      "updatedAt": "2026-12-29T22:16:36.887Z"
     }
   }
 }
