@@ -1,76 +1,80 @@
 {
-  "generatedAt": "2026-12-29T22:16:36.887Z",
+  "generatedAt": "2026-12-30T06:52:21.693Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
-      "kicker": "Global Brief",
-      "summary": "Today's lens covers geopolitical developments, humanitarian crises, and cultural events, highlighting the interplay between international relations, human suffering, and cultural shifts.",
+      "kicker": "Global Briefing",
+      "summary": "Today's lens covers a mix of international news, including legal disputes, geopolitical tensions, and technological developments. The content highlights key events and their potential implications for global dynamics.",
       "stories": [
         {
-          "title": "Cuba's War of the Whole People Doctrine",
-          "body": "Al Jazeera reports that Havana is considering invoking Cuba's 'War of the Whole People' doctrine, which was established during the Cuban Revolution. The doctrine emphasizes the defense of national sovereignty and the rights of the people. This move could have significant implications for Cuba's relationship with the United States and other global powers.",
-          "whyItMatters": "The doctrine's potential invocation could reshape Cuba's geopolitical standing and influence regional dynamics.",
+          "title": "Bryson DeChambeau forgoes bankruptcy claims",
+          "body": "Bryson DeChambeau, the top seed in the PGA Tour, has forfeited his bankruptcy claims against LIV Golf, a rival tour. The decision comes as LIV Golf faces financial and legal challenges. This event highlights the ongoing struggles of professional athletes and the impact of financial instability on sports careers.",
+          "whyItMatters": "The forfeiture of bankruptcy claims reflects the complex interplay between professional athletes' financial decisions and the broader landscape of sports business.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss"
+              "url": "https://www.aljazeera.com/sports/2026/12/30/bryson-dechambeau-forfeiting-bankruptcy-claims-liv-golf-saudi-arabia?traffic_source=rss"
             },
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss"
+              "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Hezbollah Supporters Block Beirut Roads",
-          "body": "Al Jazeera reports that Hezbollah supporters have blocked roads in Beirut, citing a push to disarm the group. This action highlights ongoing tensions in the Middle East and the complex dynamics of militant groups seeking to reduce their influence.",
-          "whyItMatters": "The blocking of roads could impact regional stability and the effectiveness of disarmament efforts in the region.",
+          "title": "US strikes Cuba, Cuban citizens express concerns",
+          "body": "The US has launched strikes against Cuba, with President Trump stating that Cuban leaders are holding talks. Cuban citizens, however, are expressing anxiety about the potential consequences of the strikes, including economic and political impacts. This event underscores the geopolitical tensions between the US and Cuba.",
+          "whyItMatters": "The US strikes on Cuba highlight the ongoing geopolitical tensions and the potential for significant impact on regional stability and international relations.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "title": "Cubans Warn of Potential Aftermath of US Strikes",
-          "body": "BBC reports that Cuban citizens are expressing anxiety about the potential consequences of US military actions. The concerns include economic impacts, political instability, and the long-term effects on Cuba's sovereignty and development.",
-          "whyItMatters": "Cuban perspectives could influence international reactions to US military actions and shape the country's strategic priorities.",
-          "sources": [
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss"
+            },
             {
               "name": "BBC World",
               "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss"
             }
           ]
+        },
+        {
+          "title": "Google reveals AI code theft in Christmas hack",
+          "body": "Google has reported that hackers stole code from Gemini AI models in a Christmas hack. The incident raises concerns about the security and integrity of AI technologies. This event highlights the growing risks associated with advanced artificial intelligence systems.",
+          "whyItMatters": "The theft of AI code underscores the importance of cybersecurity and the potential vulnerabilities in cutting-edge technology.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-29T22:16:36.887Z"
+      "updatedAt": "2026-12-30T06:52:21.693Z"
     },
     "science": {
-      "kicker": "Science & Nature",
-      "summary": "Today's lens covers natural disasters, scientific discoveries, and technological advancements impacting students and researchers globally.",
+      "kicker": "Science & Technology",
+      "summary": "Today's lens covers advances in space exploration, climate impacts, and scientific discoveries.",
       "stories": [
         {
-          "title": "Storms kill four in US northeast",
-          "body": "Storms in the US northeast caused fatalities and power outages, with the West Coast preparing for more severe weather. The BBC reported the deaths, highlighting the potential for further disruption.",
-          "whyItMatters": "Understanding extreme weather patterns is crucial for preparing for future climate-related events.",
+          "title": "Space mission that's kept me awake at night",
+          "body": "A BBC Science report details a space mission that has captured the attention of researchers and astronauts alike. The mission, which involves studying the behavior of microgravity and its effects on human physiology, has been a focal point for scientific inquiry. The findings could lead to better understanding of long-term space travel and its impact on the human body.",
+          "whyItMatters": "This research could improve the health and safety of astronauts during future space missions.",
           "sources": [
             {
               "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Cosmic light reveals dark matter hints",
-          "body": "Scientists detected strange distortions in cosmic light, suggesting possible evidence of dark matter. This discovery could reshape our understanding of the universe's composition.",
-          "whyItMatters": "Such findings advance astrophysics and may lead to new theories about the universe's structure and evolution.",
+          "title": "Strange distortions in cosmic light could unmask dark matter",
+          "body": "A ScienceDaily article reports on a study that found strange distortions in cosmic light, suggesting the presence of dark matter. These distortions, observed in distant galaxies, may provide clues about the nature of dark matter and its role in the universe. The findings could revolutionize our understanding of the cosmos.",
+          "whyItMatters": "This discovery may lead to new insights into the structure and composition of the universe.",
           "sources": [
             {
               "name": "ScienceDaily",
@@ -79,64 +83,72 @@
           ]
         },
         {
-          "title": "AI changes human perception",
-          "body": "A study found that just 5 minutes of AI interaction can significantly alter people's mental states. This highlights the growing influence of technology on human cognition.",
-          "whyItMatters": "Understanding the impact of technology on human behavior is essential for developing ethical guidelines in AI use.",
+          "title": "Robotic telesurgery brings surgical expertise across continents",
+          "body": "A Nature article highlights a breakthrough in robotic telesurgery, allowing surgeons to perform complex procedures remotely. This technology has the potential to improve healthcare access in remote and underserved regions, enabling patients to receive high-quality care without traveling great distances.",
+          "whyItMatters": "This innovation could significantly enhance global healthcare accessibility and quality.",
           "sources": [
             {
-              "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
+              "name": "Nature",
+              "url": "https://www.nature.com/articles/d41586-026-03946-8"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-29T22:16:36.887Z"
+      "updatedAt": "2026-12-30T06:52:21.693Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Three distinct stories from the economic lens, covering international conflicts, humanitarian crises, and business developments.",
+      "summary": "Three distinct economic events impacting global markets and consumer behavior in 2026.",
       "stories": [
         {
-          "title": "Cuba's War of the Whole People Doctrine",
-          "body": "Al Jazeera reports that Havana may invoke Cuba's 'War of the Whole People' doctrine, a historical claim by the Cuban government to justify military actions. The doctrine is seen as a legal and strategic tool to assert sovereignty and protect national interests. This could impact regional stability and international relations.",
-          "whyItMatters": "The doctrine's invocation may influence Cuba's foreign policy and regional dynamics.",
+          "title": "Bryson DeChambeau forgoes bankruptcy claims",
+          "body": "Bryson DeChambeau, the top seed in the U.S. Open, has forfeited his bankruptcy claims against LIV Golf, a professional golf tour. This decision highlights the financial instability of the tour and the impact of bankruptcy on athletes. The event underscores the complexities of sports finance and the potential for legal disputes in the industry.",
+          "whyItMatters": "The decision reflects the financial challenges faced by athletes and the legal landscape of sports business.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss"
+              "url": "https://www.aljazeera.com/sports/2026/12/30/bryson-dechambeau-forfeiting-bankruptcy-claims-liv-golf-saudi-arabia?traffic_source=rss"
             },
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss"
+              "name": "BBC Business",
+              "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Hezbollah Supporters Block Beirut Roads",
-          "body": "Al Jazeera reports that Hezbollah supporters blocked roads in Beirut, citing a push to disarm the group. The action highlights ongoing tensions in the Middle East and the role of militant groups in regional conflicts. This could affect local governance and security dynamics.",
-          "whyItMatters": "The blocking of roads may reflect broader political and military tensions in the region.",
+          "title": "Google's AI code theft claims",
+          "body": "Google reported that hackers stole code from Gemini AI models, raising concerns about data security and intellectual property. The incident highlights the vulnerabilities in AI systems and the potential risks associated with large-scale data breaches. It also underscores the importance of cybersecurity in the rapidly evolving AI landscape.",
+          "whyItMatters": "The incident highlights the growing risks of data security in AI development and the need for robust cybersecurity measures.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss"
+              "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss"
+            },
+            {
+              "name": "BBC Business",
+              "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "title": "Kashmir Driver Rescued After Four Days in Snow",
-          "body": "Al Jazeera reports that a driver was rescued after four days buried under snow in Kashmir. The incident highlights the challenges faced by civilians in conflict zones and the importance of humanitarian aid. It underscores the human cost of geopolitical tensions.",
-          "whyItMatters": "The rescue operation demonstrates the risks and resilience of individuals in conflict-prone areas.",
+          "title": "Sudan's war in numbers",
+          "body": "Sudan continues to face the consequences of a year of conflict, with reports of displacement, hunger, and the use of drones. The ongoing conflict has had a significant impact on the country's infrastructure and population. The situation highlights the human cost of war and the challenges faced by civilians in conflict zones.",
+          "whyItMatters": "The ongoing conflict in Sudan underscores the humanitarian crisis and the complex challenges of managing war-torn regions.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss"
+            },
+            {
+              "name": "BBC Business",
+              "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-29T22:16:36.887Z"
+      "updatedAt": "2026-12-30T06:52:21.693Z"
     }
   }
 }
