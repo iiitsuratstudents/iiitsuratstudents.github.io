@@ -1,65 +1,84 @@
 {
-  "generatedAt": "2026-12-30T17:16:54.028Z",
+  "generatedAt": "2026-12-30T22:14:48.829Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
-      "kicker": "Global Stability and Geopolitical Tensions",
-      "summary": "The world is facing increasing instability due to geopolitical tensions, including military actions, political disputes, and regional conflicts. Multiple sources highlight the growing risks and uncertainties in global affairs.",
+      "kicker": "Geopolitics",
+      "summary": "Today's lens covers developments in international relations, including conflicts, political decisions, and regional tensions.",
       "stories": [
         {
-          "title": "Cuba Rejects US Pressure on Sovereignty",
-          "body": "Cuban President Díaz-Canel reaffirmed that Cuba will not kneel before the United States, emphasizing its sovereignty and independence. The statement comes as the US continues to press Cuba for dialogue on the Cuban Missile Crisis, despite Cuba's longstanding stance on its right to self-determination.",
-          "whyItMatters": "Cuba's position reflects broader tensions between nations with historical conflicts and the evolving dynamics of international relations.",
+          "title": "Sudan Accuses Ethiopia of Drone Attacks",
+          "body": "Sudan has presented the United Nations with evidence of drone attacks from Ethiopia, raising concerns about regional tensions and potential military escalation. The accusation comes as Sudan continues to seek resolution through diplomatic channels.",
+          "whyItMatters": "The incident highlights the growing complexity of regional conflicts and the potential for military action in the Horn of Africa.",
           "sources": [
             {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss"
             },
             {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Switzerland Offers to Negotiate US-Cuba Crisis",
-          "body": "Switzerland has offered to negotiate the US-Cuba crisis, signaling a potential shift in the geopolitical landscape. The move comes as European countries increasingly call for dialogue and cooperation to address the complex relationship between the two nations.",
-          "whyItMatters": "Switzerland's offer highlights the potential for diplomatic solutions in a region marked by historical and political tensions.",
+          "title": "Ukraine and Russia Begin 48-Hour Ceasefire",
+          "body": "The second 48-hour ceasefire between Ukraine and Russia has taken effect, marking a significant step toward de-escalation in the ongoing conflict. The agreement aims to reduce violence and facilitate peace talks.",
+          "whyItMatters": "The ceasefire could influence future negotiations and stability in the Eastern European region.",
           "sources": [
             {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+            },
+            {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Russia and Ukraine Continue Military Conflict",
-          "body": "Russia and Ukraine continue to carry out deadly strikes ahead of a new year ceasefire. The conflict remains a major source of global instability, with both sides engaging in intense military operations and diplomatic efforts to de-escalate the situation.",
-          "whyItMatters": "The ongoing conflict has far-reaching implications for regional stability, international law, and the global economy.",
+          "title": "Schumer Picks Pro-Israel Fetterman for Senate",
+          "body": "U.S. Senator Chuck Schumer has selected Republican Senator Jon Fetterman to serve in the top Senate panel, reflecting a shift in political alignment. The decision has sparked debate over U.S. foreign policy and support for Israel.",
+          "whyItMatters": "The appointment underscores the evolving dynamics of U.S. politics and its impact on regional security and international relations.",
           "sources": [
             {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss"
             },
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss"
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-30T17:16:54.028Z"
+      "updatedAt": "2026-12-30T22:14:48.829Z"
     },
     "science": {
-      "kicker": "Science & Nature",
-      "summary": "Today's lens covers scientific discoveries, climate impacts, and environmental efforts around the world.",
+      "kicker": "Science & Environment",
+      "summary": "Today's lens covers natural disasters, scientific discoveries, and educational initiatives impacting students and the environment.",
       "stories": [
         {
-          "title": "Mars' Surface May Hide Life",
-          "body": "A study from ScienceDaily suggests that life could be hidden just millimeters beneath the surface of Mars. The research highlights the potential for microbial life in subsurface environments, offering new insights into the planet's habitability. This discovery could have implications for future Mars exploration and the search for extraterrestrial life.",
-          "whyItMatters": "Understanding Mars' potential for life could inform future missions and expand our knowledge of planetary biology.",
+          "title": "California Floods and Storms",
+          "body": "A powerful storm struck California, causing flooding and submerging vehicles. Simultaneously, a winter storm disrupted New Year's parade preparations. These events highlight the increasing impact of extreme weather on infrastructure and public events.",
+          "whyItMatters": "Extreme weather events underscore the need for climate resilience and disaster preparedness.",
+          "sources": [
+            {
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Mars Surface Exploration",
+          "body": "Scientists have discovered that life might be hidden just millimeters beneath the surface of Mars. This finding adds to the ongoing exploration of the Red Planet and could influence future missions and research.",
+          "whyItMatters": "Mars exploration advances our understanding of potential extraterrestrial life and planetary science.",
           "sources": [
             {
               "name": "ScienceDaily",
@@ -68,20 +87,9 @@
           ]
         },
         {
-          "title": "New Year's Resolutions May Not Work as Scientists Say",
-          "body": "A study from ScienceDaily explores the effectiveness of New Year's resolutions, revealing that they often fail due to factors like lack of commitment and changing goals. The research provides a scientific perspective on why many resolutions are not successful, emphasizing the importance of sustained effort and realistic planning.",
-          "whyItMatters": "This research offers a critical evaluation of common personal goals, helping individuals understand the challenges of maintaining long-term commitments.",
-          "sources": [
-            {
-              "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm"
-            }
-          ]
-        },
-        {
-          "title": "Strawberry Leaves Could Help Fight Parkinson’s",
-          "body": "Scientists from ScienceDaily have discovered that discarded strawberry leaves contain compounds that may help in the treatment of Parkinson’s disease. This finding could lead to new therapeutic approaches and highlight the potential of natural resources in medical research.",
-          "whyItMatters": "This discovery could revolutionize the treatment of Parkinson’s disease by leveraging plant-based compounds for therapeutic use.",
+          "title": "Strawberry Leaves and Parkinson’s Research",
+          "body": "Researchers have identified how discarded strawberry leaves might help combat Parkinson’s disease. This discovery highlights the potential of natural resources in medical research and innovation.",
+          "whyItMatters": "Natural resources can lead to breakthroughs in medical science, offering new treatments and therapies.",
           "sources": [
             {
               "name": "ScienceDaily",
@@ -91,52 +99,52 @@
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-30T17:16:54.028Z"
+      "updatedAt": "2026-12-30T22:14:48.829Z"
     },
     "economy": {
-      "kicker": "Global Brief",
-      "summary": "Today's lens covers a mix of global events, including geopolitical tensions, economic developments, and technological advancements, highlighting the complexity of current global dynamics.",
+      "kicker": "Economic",
+      "summary": "Today's lens covers international conflicts, corporate scandals, and technological developments, highlighting the complex interplay of global events and their potential impacts on students.",
       "stories": [
         {
-          "title": "Al Jazeera reports on rising geopolitical tensions",
-          "body": "Al Jazeera reports that the world is becoming more unstable, with record crises and eroding rules. The article highlights growing tensions between the US and Cuba, as well as European criticism of Switzerland's approach to the US-Cuba crisis. These developments underscore the fragility of international relations and the impact of geopolitical shifts on global stability.",
-          "whyItMatters": "The escalating geopolitical tensions highlight the risks of international instability and the importance of diplomatic engagement in maintaining global peace.",
+          "title": "Sudan Accuses Ethiopia of Drone Attacks",
+          "body": "Sudan has presented evidence to the United Nations suggesting that Ethiopia conducted drone attacks in the region. The claim comes amid ongoing tensions in the Horn of Africa, with both countries maintaining diplomatic channels and asserting their territorial claims. The incident underscores the fragile balance of power in the region and the potential for conflict.",
+          "whyItMatters": "The dispute highlights the geopolitical tensions in the Horn of Africa and the risks of escalation in a region already marked by conflict.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss"
             },
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Meta AI boss apologizes for using slur and calling humans 'stupid' in leaked audio",
-          "body": "A Meta AI boss apologizes for using a slur and calling humans 'stupid' in a leaked audio clip. The apology comes amid growing concerns about the ethical implications of AI development and the need for responsible language use in technology.",
-          "whyItMatters": "The incident underscores the importance of ethical considerations in AI development and the need for accountability in technological innovation.",
-          "sources": [
-            {
-              "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "South Korean regulator blocks Naver’s $11B purchase of crypto exchange",
-          "body": "A South Korean regulator has blocked Naver’s $11 billion purchase of a crypto exchange, citing concerns over financial stability and regulatory compliance. This decision reflects the growing scrutiny of cryptocurrency markets and the need for careful regulation in emerging financial technologies.",
-          "whyItMatters": "The blocking of the purchase highlights the challenges of regulating the rapidly evolving cryptocurrency market and the importance of maintaining financial integrity in digital finance.",
+          "title": "US Strike on Cuba May Impact Taiwan Claims",
+          "body": "The US has announced a potential strike on Cuba, which could be seen as a strategic move to support its broader geopolitical goals. This development is particularly relevant in the context of China's growing influence in the region and the ongoing tensions between the US and China. The strike may also affect regional stability and international relations.",
+          "whyItMatters": "The US strike on Cuba could influence regional dynamics and the balance of power in the East China Sea, with implications for China's strategic interests.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "Israel Strikes in Tripoli Marks First Attack in Northern Lebanon",
+          "body": "Israel has carried out its first strike in northern Lebanon since June 2026, targeting a suspected terrorist group. The attack comes amid heightened tensions in the region, with both sides engaging in a complex cycle of military and diplomatic actions. The strike is seen as a significant development in the ongoing conflict in the Middle East.",
+          "whyItMatters": "The Israeli strike in northern Lebanon reflects the broader geopolitical tensions in the Middle East and the potential for further escalation in a region already marked by conflict.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-30T17:16:54.028Z"
+      "updatedAt": "2026-12-30T22:14:48.829Z"
     }
   }
 }
