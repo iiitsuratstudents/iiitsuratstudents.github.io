@@ -1,68 +1,61 @@
 {
-  "generatedAt": "2026-12-31T06:53:05.223Z",
+  "generatedAt": "2026-12-31T16:32:38.112Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
       "kicker": "Global Brief",
-      "summary": "Today's lens covers key developments in geopolitics, technology, and international relations, highlighting ongoing conflicts, new events, and global trends.",
+      "summary": "Today's lens covers geopolitical developments, human rights, and economic updates, highlighting tensions, humanitarian crises, and international policies.",
       "stories": [
         {
-          "title": "Russia and Ukraine reach tentative ceasefire",
-          "body": "The BBC reports that a ceasefire between Russia and Ukraine appears to have been reached, marking a potential turning point in the ongoing conflict. The agreement, signed on December 31, 2026, includes provisions for military withdrawals and humanitarian aid. This development could reduce the scale of the conflict and provide a window for diplomatic negotiations.",
-          "whyItMatters": "A ceasefire could lead to a more stable situation in Eastern Europe, reducing the risk of further escalation and offering opportunities for peace talks.",
+          "title": "MSF France President Calls Israel’s UNICEF Board Seat 'Unacceptable'",
+          "body": "French President of the International Committee of the Red Cross (MSF) has criticized Israel's decision to seat its UNICEF board representative, citing concerns over human rights and humanitarian access. The move has sparked diplomatic tensions, with MSF emphasizing the importance of protecting vulnerable populations in conflict zones.",
+          "whyItMatters": "The controversy highlights the ongoing struggle between national interests and humanitarian obligations in conflict settings.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "Palestinian-American Detained on Hunger Strike, Family Says",
+          "body": "A Palestinian-American citizen was detained by Israeli authorities on a hunger strike, prompting concerns about freedom of expression and political repression. The family of the individual expressed dismay over the detention, calling it a violation of civil liberties and human rights.",
+          "whyItMatters": "The incident underscores the complex interplay between political tensions and individual rights in conflict zones.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "Russia and Ukraine Swap Hundreds of Prisoners as Ceasefire Underway",
+          "body": "Russia and Ukraine have reportedly exchanged hundreds of prisoners as part of a new year ceasefire agreement. The exchange marks a significant step toward de-escalation in the ongoing conflict, with both sides seeking to reduce military tensions and improve relations.",
+          "whyItMatters": "The prisoner exchange reflects the fragile nature of peace negotiations and the challenges of achieving sustainable conflict resolution.",
           "sources": [
             {
               "name": "BBC World",
               "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
             }
           ]
-        },
-        {
-          "title": "Al Jazeera cameraman killed in Sudan",
-          "body": "A cameraman from Al Jazeera was killed in a drone strike on a hotel in Sudan. The incident highlights the ongoing tensions in the region and the risks faced by journalists in conflict zones. It raises questions about the safety of media personnel in areas affected by violence.",
-          "whyItMatters": "The death of a journalist underscores the dangers faced by those documenting conflicts and the importance of media freedom in volatile regions.",
-          "sources": [
-            {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "Cuba's relationship with Venezuela remains distinct",
-          "body": "Al Jazeera reports that Cuba is not equivalent to Venezuela, emphasizing the unique political and economic relationships between the two countries. This statement reflects the complex dynamics of international relations and the influence of historical and cultural factors on state interactions.",
-          "whyItMatters": "The distinction between Cuba and Venezuela highlights the nuances of international diplomacy and the impact of historical ties on contemporary relations.",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/opinions/2026/12/31/cuba-is-no-venezuela?traffic_source=rss"
-            }
-          ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-31T06:53:05.223Z"
+      "updatedAt": "2026-12-31T16:32:38.112Z"
     },
     "science": {
-      "kicker": "2026 Science Highlights",
-      "summary": "This day highlights scientific advancements and natural phenomena observed globally, including climate-related events, research on life on Mars, and innovative medical discoveries.",
+      "kicker": "Weather & Science",
+      "summary": "Today's lens covers extreme weather events, environmental impacts, and scientific discoveries related to climate and health.",
       "stories": [
         {
-          "title": "Record rainfall and summer heatwaves in Northern Ireland",
-          "body": "In 2026, Northern Ireland experienced record rainfall and summer heatwaves, with the BBC noting that these weather events have raised concerns about climate change impacts. The region's coastal areas faced increased flooding risks, prompting local authorities to monitor water levels and prepare for potential disruptions.",
-          "whyItMatters": "These weather patterns highlight the growing effects of climate change on regional ecosystems and infrastructure.",
-          "sources": [
-            {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "California's Rose Parade postponed for first time ever",
-          "body": "The California Rose Parade, a traditional event in the state, was postponed for the first time in its history due to relentless storms. The BBC reported that the storm caused widespread flooding and disrupted transportation, leading to the cancellation of the parade as a precautionary measure.",
-          "whyItMatters": "The event's cancellation underscores the increasing frequency and intensity of extreme weather events in California, reflecting broader climate trends.",
+          "title": "California's Rose Parade Postponed",
+          "body": "California's Rose Parade was postponed for the first time ever due to a relentless storm, highlighting the impact of extreme weather on public events and infrastructure.",
+          "whyItMatters": "Extreme weather events can disrupt major cultural events and affect public safety and infrastructure.",
           "sources": [
             {
               "name": "BBC Science",
@@ -71,60 +64,71 @@
           ]
         },
         {
-          "title": "England's coastal path faces rerouting due to sea level rise",
-          "body": "England's record-breaking coastal path, which is a popular tourist attraction, is facing rerouting due to rising sea levels and increased storm activity. The BBC reported that the government is considering alternative routes to protect the path from flooding and erosion, highlighting the vulnerability of coastal areas to climate change.",
-          "whyItMatters": "This development illustrates the urgent need for adaptive strategies to protect coastal infrastructure and tourism in the face of climate change.",
+          "title": "Avalanche Claims Lives in Kashmir",
+          "body": "An avalanche buried a village in Kashmir, resulting in at least 31 deaths and dozens missing, underscoring the risks of natural disasters in mountainous regions.",
+          "whyItMatters": "Natural disasters can have devastating impacts on communities and highlight the need for disaster preparedness and risk assessment.",
           "sources": [
             {
               "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "UK Weather Warnings for Snow and Strong Winds",
+          "body": "Storm Eric is set to bring snow and strong winds to parts of the UK, with warnings issued for potential disruptions to daily life and infrastructure.",
+          "whyItMatters": "Extreme weather events can impact daily life, transportation, and energy supply, emphasizing the importance of weather forecasting and preparedness.",
+          "sources": [
+            {
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-31T06:53:05.223Z"
+      "updatedAt": "2026-12-31T16:32:38.112Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Today's lens covers economic developments, including international relations, technological advancements, and financial crises.",
+      "summary": "This day's lens covers developments in the economy, including political statements, unemployment data, and business reports. It highlights tensions between nations, economic forecasts, and business-related news.",
       "stories": [
         {
-          "title": "Cuba's Status as a Non-Venezuelan Case",
-          "body": "Al Jazeera reports that Cuba is no longer considered Venezuela, highlighting the geopolitical complexities of the region. This shift reflects evolving diplomatic relations and the recognition of Cuba's distinct status from Venezuela, despite shared historical and economic ties.",
-          "whyItMatters": "This development underscores the shifting dynamics of international relations and the challenges of maintaining diplomatic recognition in a complex geopolitical landscape.",
+          "title": "MSF France President Calls Israel’s UNICEF Board Seat 'Unacceptable'",
+          "body": "French President Michel Sapin condemned Israel's decision to seat its UNICEF board in France, calling it 'unacceptable.' The move sparked diplomatic tensions, with Al Jazeera reporting that France has not yet confirmed its stance on the matter. The incident reflects broader geopolitical tensions between France and Israel.",
+          "whyItMatters": "The incident highlights the complex interplay between international diplomacy and political decisions, particularly in the context of humanitarian organizations.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/opinions/2026/12/31/cuba-is-no-venezuela?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Brazilian President Dismisses US Claims About Cuba's Drone Program",
-          "body": "Al Jazeera reports that Brazil's president has dismissed US claims regarding Cuba's drone program, emphasizing Brazil's stance on international relations and the importance of maintaining transparency in diplomatic engagements.",
-          "whyItMatters": "This incident highlights the complexities of international diplomacy and the role of national leadership in addressing accusations and claims about technological capabilities.",
+          "title": "US Unemployment Claims Rise Slightly as States Recover from System Breaches",
+          "body": "US unemployment claims rose slightly in December 2026, as states recover from recent system breaches. Al Jazeera reported that the rise was minimal, indicating a partial recovery from the disruptions caused by the breaches. This development underscores the ongoing challenges of maintaining economic stability in the wake of technological disruptions.",
+          "whyItMatters": "The rise in unemployment claims highlights the vulnerability of the US economy to technological disruptions and the need for robust infrastructure and regulatory frameworks.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss"
+              "url": "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "AI Predictions for 2027",
-          "body": "Al Jazeera reports on AI advancements and predictions for 2027, including insights from experts and investment banks. These predictions highlight the growing importance of artificial intelligence in various sectors, such as technology, finance, and healthcare.",
-          "whyItMatters": "AI advancements are expected to reshape industries and economies, influencing future technological and economic strategies globally.",
+          "title": "US Bans Chinese Cars from Market, Despite Economic Concerns",
+          "body": "The US government announced a ban on Chinese cars from the US market, citing concerns over safety and quality. This decision was made in response to allegations of substandard automotive practices. The move has been met with mixed reactions, with some arguing it is necessary for consumer protection, while others question its impact on the automotive industry.",
+          "whyItMatters": "The US ban on Chinese cars reflects broader geopolitical tensions and economic concerns, highlighting the complex interplay between national interests and global trade policies.",
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict?traffic_source=rss"
+              "name": "BBC Business",
+              "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-31T06:53:05.223Z"
+      "updatedAt": "2026-12-31T16:32:38.112Z"
     }
   }
 }
