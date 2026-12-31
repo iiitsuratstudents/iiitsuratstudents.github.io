@@ -1,74 +1,69 @@
 {
-  "generatedAt": "2026-12-30T22:14:48.829Z",
+  "generatedAt": "2026-12-31T06:53:05.223Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
-      "kicker": "Geopolitics",
-      "summary": "Today's lens covers developments in international relations, including conflicts, political decisions, and regional tensions.",
+      "kicker": "Global Brief",
+      "summary": "Today's lens covers key developments in geopolitics, technology, and international relations, highlighting ongoing conflicts, new events, and global trends.",
       "stories": [
         {
-          "title": "Sudan Accuses Ethiopia of Drone Attacks",
-          "body": "Sudan has presented the United Nations with evidence of drone attacks from Ethiopia, raising concerns about regional tensions and potential military escalation. The accusation comes as Sudan continues to seek resolution through diplomatic channels.",
-          "whyItMatters": "The incident highlights the growing complexity of regional conflicts and the potential for military action in the Horn of Africa.",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "title": "Ukraine and Russia Begin 48-Hour Ceasefire",
-          "body": "The second 48-hour ceasefire between Ukraine and Russia has taken effect, marking a significant step toward de-escalation in the ongoing conflict. The agreement aims to reduce violence and facilitate peace talks.",
-          "whyItMatters": "The ceasefire could influence future negotiations and stability in the Eastern European region.",
+          "title": "Russia and Ukraine reach tentative ceasefire",
+          "body": "The BBC reports that a ceasefire between Russia and Ukraine appears to have been reached, marking a potential turning point in the ongoing conflict. The agreement, signed on December 31, 2026, includes provisions for military withdrawals and humanitarian aid. This development could reduce the scale of the conflict and provide a window for diplomatic negotiations.",
+          "whyItMatters": "A ceasefire could lead to a more stable situation in Eastern Europe, reducing the risk of further escalation and offering opportunities for peace talks.",
           "sources": [
             {
               "name": "BBC World",
               "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Schumer Picks Pro-Israel Fetterman for Senate",
-          "body": "U.S. Senator Chuck Schumer has selected Republican Senator Jon Fetterman to serve in the top Senate panel, reflecting a shift in political alignment. The decision has sparked debate over U.S. foreign policy and support for Israel.",
-          "whyItMatters": "The appointment underscores the evolving dynamics of U.S. politics and its impact on regional security and international relations.",
+          "title": "Al Jazeera cameraman killed in Sudan",
+          "body": "A cameraman from Al Jazeera was killed in a drone strike on a hotel in Sudan. The incident highlights the ongoing tensions in the region and the risks faced by journalists in conflict zones. It raises questions about the safety of media personnel in areas affected by violence.",
+          "whyItMatters": "The death of a journalist underscores the dangers faced by those documenting conflicts and the importance of media freedom in volatile regions.",
+          "sources": [
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Cuba's relationship with Venezuela remains distinct",
+          "body": "Al Jazeera reports that Cuba is not equivalent to Venezuela, emphasizing the unique political and economic relationships between the two countries. This statement reflects the complex dynamics of international relations and the influence of historical and cultural factors on state interactions.",
+          "whyItMatters": "The distinction between Cuba and Venezuela highlights the nuances of international diplomacy and the impact of historical ties on contemporary relations.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss"
-            },
-            {
-              "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.aljazeera.com/opinions/2026/12/31/cuba-is-no-venezuela?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-30T22:14:48.829Z"
+      "updatedAt": "2026-12-31T06:53:05.223Z"
     },
     "science": {
-      "kicker": "Science & Environment",
-      "summary": "Today's lens covers natural disasters, scientific discoveries, and educational initiatives impacting students and the environment.",
+      "kicker": "2026 Science Highlights",
+      "summary": "This day highlights scientific advancements and natural phenomena observed globally, including climate-related events, research on life on Mars, and innovative medical discoveries.",
       "stories": [
         {
-          "title": "California Floods and Storms",
-          "body": "A powerful storm struck California, causing flooding and submerging vehicles. Simultaneously, a winter storm disrupted New Year's parade preparations. These events highlight the increasing impact of extreme weather on infrastructure and public events.",
-          "whyItMatters": "Extreme weather events underscore the need for climate resilience and disaster preparedness.",
+          "title": "Record rainfall and summer heatwaves in Northern Ireland",
+          "body": "In 2026, Northern Ireland experienced record rainfall and summer heatwaves, with the BBC noting that these weather events have raised concerns about climate change impacts. The region's coastal areas faced increased flooding risks, prompting local authorities to monitor water levels and prepare for potential disruptions.",
+          "whyItMatters": "These weather patterns highlight the growing effects of climate change on regional ecosystems and infrastructure.",
           "sources": [
             {
               "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss"
-            },
+              "url": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "California's Rose Parade postponed for first time ever",
+          "body": "The California Rose Parade, a traditional event in the state, was postponed for the first time in its history due to relentless storms. The BBC reported that the storm caused widespread flooding and disrupted transportation, leading to the cancellation of the parade as a precautionary measure.",
+          "whyItMatters": "The event's cancellation underscores the increasing frequency and intensity of extreme weather events in California, reflecting broader climate trends.",
+          "sources": [
             {
               "name": "BBC Science",
               "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
@@ -76,75 +71,60 @@
           ]
         },
         {
-          "title": "Mars Surface Exploration",
-          "body": "Scientists have discovered that life might be hidden just millimeters beneath the surface of Mars. This finding adds to the ongoing exploration of the Red Planet and could influence future missions and research.",
-          "whyItMatters": "Mars exploration advances our understanding of potential extraterrestrial life and planetary science.",
+          "title": "England's coastal path faces rerouting due to sea level rise",
+          "body": "England's record-breaking coastal path, which is a popular tourist attraction, is facing rerouting due to rising sea levels and increased storm activity. The BBC reported that the government is considering alternative routes to protect the path from flooding and erosion, highlighting the vulnerability of coastal areas to climate change.",
+          "whyItMatters": "This development illustrates the urgent need for adaptive strategies to protect coastal infrastructure and tourism in the face of climate change.",
           "sources": [
             {
-              "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm"
-            }
-          ]
-        },
-        {
-          "title": "Strawberry Leaves and Parkinson’s Research",
-          "body": "Researchers have identified how discarded strawberry leaves might help combat Parkinson’s disease. This discovery highlights the potential of natural resources in medical research and innovation.",
-          "whyItMatters": "Natural resources can lead to breakthroughs in medical science, offering new treatments and therapies.",
-          "sources": [
-            {
-              "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm"
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-30T22:14:48.829Z"
+      "updatedAt": "2026-12-31T06:53:05.223Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Today's lens covers international conflicts, corporate scandals, and technological developments, highlighting the complex interplay of global events and their potential impacts on students.",
+      "summary": "Today's lens covers economic developments, including international relations, technological advancements, and financial crises.",
       "stories": [
         {
-          "title": "Sudan Accuses Ethiopia of Drone Attacks",
-          "body": "Sudan has presented evidence to the United Nations suggesting that Ethiopia conducted drone attacks in the region. The claim comes amid ongoing tensions in the Horn of Africa, with both countries maintaining diplomatic channels and asserting their territorial claims. The incident underscores the fragile balance of power in the region and the potential for conflict.",
-          "whyItMatters": "The dispute highlights the geopolitical tensions in the Horn of Africa and the risks of escalation in a region already marked by conflict.",
+          "title": "Cuba's Status as a Non-Venezuelan Case",
+          "body": "Al Jazeera reports that Cuba is no longer considered Venezuela, highlighting the geopolitical complexities of the region. This shift reflects evolving diplomatic relations and the recognition of Cuba's distinct status from Venezuela, despite shared historical and economic ties.",
+          "whyItMatters": "This development underscores the shifting dynamics of international relations and the challenges of maintaining diplomatic recognition in a complex geopolitical landscape.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss"
+              "url": "https://www.aljazeera.com/opinions/2026/12/31/cuba-is-no-venezuela?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "US Strike on Cuba May Impact Taiwan Claims",
-          "body": "The US has announced a potential strike on Cuba, which could be seen as a strategic move to support its broader geopolitical goals. This development is particularly relevant in the context of China's growing influence in the region and the ongoing tensions between the US and China. The strike may also affect regional stability and international relations.",
-          "whyItMatters": "The US strike on Cuba could influence regional dynamics and the balance of power in the East China Sea, with implications for China's strategic interests.",
+          "title": "Brazilian President Dismisses US Claims About Cuba's Drone Program",
+          "body": "Al Jazeera reports that Brazil's president has dismissed US claims regarding Cuba's drone program, emphasizing Brazil's stance on international relations and the importance of maintaining transparency in diplomatic engagements.",
+          "whyItMatters": "This incident highlights the complexities of international diplomacy and the role of national leadership in addressing accusations and claims about technological capabilities.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Israel Strikes in Tripoli Marks First Attack in Northern Lebanon",
-          "body": "Israel has carried out its first strike in northern Lebanon since June 2026, targeting a suspected terrorist group. The attack comes amid heightened tensions in the region, with both sides engaging in a complex cycle of military and diplomatic actions. The strike is seen as a significant development in the ongoing conflict in the Middle East.",
-          "whyItMatters": "The Israeli strike in northern Lebanon reflects the broader geopolitical tensions in the Middle East and the potential for further escalation in a region already marked by conflict.",
+          "title": "AI Predictions for 2027",
+          "body": "Al Jazeera reports on AI advancements and predictions for 2027, including insights from experts and investment banks. These predictions highlight the growing importance of artificial intelligence in various sectors, such as technology, finance, and healthcare.",
+          "whyItMatters": "AI advancements are expected to reshape industries and economies, influencing future technological and economic strategies globally.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-30T22:14:48.829Z"
+      "updatedAt": "2026-12-31T06:53:05.223Z"
     }
   }
 }
