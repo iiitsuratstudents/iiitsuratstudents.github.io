@@ -1,138 +1,138 @@
 {
-  "generatedAt": "2027-01-01T01:28:33.616Z",
+  "generatedAt": "2027-01-01T12:59:35.190Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
-      "kicker": "Global Brief",
-      "summary": "Today's lens covers geopolitical tensions, economic developments, and humanitarian crises affecting multiple regions.",
+      "kicker": "Global Events",
+      "summary": "Today's lens covers a range of geopolitical developments, including attacks in Gaza, ceasefire violations in Ukraine, an avalanche in Kashmir, and international political statements.",
       "stories": [
         {
-          "title": "Actor Kiefer Sutherland faces legal charges in alleged assault on Uber driver",
-          "body": "British actor Kiefer Sutherland is facing charges in an alleged assault on an Uber driver in the United States. The incident has sparked discussions about legal procedures and public safety concerns in the entertainment industry. The charges are still under investigation, and no official details have been released.",
-          "whyItMatters": "The incident highlights the legal and public safety challenges faced by celebrities in the global entertainment industry.",
+          "title": "Gaza Attacks Kill Seven Relatives of Al Jazeera Reporter",
+          "body": "In Gaza, seven relatives of an Al Jazeera reporter were killed in attacks that occurred on New Year's Day. The incident highlights ongoing conflict and humanitarian crises in the region. The attack occurred amid tensions between Israel and Hamas, with both sides continuing to engage in violent confrontations.",
+          "whyItMatters": "The violence in Gaza underscores the complex and volatile nature of the region's conflict, affecting civilians and raising concerns about humanitarian conditions.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "Russia Violates Ceasefires in Ukraine",
+          "body": "Russia has continued its military operations in Ukraine, with attacks that have not led to any significant respite for the Ukrainian forces. The ceasefires, which were intended to reduce violence, have been undermined by ongoing military actions, exacerbating the conflict in the region.",
+          "whyItMatters": "The continued military engagement in Ukraine highlights the challenges of achieving peace and stability in a conflict-ridden area, with significant implications for regional security and international relations.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "Kashmir Avalanches Claim Over 40 Lives",
+          "body": "A massive avalanche in Kashmir killed over 40 people and left dozens missing. The disaster, which occurred on New Year's Day, has raised concerns about the region's vulnerability to natural disasters and the impact of climate change on infrastructure and communities.",
+          "whyItMatters": "The avalanche in Kashmir underscores the risks posed by natural disasters and the need for improved disaster preparedness and response mechanisms in vulnerable regions.",
           "sources": [
             {
               "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
-          "body": "The United States has raised its auto tariffs on Canadian vehicles from 25 to 35 percent, marking a significant escalation in the ongoing trade war between the two countries. This move is expected to impact trade relations and economic policies in the region.",
-          "whyItMatters": "The tariff increase could influence trade dynamics and economic policies in the North American region, affecting both domestic and international markets.",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "title": "Kenya aid cuts deepen refugee hunger",
-          "body": "Kenya has faced criticism for cutting aid to refugees, exacerbating food insecurity in the region. The cuts have led to increased hunger and hardship for displaced populations, highlighting the challenges of humanitarian aid in times of crisis.",
-          "whyItMatters": "The humanitarian crisis in Kenya underscores the importance of sustainable aid and the impact of political decisions on vulnerable populations.",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2027-01-01T01:28:33.616Z"
+      "updatedAt": "2027-01-01T12:59:35.190Z"
     },
     "science": {
-      "kicker": "Weather & Science",
+      "kicker": "Science & Weather",
       "summary": "Today's lens covers weather events, scientific discoveries, and global news impacting students.",
       "stories": [
         {
-          "title": "Rose Parade postponed due to weather",
-          "body": "The 2026 Rose Parade was postponed for the first time ever due to a relentless storm, affecting volunteers and the event's schedule. The postponement highlights the impact of extreme weather on public events and the challenges faced by organizers.",
-          "whyItMatters": "Extreme weather can disrupt large-scale events and affect community planning, emphasizing the need for climate resilience.",
+          "title": "UK Weather Alert as Storm Eric Approaches",
+          "body": "Storm Eric is expected to bring snow and ice warnings to parts of the UK, with New Year's Day snow and wind warnings issued. The storm is causing concern for local authorities and residents, highlighting the impact of extreme weather on daily life.",
+          "whyItMatters": "Extreme weather events can disrupt daily activities and require emergency preparedness, emphasizing the importance of weather forecasting and public safety.",
+          "sources": [
+            {
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Kashmir Avalanches Leave Over 40 Dead and Dozens Missing",
+          "body": "A devastating avalanche in Kashmir has killed over 40 people and left dozens missing. The event underscores the vulnerability of communities to natural disasters, particularly in regions prone to extreme weather conditions.",
+          "whyItMatters": "Natural disasters can have severe human and economic consequences, highlighting the need for disaster preparedness and community resilience.",
+          "sources": [
+            {
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "California's Rose Parade Postponed Due to Storm",
+          "body": "California's annual Rose Parade has been postponed for the first time ever due to a powerful storm. The event is a significant cultural milestone, and its postponement highlights the impact of extreme weather on major events and communities.",
+          "whyItMatters": "Cultural events can be significantly affected by weather conditions, emphasizing the importance of weather forecasting and event planning.",
           "sources": [
             {
               "name": "BBC Science",
               "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "Record rainfall and heatwaves in Northern Ireland",
-          "body": "Northern Ireland experienced record rainfall and summer heatwaves in 2026, prompting a yellow weather warning for icy surfaces. These weather events underscore the increasing frequency of extreme weather conditions and their potential impact on daily life and infrastructure.",
-          "whyItMatters": "Extreme weather events can affect public safety and infrastructure, highlighting the importance of climate monitoring and preparedness.",
-          "sources": [
-            {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/cw622g3z2mggo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "Scientific discovery about Mars",
-          "body": "Scientists have discovered that life on Mars could be hidden just millimeters beneath the surface, offering new insights into the planet's potential for habitability. This finding advances our understanding of Mars' geological and atmospheric conditions.",
-          "whyItMatters": "Discoveries about Mars can inform future space exploration and our understanding of planetary science, encouraging further research and technological development.",
-          "sources": [
-            {
-              "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2027-01-01T01:28:33.616Z"
+      "updatedAt": "2027-01-01T12:59:35.190Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "Today's lens covers economic developments, including trade policies, refugee crises, and energy costs, highlighting the interplay between global events and local impacts.",
+      "summary": "Today's lens covers economic developments, including rising energy bills, trade wars, and business news.",
       "stories": [
         {
-          "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
-          "body": "The US has raised tariffs on Canadian automobiles from 25 to 35 percent, impacting trade relations and consumer costs. This decision reflects broader tensions in global trade and could affect cross-border commerce and economic policies.",
-          "whyItMatters": "This tariff decision may influence trade dynamics and consumer spending, affecting both domestic and international markets.",
+          "title": "Gaza attacks kill seven relatives of Al Jazeera reporter",
+          "body": "In Gaza, seven relatives of an Al Jazeera reporter were killed in attacks by unknown perpetrators. The incident highlights ongoing conflict and humanitarian concerns in the region.",
+          "whyItMatters": "This event underscores the human cost of conflict and the importance of addressing humanitarian crises.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss"
+              "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Kenya aid cuts deepen refugee hunger",
-          "body": "Kenya has faced increased refugee hunger due to reduced aid, highlighting the challenges of humanitarian crises and the impact of political decisions on vulnerable populations. The situation underscores the need for sustainable aid and international cooperation.",
-          "whyItMatters": "The impact of aid cuts on refugee populations highlights the importance of global humanitarian efforts and the role of international support in crisis management.",
+          "title": "Russia attacks disrupt ceasefire in Ukraine",
+          "body": "Russia has launched attacks in the region around Ukraine, disrupting the ceasefire and leaving the Ukrainian government without respite. The conflict continues to escalate.",
+          "whyItMatters": "The ongoing conflict in Ukraine has significant implications for regional stability and international relations.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Iranian foreign minister says Tehran 'ready for war' as US mulls next steps",
-          "body": "The Iranian foreign minister has stated that Tehran is prepared for war, reflecting the growing tensions in the Middle East and the potential for conflict. This statement adds to the geopolitical uncertainty and the risks of escalation in regional conflicts.",
-          "whyItMatters": "This statement highlights the potential for conflict and the importance of diplomatic engagement in maintaining regional stability.",
+          "title": "Indonesian flash flooding kills at least four",
+          "body": "In Indonesia, flash flooding caused by heavy rainfall has killed at least four people. The disaster highlights the risks of extreme weather events and the need for disaster preparedness.",
+          "whyItMatters": "Natural disasters can have severe impacts on communities and infrastructure, emphasizing the importance of climate resilience and disaster response.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2027-01-01T01:28:33.616Z"
+      "updatedAt": "2027-01-01T12:59:35.190Z"
     }
   }
 }
