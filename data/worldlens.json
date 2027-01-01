@@ -1,73 +1,62 @@
 {
-  "generatedAt": "2026-12-31T16:32:38.112Z",
+  "generatedAt": "2027-01-01T01:28:33.616Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
       "kicker": "Global Brief",
-      "summary": "Today's lens covers geopolitical developments, human rights, and economic updates, highlighting tensions, humanitarian crises, and international policies.",
+      "summary": "Today's lens covers geopolitical tensions, economic developments, and humanitarian crises affecting multiple regions.",
       "stories": [
         {
-          "title": "MSF France President Calls Israel’s UNICEF Board Seat 'Unacceptable'",
-          "body": "French President of the International Committee of the Red Cross (MSF) has criticized Israel's decision to seat its UNICEF board representative, citing concerns over human rights and humanitarian access. The move has sparked diplomatic tensions, with MSF emphasizing the importance of protecting vulnerable populations in conflict zones.",
-          "whyItMatters": "The controversy highlights the ongoing struggle between national interests and humanitarian obligations in conflict settings.",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "title": "Palestinian-American Detained on Hunger Strike, Family Says",
-          "body": "A Palestinian-American citizen was detained by Israeli authorities on a hunger strike, prompting concerns about freedom of expression and political repression. The family of the individual expressed dismay over the detention, calling it a violation of civil liberties and human rights.",
-          "whyItMatters": "The incident underscores the complex interplay between political tensions and individual rights in conflict zones.",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "title": "Russia and Ukraine Swap Hundreds of Prisoners as Ceasefire Underway",
-          "body": "Russia and Ukraine have reportedly exchanged hundreds of prisoners as part of a new year ceasefire agreement. The exchange marks a significant step toward de-escalation in the ongoing conflict, with both sides seeking to reduce military tensions and improve relations.",
-          "whyItMatters": "The prisoner exchange reflects the fragile nature of peace negotiations and the challenges of achieving sustainable conflict resolution.",
+          "title": "Actor Kiefer Sutherland faces legal charges in alleged assault on Uber driver",
+          "body": "British actor Kiefer Sutherland is facing charges in an alleged assault on an Uber driver in the United States. The incident has sparked discussions about legal procedures and public safety concerns in the entertainment industry. The charges are still under investigation, and no official details have been released.",
+          "whyItMatters": "The incident highlights the legal and public safety challenges faced by celebrities in the global entertainment industry.",
           "sources": [
             {
               "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+          "body": "The United States has raised its auto tariffs on Canadian vehicles from 25 to 35 percent, marking a significant escalation in the ongoing trade war between the two countries. This move is expected to impact trade relations and economic policies in the region.",
+          "whyItMatters": "The tariff increase could influence trade dynamics and economic policies in the North American region, affecting both domestic and international markets.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "title": "Kenya aid cuts deepen refugee hunger",
+          "body": "Kenya has faced criticism for cutting aid to refugees, exacerbating food insecurity in the region. The cuts have led to increased hunger and hardship for displaced populations, highlighting the challenges of humanitarian aid in times of crisis.",
+          "whyItMatters": "The humanitarian crisis in Kenya underscores the importance of sustainable aid and the impact of political decisions on vulnerable populations.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-31T16:32:38.112Z"
+      "updatedAt": "2027-01-01T01:28:33.616Z"
     },
     "science": {
       "kicker": "Weather & Science",
-      "summary": "Today's lens covers extreme weather events, environmental impacts, and scientific discoveries related to climate and health.",
+      "summary": "Today's lens covers weather events, scientific discoveries, and global news impacting students.",
       "stories": [
         {
-          "title": "California's Rose Parade Postponed",
-          "body": "California's Rose Parade was postponed for the first time ever due to a relentless storm, highlighting the impact of extreme weather on public events and infrastructure.",
-          "whyItMatters": "Extreme weather events can disrupt major cultural events and affect public safety and infrastructure.",
+          "title": "Rose Parade postponed due to weather",
+          "body": "The 2026 Rose Parade was postponed for the first time ever due to a relentless storm, affecting volunteers and the event's schedule. The postponement highlights the impact of extreme weather on public events and the challenges faced by organizers.",
+          "whyItMatters": "Extreme weather can disrupt large-scale events and affect community planning, emphasizing the need for climate resilience.",
           "sources": [
             {
               "name": "BBC Science",
               "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "Avalanche Claims Lives in Kashmir",
-          "body": "An avalanche buried a village in Kashmir, resulting in at least 31 deaths and dozens missing, underscoring the risks of natural disasters in mountainous regions.",
-          "whyItMatters": "Natural disasters can have devastating impacts on communities and highlight the need for disaster preparedness and risk assessment.",
-          "sources": [
+            },
             {
               "name": "BBC Science",
               "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
@@ -75,60 +64,75 @@
           ]
         },
         {
-          "title": "UK Weather Warnings for Snow and Strong Winds",
-          "body": "Storm Eric is set to bring snow and strong winds to parts of the UK, with warnings issued for potential disruptions to daily life and infrastructure.",
-          "whyItMatters": "Extreme weather events can impact daily life, transportation, and energy supply, emphasizing the importance of weather forecasting and preparedness.",
+          "title": "Record rainfall and heatwaves in Northern Ireland",
+          "body": "Northern Ireland experienced record rainfall and summer heatwaves in 2026, prompting a yellow weather warning for icy surfaces. These weather events underscore the increasing frequency of extreme weather conditions and their potential impact on daily life and infrastructure.",
+          "whyItMatters": "Extreme weather events can affect public safety and infrastructure, highlighting the importance of climate monitoring and preparedness.",
           "sources": [
             {
               "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/articles/cw622g3z2mggo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Scientific discovery about Mars",
+          "body": "Scientists have discovered that life on Mars could be hidden just millimeters beneath the surface, offering new insights into the planet's potential for habitability. This finding advances our understanding of Mars' geological and atmospheric conditions.",
+          "whyItMatters": "Discoveries about Mars can inform future space exploration and our understanding of planetary science, encouraging further research and technological development.",
+          "sources": [
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-31T16:32:38.112Z"
+      "updatedAt": "2027-01-01T01:28:33.616Z"
     },
     "economy": {
       "kicker": "Economic",
-      "summary": "This day's lens covers developments in the economy, including political statements, unemployment data, and business reports. It highlights tensions between nations, economic forecasts, and business-related news.",
+      "summary": "Today's lens covers economic developments, including trade policies, refugee crises, and energy costs, highlighting the interplay between global events and local impacts.",
       "stories": [
         {
-          "title": "MSF France President Calls Israel’s UNICEF Board Seat 'Unacceptable'",
-          "body": "French President Michel Sapin condemned Israel's decision to seat its UNICEF board in France, calling it 'unacceptable.' The move sparked diplomatic tensions, with Al Jazeera reporting that France has not yet confirmed its stance on the matter. The incident reflects broader geopolitical tensions between France and Israel.",
-          "whyItMatters": "The incident highlights the complex interplay between international diplomacy and political decisions, particularly in the context of humanitarian organizations.",
+          "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+          "body": "The US has raised tariffs on Canadian automobiles from 25 to 35 percent, impacting trade relations and consumer costs. This decision reflects broader tensions in global trade and could affect cross-border commerce and economic policies.",
+          "whyItMatters": "This tariff decision may influence trade dynamics and consumer spending, affecting both domestic and international markets.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "US Unemployment Claims Rise Slightly as States Recover from System Breaches",
-          "body": "US unemployment claims rose slightly in December 2026, as states recover from recent system breaches. Al Jazeera reported that the rise was minimal, indicating a partial recovery from the disruptions caused by the breaches. This development underscores the ongoing challenges of maintaining economic stability in the wake of technological disruptions.",
-          "whyItMatters": "The rise in unemployment claims highlights the vulnerability of the US economy to technological disruptions and the need for robust infrastructure and regulatory frameworks.",
+          "title": "Kenya aid cuts deepen refugee hunger",
+          "body": "Kenya has faced increased refugee hunger due to reduced aid, highlighting the challenges of humanitarian crises and the impact of political decisions on vulnerable populations. The situation underscores the need for sustainable aid and international cooperation.",
+          "whyItMatters": "The impact of aid cuts on refugee populations highlights the importance of global humanitarian efforts and the role of international support in crisis management.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "US Bans Chinese Cars from Market, Despite Economic Concerns",
-          "body": "The US government announced a ban on Chinese cars from the US market, citing concerns over safety and quality. This decision was made in response to allegations of substandard automotive practices. The move has been met with mixed reactions, with some arguing it is necessary for consumer protection, while others question its impact on the automotive industry.",
-          "whyItMatters": "The US ban on Chinese cars reflects broader geopolitical tensions and economic concerns, highlighting the complex interplay between national interests and global trade policies.",
+          "title": "Iranian foreign minister says Tehran 'ready for war' as US mulls next steps",
+          "body": "The Iranian foreign minister has stated that Tehran is prepared for war, reflecting the growing tensions in the Middle East and the potential for conflict. This statement adds to the geopolitical uncertainty and the risks of escalation in regional conflicts.",
+          "whyItMatters": "This statement highlights the potential for conflict and the importance of diplomatic engagement in maintaining regional stability.",
           "sources": [
             {
-              "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2026-12-31T16:32:38.112Z"
+      "updatedAt": "2027-01-01T01:28:33.616Z"
     }
   }
 }
