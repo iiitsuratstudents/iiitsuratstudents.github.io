@@ -1,69 +1,87 @@
 {
-  "generatedAt": "2027-01-01T22:21:16.708Z",
+  "generatedAt": "2027-01-02T06:49:17.573Z",
   "provider": "Local Ollama / qwen3:1.7b",
   "retrieval": "Direct publisher RSS feeds",
   "topics": {
     "geopolitics": {
       "kicker": "Global Brief",
-      "summary": "Today's lens covers a mix of regional events, including conflicts, natural disasters, and international responses, highlighting the interconnectedness of global issues.",
+      "summary": "Today's lens covers recent geopolitical developments, including US and Israel's strikes on Iran, Democratic pledges against further attacks, and a sports-related update.",
       "stories": [
         {
-          "title": "Israeli attacks kill 20 Palestinians in Gaza",
-          "body": "Israeli forces reported killing 20 Palestinians in Gaza, with medics and witnesses confirming the toll. The attack occurred amid ongoing conflict in the region, raising concerns about civilian casualties and the impact on international relations.",
-          "whyItMatters": "The incident underscores the human cost of conflict and the need for diplomatic solutions to prevent further violence.",
+          "title": "US and Israel strike Iran again",
+          "body": "The BBC reports that US and Israel have carried out strikes on Iran, with eyewitness accounts confirming the impact. The strikes are part of a broader pattern of military action, with the US and Israel citing defensive reasons. The BBC also notes that Cuba has claimed the drones used in the strikes were for 'defensive' purposes.",
+          "whyItMatters": "The strikes highlight ongoing tensions between the US, Israel, and Iran, with implications for regional stability and international relations.",
           "sources": [
             {
               "name": "BBC World",
-              "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
             },
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "New Year Storm Hits California",
-          "body": "A severe winter storm hit California, causing widespread power outages and disrupting transportation. The storm, which began in the northern United States, affected multiple states and highlighted the vulnerability of infrastructure to extreme weather conditions.",
-          "whyItMatters": "The storm underscores the importance of disaster preparedness and the potential impact of climate-related weather patterns on regional economies.",
+          "title": "Democrats pledge to push against US-Israeli attacks on Iran",
+          "body": "Al Jazeera reports that Democrats in the US have pledged to push for legislative action against further US-Israeli attacks on Iran. This comes amid growing concerns about the impact of military actions on regional stability and international law.",
+          "whyItMatters": "The political push against military actions on Iran reflects broader debates about the role of US-Israeli military interventions and their consequences.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "French Police Investigate New Year Explosion",
-          "body": "A new year explosion in France injured dozens of people, prompting an investigation by local police. The incident occurred in a residential area, raising concerns about public safety and the role of uncontrolled explosives in such events.",
-          "whyItMatters": "The incident highlights the risks associated with public gatherings and the need for strict safety measures to prevent similar incidents.",
+          "title": "Mamelodi Sundowns' Arthur Sales dies after training-ground injury",
+          "body": "Al Jazeera reports that Brazilian footballer Arthur Sales of Mamelodi Sundowns died at the age of 24 following a training-ground injury. The incident highlights the risks associated with professional sports and the importance of safety measures in athletic training.",
+          "whyItMatters": "The death of a prominent athlete underscores the physical and emotional risks faced by athletes in professional sports.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss"
+              "url": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2027-01-01T22:21:16.708Z"
+      "updatedAt": "2027-01-02T06:49:17.573Z"
     },
     "science": {
       "kicker": "Science & Nature",
-      "summary": "Today's lens covers natural disasters, climate impacts, and scientific breakthroughs, highlighting both immediate crises and ongoing research.",
+      "summary": "Today's lens covers extreme weather events, celestial phenomena, and scientific breakthroughs impacting global research and public awareness.",
       "stories": [
         {
-          "title": "Kashmir Avalanches Kill at Least 72 People",
-          "body": "Avalanches in Kashmir killed at least 72 people, with at least 31 dead and dozens missing after the disaster. Villagers reported digging for survivors for days, highlighting the severity of the event. The storm season brought heavy snow and ice, exacerbating the situation.",
-          "whyItMatters": "The scale of the disaster underscores the vulnerability of mountainous regions to extreme weather and the importance of disaster preparedness.",
+          "title": "UK faces severe winter weather",
+          "body": "Storm Eric is expected to bring snow and ice to parts of the UK, affecting transportation and daily life. The event highlights the impact of extreme weather on regional infrastructure and public safety.",
+          "whyItMatters": "Extreme weather events like Storm Eric can disrupt daily life and require emergency response efforts, emphasizing the need for climate resilience and preparedness.",
+          "sources": [
+            {
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Solar eclipse in 2027 sparks interest",
+          "body": "A solar eclipse is expected to occur in 2027, offering a rare celestial event for observers. This highlights the importance of astronomy and public engagement with natural phenomena.",
+          "whyItMatters": "Solar eclipses provide opportunities for scientific observation and public education, fostering a greater appreciation for the universe and its mysteries.",
+          "sources": [
+            {
+              "name": "BBC Science",
+              "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Kashmir avalanches kill over 70 people",
+          "body": "Avalanches in Kashmir resulted in at least 72 deaths, underscoring the vulnerability of mountainous regions to natural disasters. The event highlights the risks of climate change and geological instability.",
+          "whyItMatters": "Avalanches and other natural disasters can have significant human and economic impacts, emphasizing the need for disaster preparedness and climate change mitigation strategies.",
           "sources": [
             {
               "name": "BBC Science",
@@ -72,78 +90,36 @@
             {
               "name": "BBC Science",
               "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "New Year's Day Snow and Wind Warnings in UK",
-          "body": "Storm Eric brought snow and wind warnings for parts of the UK, while the Rose Bowl in Los Angeles was halted due to tornado and heavy rain. These events illustrate the impact of extreme weather on both urban and rural areas.",
-          "whyItMatters": "Extreme weather events highlight the need for improved climate resilience and emergency response systems globally.",
-          "sources": [
-            {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "name": "BBC Science",
-              "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "title": "Life on Mars Could Be Hidden Under Surface",
-          "body": "Scientists suggest that life on Mars might be hidden just millimeters beneath the surface, offering insights into the potential for extraterrestrial life. This discovery could revolutionize our understanding of planetary biology and space exploration.",
-          "whyItMatters": "This finding could drive future missions and research into the possibility of life beyond Earth, advancing our scientific knowledge and exploration goals.",
-          "sources": [
-            {
-              "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm"
-            },
-            {
-              "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm"
-            },
-            {
-              "name": "ScienceDaily",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2027-01-01T22:21:16.708Z"
+      "updatedAt": "2027-01-02T06:49:17.573Z"
     },
     "economy": {
-      "kicker": "Economic & Global Events",
-      "summary": "A mix of local and international events, including a truck explosion in New York, a storm in California, a French police investigation, and economic developments in the US and UK.",
+      "kicker": "Economic",
+      "summary": "Today's lens covers developments in the economic sphere, including US-Israeli military actions against Iran, energy price increases, and trade-related policies.",
       "stories": [
         {
-          "title": "Truck Explosion in New York Causes Injuries",
-          "body": "A truck explosion occurred in New York, injuring several people. The incident is reported by Al Jazeera, and the exact location and details are not specified. The event highlights ongoing safety concerns in urban areas.",
-          "whyItMatters": "Local incidents can reflect broader trends in public safety and infrastructure risks.",
+          "title": "US-Israeli Attacks on Iran",
+          "body": "Al Jazeera reports that Democrats in the U.S. have pledged a congressional push against new US-Israeli attacks on Iran. The article notes that the U.S. and Israel have reportedly launched military strikes against Iran, which has raised concerns about regional stability and international relations. The specific details of the attacks and their impact are not yet fully disclosed.",
+          "whyItMatters": "The potential escalation of military actions could affect regional security and international trade dynamics.",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss"
             },
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss"
             }
           ]
         },
         {
-          "title": "Energy Bills Rise as Price Cap Increases",
-          "body": "Energy bills for millions have risen as a price cap on energy prices jumped by 26%. This development is reported by BBC Business, highlighting the impact of energy policy on everyday consumers.",
-          "whyItMatters": "Economic policies and their effects on households are crucial for understanding global economic dynamics.",
+          "title": "Energy Bills Rise as Price Cap Jumps",
+          "body": "BBC Business reports that energy bills have risen for millions as the price cap on energy has increased by 26%. This development highlights the growing financial burden on households and the potential impact on energy consumption and policy decisions.",
+          "whyItMatters": "The rising energy costs could influence consumer behavior and government energy policy in the coming months.",
           "sources": [
             {
               "name": "BBC Business",
@@ -152,23 +128,23 @@
           ]
         },
         {
-          "title": "US Bans Chinese Cars Amid Trade War",
-          "body": "The US has banned Chinese cars from the market, following legislation signed by President Trump. This decision is reported by BBC Business, reflecting the ongoing trade tensions between the US and China.",
-          "whyItMatters": "Trade policies and their economic implications are significant for global commerce and international relations.",
+          "title": "US Bans Chinese Cars as Trade War Escalates",
+          "body": "BBC Business reports that the U.S. has banned Chinese cars from its market, part of a broader trade war with China. This decision has sparked debates about trade policies, economic competition, and the impact on automotive industries in the U.S. and China.",
+          "whyItMatters": "The trade war could reshape global automotive markets and influence trade agreements between the U.S. and China.",
           "sources": [
             {
               "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss"
             },
             {
               "name": "BBC Business",
-              "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss"
+              "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
       ],
       "mode": "GitHub Action · local Qwen",
-      "updatedAt": "2027-01-01T22:21:16.708Z"
+      "updatedAt": "2027-01-02T06:49:17.573Z"
     }
   }
 }
